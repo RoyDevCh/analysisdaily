@@ -120,7 +120,7 @@
   },
   {
     "thread_id": "thread-germany-says-russia-preparing-hybrid-att",
-    "title": "Kyiv bridge hit in further Russian drone attack as German chancellor makes surprise visit",
+    "title": "Russian warship sinks in Benghazi after suspected Ukrainian drone attack",
     "category": "安全与冲突",
     "events": [
       {
@@ -198,6 +198,13 @@
         "event_cluster_id": "20261005-kyiv-bridge-hit-further-01",
         "headline": "Kyiv bridge hit in further Russian drone attack as German chancellor makes surprise visit",
         "summary": "Footage shows a drone hitting the Pivnichyi (Northern) Bridge as vehicles move across it, creating a large fireball.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-russian-warship-sinks-benghazi-01",
+        "headline": "Russian warship sinks in Benghazi after suspected Ukrainian drone attack",
+        "summary": "No one has claimed responsibility for the strike on the vessel, which had docked on its way back to Russia A Russian warship docked in the Libyan port city of Benghazi was struck in the early hours of Sunday in a suspected Ukrainian sea drone attack, causing a dramatic night-time explosion and the sinking of the vessel. The strike severely damaged the Merkury, a Russian navy corvette that had stop",
         "category": "安全与冲突"
       }
     ]
@@ -3501,7 +3508,7 @@
   },
   {
     "thread_id": "thread-search-operations-continue-after-floods-",
-    "title": "Why China’s Shenzhen was chosen for APEC summit",
+    "title": "Why has the COP31 climate summit failed to reach agreement",
     "category": "国际政治",
     "events": [
       {
@@ -3629,13 +3636,20 @@
         "headline": "Why China’s Shenzhen was chosen for APEC summit",
         "summary": "Al Jazeera’s Katrina Yu explains why China’s Shenzhen was chosen for APEC summit.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-why-has-cop31-climate-01",
+        "headline": "Why has the COP31 climate summit failed to reach agreement",
+        "summary": "Hopes for an agreement on tackling climate change collapsed after a row about mentioning fossil fuels",
+        "category": "国际政治"
       }
     ]
   },
   {
     "thread_id": "thread-keir-starmer-announces-departure-from-pa",
-    "title": "PHP Critical Vulnerabilities Trigger Global Patching Effort and Website Outages",
-    "category": "安全与冲突",
+    "title": "Deadly Protests Erupt in Bangladesh Over Exiled Former Leader. What to Know.",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260902",
@@ -3720,6 +3734,13 @@
         "headline": "PHP Critical Vulnerabilities Trigger Global Patching Effort and Website Outages",
         "summary": "Developers of the PHP programming language disclosed critical vulnerabilities, causing websites to go offline and prompting a worldwide rush to patch systems. The Dutch Prime Minister Rob Jetten stated his cabinet was closely monitoring the vulnerability. Both sources report the same core event with similar emphasis on urgency and government attention.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-deadly-protests-erupt-bangladesh-01",
+        "headline": "Deadly Protests Erupt in Bangladesh Over Exiled Former Leader. What to Know.",
+        "summary": "Supporters of the former Prime Minister Sheikh Hasina marching during a nationwide shutdown on Thursday in Gopalganj, Bangladesh.",
+        "category": "国际政治"
       }
     ]
   },
@@ -5384,8 +5405,8 @@
   },
   {
     "thread_id": "thread-scotus-allows-trump-s-ballroom-project-t",
-    "title": "Israeli military completes ground operation in Gaza beyond Yellow Line",
-    "category": "安全与冲突",
+    "title": "Israeli forces continue house demolitions in southern Lebanon",
+    "category": "未分类",
     "events": [
       {
         "date": "20260902",
@@ -5526,6 +5547,20 @@
         "headline": "Israeli military completes ground operation in Gaza beyond Yellow Line",
         "summary": "Hamas condemned the incursion, which the Israeli military said was to dismantle a \"terror tunnel\", as a \"flagrant\" ceasefire violation.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-netanyahu-rival-condemns-jewish-01",
+        "headline": "Netanyahu rival condemns ‘Jewish terrorism’ after settler attacks on Palestinian villages",
+        "summary": "Dozens of militant Israeli settlers raided communities on Saturday night, setting fire to vehicles and several homes Arson attacks by militant Israeli settlers on Palestinian villages in the occupied West Bank have caused a political row in Israel, drawing condemnation from Gadi Eisenkot, the opposition leader, who described them as “Jewish terrorism”. Dozens of settlers raided Palestinian communi",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-israeli-forces-continue-house-01",
+        "headline": "Israeli forces continue house demolitions in southern Lebanon",
+        "summary": "Israeli forces continue house demolitions in southern Lebanon",
+        "category": "未分类"
       }
     ]
   },
@@ -6630,8 +6665,8 @@
   },
   {
     "thread_id": "thread-long-lines-at-fuel-stations-are-spreadin",
-    "title": "Pat Murphy Updates Viral Jake Bauers Yankees Jab After Red Sox Contract",
-    "category": "未分类",
+    "title": "Mets Pitcher Sends ‘Bulldog’ Tarik Skubal Message Immediately After Record Contract Report",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260902",
@@ -6758,6 +6793,13 @@
         "headline": "Pat Murphy Updates Viral Jake Bauers Yankees Jab After Red Sox Contract",
         "summary": "The Boston Red Sox slugger received an update from his former manager, who went viral for an NSFW New York Yankees comment.",
         "category": "未分类"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-mets-pitcher-sends-bulldog-01",
+        "headline": "Mets Pitcher Sends ‘Bulldog’ Tarik Skubal Message Immediately After Record Contract Report",
+        "summary": "The New York Mets’ pitcher offered a response on the two-time Cy Young Award winner after a blockbuster contract report.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -8478,8 +8520,8 @@
   },
   {
     "thread_id": "thread-haitian-caregivers-face-job-loss-in-u-s-",
-    "title": "Black woman found hanging from tree was dead before body was 'staged', police say",
-    "category": "未分类",
+    "title": "Indonesian police remove 24 body bags from factory fire site",
+    "category": "文化体育",
     "events": [
       {
         "date": "20260906",
@@ -8501,6 +8543,13 @@
         "headline": "Black woman found hanging from tree was dead before body was 'staged', police say",
         "summary": "Tasia Fortune's body was found hanging from a tree on the grounds of an abandoned home in Jackson in August.",
         "category": "未分类"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-indonesian-police-remove-24-01",
+        "headline": "Indonesian police remove 24 body bags from factory fire site",
+        "summary": "Authorities in Java are searching for dozens of missing workers as they continue to battle remaining hotspots.",
+        "category": "文化体育"
       }
     ]
   },
@@ -9318,8 +9367,8 @@
   },
   {
     "thread_id": "thread-renoir-paintings-worth-millions-stolen-i",
-    "title": "Dave Stewart On The Unorthodox Way He Made His New Album",
-    "category": "安全与冲突",
+    "title": "Latest Tyrese Haliburton News Changes All-NBA And Contract Outlook For Pacers Star Guard",
+    "category": "文化体育",
     "events": [
       {
         "date": "20260909",
@@ -9334,6 +9383,13 @@
         "headline": "Dave Stewart On The Unorthodox Way He Made His New Album",
         "summary": "Eurythmics co-founder Dave Stewart's latest solo album, 'The Way It Was Back Then' was composed on the fly.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-latest-tyrese-haliburton-changes-01",
+        "headline": "Latest Tyrese Haliburton News Changes All-NBA And Contract Outlook For Pacers Star Guard",
+        "summary": "Pacers star Tyrese Haliburton may miss a few more games, at least. That impacts his chances to receive league awards and make more money in 2027.",
+        "category": "文化体育"
       }
     ]
   },
@@ -10452,7 +10508,7 @@
   },
   {
     "thread_id": "thread-royal-family-rift-after-popular-tv-news-",
-    "title": "AOC challenged over AIPAC’s influence on Democratic leadership",
+    "title": "Democrats win largest House majority since 1992 with North Carolina seat",
     "category": "未分类",
     "events": [
       {
@@ -10551,6 +10607,13 @@
         "event_cluster_id": "20261122-aoc-challenged-aipac-s-01",
         "headline": "AOC challenged over AIPAC’s influence on Democratic leadership",
         "summary": "US Representative AOC was challenged by an activist over her support for Hakeem Jeffries, in light of his ties to AIPAC.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-democrats-win-largest-house-01",
+        "headline": "Democrats win largest House majority since 1992 with North Carolina seat",
+        "summary": "At least 258 US House seats are now under Democratic control, with four more midterm races yet to be decided.",
         "category": "未分类"
       }
     ]
@@ -10935,8 +10998,8 @@
   },
   {
     "thread_id": "thread-us-legislators-push-ai-safety-laws-amid-",
-    "title": "South Korea's top scorer in tax accountancy exam admits cheating",
-    "category": "科技与AI",
+    "title": "Asian stock markets tumble as AI bubble fears mount",
+    "category": "经济与市场",
     "events": [
       {
         "date": "20260912",
@@ -11042,6 +11105,13 @@
         "headline": "South Korea's top scorer in tax accountancy exam admits cheating",
         "summary": "Han Won-seok, 34, confessed to using a hidden camera and AI to get a near-perfect mark on the significant test.",
         "category": "科技与AI"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-asian-stock-markets-tumble-01",
+        "headline": "Asian stock markets tumble as AI bubble fears mount",
+        "summary": "Stocks fall in South Korea, Taiwan, mainland China and Hong Kong as tech sell-off deepens.",
+        "category": "经济与市场"
       }
     ]
   },
@@ -11397,8 +11467,8 @@
   },
   {
     "thread_id": "thread-what-to-know-about-us-federal-reserve-s-",
-    "title": "Kenya cult leader Paul Mackenzie sentenced to 200 years",
-    "category": "社会与公共政策",
+    "title": "Miley Cyrus marries Maxx Morando in California ceremony",
+    "category": "未分类",
     "events": [
       {
         "date": "20260917",
@@ -11420,6 +11490,13 @@
         "headline": "Kenya cult leader Paul Mackenzie sentenced to 200 years",
         "summary": "A court in Kenya has sentenced Paul Mackenzie to 200 years in prison for the murders of 190 children and an adult. He told them to starve themselves to death as part of his apocalyptic religious cult.",
         "category": "社会与公共政策"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-miley-cyrus-marries-maxx-01",
+        "headline": "Miley Cyrus marries Maxx Morando in California ceremony",
+        "summary": "The couple have been together for four years and were engaged in 2025.",
+        "category": "未分类"
       }
     ]
   },
@@ -12027,7 +12104,7 @@
   },
   {
     "thread_id": "thread-ireland-s-data-protection-commission-fin",
-    "title": "Anthropic researcher claims AI-assisted solution to major unsolved math problem",
+    "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
     "category": "科技与AI",
     "events": [
       {
@@ -12098,6 +12175,13 @@
         "event_cluster_id": "20261122-anthropic-researcher-uses-ai-01",
         "headline": "Anthropic researcher claims AI-assisted solution to major unsolved math problem",
         "summary": "An Anthropic researcher claims to have solved a famous unsolved mathematics problem using the company's AI tool Claude. The proposed breakthrough could reshape mathematical research but requires independent verification. This marks the second recent claim by an AI company or affiliate of cracking a renowned math problem. Sources differ on emphasis: DW highlights the need for verification and AI ou",
+        "category": "科技与AI"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-san-francisco-enjoying-ai-01",
+        "headline": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
+        "summary": "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated.",
         "category": "科技与AI"
       }
     ]
@@ -12671,8 +12755,8 @@
   },
   {
     "thread_id": "thread-deadly-strike-hits-market-in-yemen-s-tai",
-    "title": "A 'Green Army' is out to thwart El Niño flooding",
-    "category": "气候与环境",
+    "title": "US Army plans emergency detonation of lead azide in Iowa despite court stay",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260928",
@@ -12701,6 +12785,13 @@
         "headline": "A 'Green Army' is out to thwart El Niño flooding",
         "summary": "In Nairobi, a city prone to floods, workers in the \"Green Army\" are making preparations to prevent disaster when El Niño arrives. (Image credit: Donwilson Odhiambo)",
         "category": "气候与环境"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-extremely-concerning-inside-us-01",
+        "headline": "US Army plans emergency detonation of lead azide in Iowa despite court stay",
+        "summary": "The US Army intends to detonate approximately four tonnes of lead azide at its Iowa ammunition plant using emergency powers. A court had previously ordered a stay on the detonation. The Army states swift action is necessary to protect personnel and nearby communities. Al Jazeera reports the plan involves lead azide specifically, while BBC describes the material as unstable explosives. Both sources",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -12734,8 +12825,8 @@
   },
   {
     "thread_id": "thread-seoul-summons-ukraine-envoy-over-north-k",
-    "title": "Three French police officers sentenced over racist assault on Black man",
-    "category": "文化体育",
+    "title": "Carlos Alcaraz Wins 1st ATP Finals Title To Join Elite Club",
+    "category": "未分类",
     "events": [
       {
         "date": "20260929",
@@ -12792,13 +12883,20 @@
         "headline": "Three French police officers sentenced over racist assault on Black man",
         "summary": "Paris criminal court finds racism was an aggravating factor in the 2020 assault of Black music producer Michel Zecler.",
         "category": "文化体育"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-carlos-alcaraz-wins-1st-01",
+        "headline": "Carlos Alcaraz Wins 1st ATP Finals Title To Join Elite Club",
+        "summary": "Alcaraz is just the fourth man ever to win all four Grand Slam titles and the ATP Finals, joining Andre Agassi, Novak Djokovic and Roger Federer.",
+        "category": "未分类"
       }
     ]
   },
   {
     "thread_id": "thread-watch-from-launch-to-fiery-splashdown-sp",
-    "title": "‘Hunger Games: Sunrise On The Reaping’ Eyes $110 Million Opening Weekend",
-    "category": "未分类",
+    "title": "‘The Hunger Games: Sunrise On The Reaping’ Grosses $120 Million For One Of 2026’s Strongest Debuts",
+    "category": "文化体育",
     "events": [
       {
         "date": "20260929",
@@ -12848,6 +12946,13 @@
         "headline": "‘Hunger Games: Sunrise On The Reaping’ Eyes $110 Million Opening Weekend",
         "summary": "The prequel “The Hunger Games: Sunrise on the Reaping” is projected to earn $110 million in its opening weekend after earning an estimated $51 million on Friday.",
         "category": "未分类"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-hunger-games-sunrise-reaping-01",
+        "headline": "‘The Hunger Games: Sunrise On The Reaping’ Grosses $120 Million For One Of 2026’s Strongest Debuts",
+        "summary": "The prequel to Suzanne Collins’ beloved young adult series became one of only five films to gross over $100 million in its first weekend this year.",
+        "category": "文化体育"
       }
     ]
   },
@@ -13224,8 +13329,8 @@
   },
   {
     "thread_id": "thread-south-korea-lost-shark-draws-over-half-a",
-    "title": "Trump touts meeting with Xi and Putin but offers little results",
-    "category": "未分类",
+    "title": "US intelligence chief defends Trump’s comments calling Putin his ‘friend’",
+    "category": "国际政治",
     "events": [
       {
         "date": "20261001",
@@ -13268,6 +13373,13 @@
         "headline": "Trump touts meeting with Xi and Putin but offers little results",
         "summary": "At a White House press conference Friday, Trump offered little in actual results of the meetings, beyond a joint statement on unity over some issues. (Image credit: Kevin Dietsch)",
         "category": "未分类"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-us-intelligence-chief-defends-01",
+        "headline": "US intelligence chief defends Trump’s comments calling Putin his ‘friend’",
+        "summary": "US Director of National Intelligence Jay Clayton says Trump s comments were entirely appropriate in context of summit.",
+        "category": "国际政治"
       }
     ]
   },
@@ -15100,7 +15212,7 @@
   },
   {
     "thread_id": "thread-two-separate-fbi-operations-reported-bev",
-    "title": "Two unrelated articles: comedian Leanne Morgan and NFL Jets vs Justin Herbert",
+    "title": "Two unrelated articles: Messi and Inter Miami; The Gilded Age episode",
     "category": "文化体育",
     "events": [
       {
@@ -15129,6 +15241,13 @@
         "event_cluster_id": "20261122-comedian-leanne-morgan-gets-01",
         "headline": "Two unrelated articles: comedian Leanne Morgan and NFL Jets vs Justin Herbert",
         "summary": "Forbes reports that comedian Leanne Morgan has used her personal experiences with weight and perimenopause in her stand-up for 27 years. New York Post analyzes the New York Jets' opportunity to exploit quarterback Justin Herbert's high interception rate. The sources address separate topics with no common event.",
+        "category": "文化体育"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-it-looks-like-messi-01",
+        "headline": "Two unrelated articles: Messi and Inter Miami; The Gilded Age episode",
+        "summary": "Forbes reports that Lionel Messi appears to be running Inter Miami and suggests blame for the team's playoff exit may flow in his direction. New York Post discusses the ending of The Gilded Age season 4 episode 4, questioning whether the character Marian is pregnant. The two articles cover completely different events with no overlap in subject matter.",
         "category": "文化体育"
       }
     ]
@@ -15373,7 +15492,7 @@
   },
   {
     "thread_id": "thread-cop31-has-opened-in-turkiye-amid-war-dri",
-    "title": "COP31 has opened in Turkiye amid war-driven energy disruptions and a renewed reliance on fossil fuels.",
+    "title": "Energy Watchdog Forecasts Data Center Revolution: Gas, Solar, Coal In",
     "category": "气候与环境",
     "events": [
       {
@@ -15381,6 +15500,13 @@
         "event_cluster_id": "20261110-cop31-opens-energy-crisis-01",
         "headline": "COP31 has opened in Turkiye amid war-driven energy disruptions and a renewed reliance on fossil fuels.",
         "summary": "COP31 has opened in Turkiye amid war-driven energy disruptions and a renewed reliance on fossil fuels.",
+        "category": "气候与环境"
+      },
+      {
+        "date": "20261123",
+        "event_cluster_id": "20261123-energy-watchdog-forecasts-data-01",
+        "headline": "Energy Watchdog Forecasts Data Center Revolution: Gas, Solar, Coal In",
+        "summary": "Global changes in power sources, solar PV, nuclear, and natural gas, are documented by IEA in its World Energy Outlook. U.S., EU, and China are featured.",
         "category": "气候与环境"
       }
     ]
