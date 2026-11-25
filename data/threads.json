@@ -3249,8 +3249,8 @@
   },
   {
     "thread_id": "thread-us-energy-secretary-signs-oil-deal-in-ve",
-    "title": "Zelenskyy thanks Trump for resumed intelligence sharing after US Starlink ‘message’",
-    "category": "安全与冲突",
+    "title": "Todd Blanche declines to confirm if Nvidia’s Jensen Huang was investigated",
+    "category": "未分类",
     "events": [
       {
         "date": "20260902",
@@ -3321,6 +3321,13 @@
         "headline": "Zelenskyy thanks Trump for resumed intelligence sharing after US Starlink ‘message’",
         "summary": "Two people killed and at least 17 injured as Russia and Ukraine continue to trade strikes on power infrastructure Volodymyr Zelenskyy on Sunday thanked the Trump administration for resuming intelligence sharing between the two countries, but maintained the US had intentionally throttled its Starlink satellite internet access so that Donald Trump could send a “message” in his ongoing feud with the ",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-todd-blanche-declines-confirm-01",
+        "headline": "Todd Blanche declines to confirm if Nvidia’s Jensen Huang was investigated",
+        "summary": "The US attorney general refused to discuss claims by Donald Trump that his administration conducted a thorough probe.",
+        "category": "未分类"
       }
     ]
   },
@@ -4222,7 +4229,7 @@
   },
   {
     "thread_id": "thread-david-bowie-xr-documentary-debuts-at-ven",
-    "title": "The U.K. and EU hold a rare summit to strengthen ties",
+    "title": "Who really owns the Albanian land Jared Kushner wants to turn into a 5-star resort",
     "category": "国际政治",
     "events": [
       {
@@ -4279,6 +4286,13 @@
         "event_cluster_id": "20261121-u-k-eu-hold-01",
         "headline": "The U.K. and EU hold a rare summit to strengthen ties",
         "summary": "A decade after the people of Britain voted to leave the European Union, top EU officials are meeting with Prime Minister Andy Burnham on Friday, looking to mend more fences. (Image credit: Stefan Rousseau)",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-who-really-owns-albanian-01",
+        "headline": "Who really owns the Albanian land Jared Kushner wants to turn into a 5-star resort",
+        "summary": "Albania's Prime Minister Edi Rama has vowed that Kushner's resort project will go ahead as planned. But an ongoing investigation by Albania's state prosecutor into forged land titles could halt the project. (Image credit: Rob Schmitz/NPR)",
         "category": "国际政治"
       }
     ]
@@ -5902,8 +5916,8 @@
   },
   {
     "thread_id": "thread-独立电影与f1意大利大奖赛2026年相关报道概述",
-    "title": "Barcelona erupts in violence after general strike",
-    "category": "安全与冲突",
+    "title": "Protesters clash with police over Venezuela’s poor minimum wage",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260902",
@@ -6009,6 +6023,13 @@
         "headline": "Barcelona erupts in violence after general strike",
         "summary": "Protesters hurled fireworks at police and set rubbish bins ablaze in Barcelona after Spain’s general strike.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-protesters-clash-police-venezuela-01",
+        "headline": "Protesters clash with police over Venezuela’s poor minimum wage",
+        "summary": "Labour organisers shared videos of police violently clashing with protesters near Venezuela’s presidential palace.",
+        "category": "国际政治"
       }
     ]
   },
@@ -6469,8 +6490,8 @@
   },
   {
     "thread_id": "thread-tiger-woods-pleads-guilty-to-reckless-dr",
-    "title": "Jensen Huang’s spectacular fall shows how quickly reputations can be destroyed.",
-    "category": "文化体育",
+    "title": "What Jensen Huang's return teaches China's Xi about Trump",
+    "category": "未分类",
     "events": [
       {
         "date": "20260902",
@@ -6555,6 +6576,13 @@
         "headline": "Jensen Huang’s spectacular fall shows how quickly reputations can be destroyed.",
         "summary": "Within days, Huang's status as a seemingly untouchable figure leading the global tech race has crumbled.",
         "category": "文化体育"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-what-jensen-huang-s-01",
+        "headline": "What Jensen Huang's return teaches China's Xi about Trump",
+        "summary": "Huang being back at the helm of Nvidia is no guarantee of relief for Beijing.",
+        "category": "未分类"
       }
     ]
   },
@@ -7148,7 +7176,7 @@
   },
   {
     "thread_id": "thread-india-rejects-hague-arbitration-ruling-o",
-    "title": "Houthis advance in Yemen as government forces move to defend Aden",
+    "title": "Rebel group retreats in DR Congo after heavy clashes with government forces",
     "category": "国际政治",
     "events": [
       {
@@ -7261,6 +7289,13 @@
         "event_cluster_id": "20261116-houthis-advance-yemen-government-01",
         "headline": "Houthis advance in Yemen as government forces move to defend Aden",
         "summary": "An advance by the Houthi armed group in Yemen is threatening one of the government’s last strongholds.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-rebel-group-retreats-dr-01",
+        "headline": "Rebel group retreats in DR Congo after heavy clashes with government forces",
+        "summary": "CRP halts advance towards Bunia, citing commitments made during Ugandan-mediated talks with government.",
         "category": "国际政治"
       }
     ]
@@ -7967,7 +8002,7 @@
   },
   {
     "thread_id": "thread-nyc-mayor-mamdani-bans-ai-use-for-younge",
-    "title": "Targeted by U.S., Armed Group Strikes Back in Colombia",
+    "title": "Gunmen hold dozens hostage in Colombia supermarket",
     "category": "安全与冲突",
     "events": [
       {
@@ -8003,6 +8038,13 @@
         "event_cluster_id": "20261110-targeted-u-s-armed-01",
         "headline": "Targeted by U.S., Armed Group Strikes Back in Colombia",
         "summary": "Members of the National Liberation Army, Colombia’s oldest active leftist rebel group, in Arauca, Colombia, in July.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-gunmen-hold-dozens-hostage-01",
+        "headline": "Gunmen hold dozens hostage in Colombia supermarket",
+        "summary": "A group of armed men is holding around 20 people hostage in Cartagena, Colombia.",
         "category": "安全与冲突"
       }
     ]
@@ -9367,7 +9409,7 @@
   },
   {
     "thread_id": "thread-renoir-paintings-worth-millions-stolen-i",
-    "title": "Latest Tyrese Haliburton News Changes All-NBA And Contract Outlook For Pacers Star Guard",
+    "title": "Arsenal and Dortmund draw 1-1 as Gyokeres goes from hero to villain",
     "category": "文化体育",
     "events": [
       {
@@ -9389,6 +9431,13 @@
         "event_cluster_id": "20261123-latest-tyrese-haliburton-changes-01",
         "headline": "Latest Tyrese Haliburton News Changes All-NBA And Contract Outlook For Pacers Star Guard",
         "summary": "Pacers star Tyrese Haliburton may miss a few more games, at least. That impacts his chances to receive league awards and make more money in 2027.",
+        "category": "文化体育"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-arsenal-dortmund-draw-1-01",
+        "headline": "Arsenal and Dortmund draw 1-1 as Gyokeres goes from hero to villain",
+        "summary": "Arsenal dominate the chances as Borussia Dortmund fight back for a 1-1 draw in football s Champions League.",
         "category": "文化体育"
       }
     ]
@@ -10431,8 +10480,8 @@
   },
   {
     "thread_id": "thread-china-cargo-ship-fire-kills-at-least-25",
-    "title": "Turkey steel factory blast kills at least 17 people",
-    "category": "文化体育",
+    "title": "Israeli strike kills four people in Gaza",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260911",
@@ -10454,6 +10503,13 @@
         "headline": "Turkey steel factory blast kills at least 17 people",
         "summary": "Eyewitnesses say the explosion shook the ground, with one believing an earthquake had hit near the Habas Demir Celik plant in Aliaga.",
         "category": "文化体育"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-israeli-strike-kills-four-01",
+        "headline": "Israeli strike kills four people in Gaza",
+        "summary": "An Israeli airstrike on an apartment building in the Shati refugee camp has killed at least four people.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -10998,7 +11054,7 @@
   },
   {
     "thread_id": "thread-us-legislators-push-ai-safety-laws-amid-",
-    "title": "Asian stock markets tumble as AI bubble fears mount",
+    "title": "Asia’s stock markets dive as doubts swirl over AI boom",
     "category": "经济与市场",
     "events": [
       {
@@ -11111,6 +11167,20 @@
         "event_cluster_id": "20261123-asian-stock-markets-tumble-01",
         "headline": "Asian stock markets tumble as AI bubble fears mount",
         "summary": "Stocks fall in South Korea, Taiwan, mainland China and Hong Kong as tech sell-off deepens.",
+        "category": "经济与市场"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-how-cautious-investors-struggling-01",
+        "headline": "How cautious investors are struggling to avoid the AI bubble",
+        "summary": "From Nvidia to Coreweave, AI and tech stocks have swung sharply in recent months. Some investors still see plenty of room to run, while others are trying to diversify — and finding it harder than expected.",
+        "category": "科技与AI"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-asia-s-stock-markets-01",
+        "headline": "Asia’s stock markets dive as doubts swirl over AI boom",
+        "summary": "Markets fall sharply in Japan, South Korea and Taiwan in latest tech-led sell-off.",
         "category": "经济与市场"
       }
     ]
@@ -12489,7 +12559,7 @@
   },
   {
     "thread_id": "thread-reporter-s-notebook-call-for-a-free-iran",
-    "title": "African Miss Universe beauty queens in limbo as US visa restrictions bite",
+    "title": "South Africa convicts Zimbabwean who tried to fight Ukraine for Russia",
     "category": "未分类",
     "events": [
       {
@@ -12539,6 +12609,13 @@
         "event_cluster_id": "20261114-african-miss-universe-beauty-01",
         "headline": "African Miss Universe beauty queens in limbo as US visa restrictions bite",
         "summary": "Hall has been seeking a US visa in South Africa as other African beauty queens face similar hurdles.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-south-africa-convicts-zimbabwean-01",
+        "headline": "South Africa convicts Zimbabwean who tried to fight Ukraine for Russia",
+        "summary": "The Zimbabwean man was arrested on November 8 at a Johannesburg airport while attempting to board a flight to Russia.",
         "category": "未分类"
       }
     ]
@@ -13385,8 +13462,8 @@
   },
   {
     "thread_id": "thread-what-a-pearly-king-taught-me-about-cockn",
-    "title": "Pope urges end to Amazon deforestation",
-    "category": "安全与冲突",
+    "title": "The 160-page volume, \"The Private Diary of Pope Francis,\" was compiled by Cardinal Victor Fernandez and spans entries fr",
+    "category": "未分类",
     "events": [
       {
         "date": "20261002",
@@ -13457,6 +13534,13 @@
         "headline": "Pope urges end to Amazon deforestation",
         "summary": "Pope Leo XIV warns deforestation and illegal mining are threatening the Amazon rainforest and the local communities.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-pope-francis-diary-reveals-01",
+        "headline": "The 160-page volume, \"The Private Diary of Pope Francis,\" was compiled by Cardinal Victor Fernandez and spans entries fr",
+        "summary": "Published extracts from the late pontiff's diary claim one of the visions happened \"in the choir loft\" during Mass.",
+        "category": "未分类"
       }
     ]
   },
@@ -13518,8 +13602,8 @@
   },
   {
     "thread_id": "thread-icc-ends-contract-with-french-insurer-am",
-    "title": "Marcos Is Hosting Trump on Grounds Where He Spent Much of His Childhood",
-    "category": "国际政治",
+    "title": "Colombian president blames ex-FARC rebels for car bomb blast",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261002",
@@ -13562,6 +13646,13 @@
         "headline": "Marcos Is Hosting Trump on Grounds Where He Spent Much of His Childhood",
         "summary": "President Ferdinand Marcos Jr. at Malacañang Palace in Manila in July.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-colombian-president-blames-ex-01",
+        "headline": "Colombian president blames ex-FARC rebels for car bomb blast",
+        "summary": "Colombian President De la Espriella blames the FARC for plotting a bombing that injured tens and pledges to retaliate.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -13658,8 +13749,8 @@
   },
   {
     "thread_id": "thread-rescuers-suspend-search-for-survivors-af",
-    "title": "Qantas flight grounded after bedbug outbreak",
-    "category": "未分类",
+    "title": "Australia’s security pact with Solomon Islands a blow to China’s influence in the Pacific",
+    "category": "国际政治",
     "events": [
       {
         "date": "20261005",
@@ -13674,12 +13765,19 @@
         "headline": "Qantas flight grounded after bedbug outbreak",
         "summary": "The flight from Italy to Australia was cancelled after passengers on the plane's previous journey complained of bug bites.",
         "category": "未分类"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-australia-s-security-pact-01",
+        "headline": "Australia’s security pact with Solomon Islands a blow to China’s influence in the Pacific",
+        "summary": "Anthony Albanese and Matthew Wale sign new treaty as Solomon Islands PM states his country no longer ‘a source of uncertainty and doubt in the region’ The Solomon Islands prime minister says the days of his country being an uncertain partner in the Pacific are over as he signed a sweeping agreement to make Australia his country’s primary security partner and limit ties with China. Matthew Wale sig",
+        "category": "国际政治"
       }
     ]
   },
   {
     "thread_id": "thread-former-bachelor-star-sam-wood-charged-wi",
-    "title": "Mexican drug lord on FBI's 10 most wanted list arrested in shoot-out",
+    "title": "2 Men Arrested on Suspicion of Breaking Into Prince William and Kate’s Country Home",
     "category": "未分类",
     "events": [
       {
@@ -13708,6 +13806,13 @@
         "event_cluster_id": "20261122-mexican-drug-lord-fbi-01",
         "headline": "Mexican drug lord on FBI's 10 most wanted list arrested in shoot-out",
         "summary": "Fausto Isidro \"Chapo Idisro\" Meza Flores, who is accused of drug trafficking and torture, is detained after gun fight with authorities.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-2-men-arrested-suspicion-01",
+        "headline": "2 Men Arrested on Suspicion of Breaking Into Prince William and Kate’s Country Home",
+        "summary": "Anmer Hall on the Sandringham Estate in Norfolk, England, in 2013. The 10-bedroom house was given to William and Catherine as a wedding present by Queen Elizabeth II.",
         "category": "未分类"
       }
     ]
@@ -14057,8 +14162,8 @@
   },
   {
     "thread_id": "thread-zelenskyy-welcomes-us-announced-energy-c",
-    "title": "Russia targets Kyiv crossings days after Ukraine hits Crimean Bridge",
-    "category": "社会与公共政策",
+    "title": "Russia's own figures show almost 500,000 deaths in war in Ukraine",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261012",
@@ -14157,6 +14262,13 @@
         "headline": "Russia targets Kyiv crossings days after Ukraine hits Crimean Bridge",
         "summary": "Russia launched one of its biggest air attacks yet as it rejected the prospect of security guarantees for Ukraine.",
         "category": "社会与公共政策"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-russia-s-own-figures-01",
+        "headline": "Russia's own figures show almost 500,000 deaths in war in Ukraine",
+        "summary": "Leaked data reveal how the full-scale invasion of Ukraine has fundamentally changed mortality patterns in Russia.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -15212,7 +15324,7 @@
   },
   {
     "thread_id": "thread-two-separate-fbi-operations-reported-bev",
-    "title": "Two unrelated articles: Messi and Inter Miami; The Gilded Age episode",
+    "title": "Three Unrelated Entertainment and Lifestyle Stories from Forbes and New York Times",
     "category": "文化体育",
     "events": [
       {
@@ -15248,6 +15360,13 @@
         "event_cluster_id": "20261123-it-looks-like-messi-01",
         "headline": "Two unrelated articles: Messi and Inter Miami; The Gilded Age episode",
         "summary": "Forbes reports that Lionel Messi appears to be running Inter Miami and suggests blame for the team's playoff exit may flow in his direction. New York Post discusses the ending of The Gilded Age season 4 episode 4, questioning whether the character Marian is pregnant. The two articles cover completely different events with no overlap in subject matter.",
+        "category": "文化体育"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-ejae-celebrates-christmas-york-01",
+        "headline": "Three Unrelated Entertainment and Lifestyle Stories from Forbes and New York Times",
+        "summary": "The provided articles cover three distinct topics: singer EJAE performing at Macy's Parade and a holiday concert, Disney+/Hulu's upcoming K-drama 'Portraits of Delusion' premiering in January, and New York Times recommendations for craft retreats including knitting and pottery. Sources do not cover the same event.",
         "category": "文化体育"
       }
     ]
@@ -15513,7 +15632,7 @@
   },
   {
     "thread_id": "thread-bulgaria-highway-pileup-kills-12-dozens-",
-    "title": "Bulgaria highway pileup kills 12, dozens injured: PM",
+    "title": "NFL Week 12 Thanksgiving Eve Best Player Props—Rams Vs. Packers",
     "category": "未分类",
     "events": [
       {
@@ -15521,6 +15640,13 @@
         "event_cluster_id": "20261111-bulgaria-highway-pileup-kills-01",
         "headline": "Bulgaria highway pileup kills 12, dozens injured: PM",
         "summary": "At least 12 people were killed and dozens injured in a series of crashes caused by thick fog in Bulgaria. Police, firefighters and paramedics were dispatched to the scene for the rescue operation.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-nfl-12-thanksgiving-eve-01",
+        "headline": "NFL Week 12 Thanksgiving Eve Best Player Props—Rams Vs. Packers",
+        "summary": "Check out two receiving yards props that are the most appealing player props for the NFL Week 12 Thanksgiving Eve matchup between the Rams and the Packers.",
         "category": "未分类"
       }
     ]
@@ -15802,6 +15928,48 @@
         "headline": "ZOMOZ Mezcal And Teuscher Partner To Craft Mezcal-Infused Truffles",
         "summary": "ZOMOZ mezcal founder Diego De La Vega is expanding his brand portfolio through a partnership with the famed Swiss chocolatier, combining mezcal with luxury truffles.",
         "category": "未分类"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-nato-responds-to-reports-of-russian-nucl",
+    "title": "NATO responds to reports of Russian nuclear satellite plans as experts explain space nuclear risks",
+    "category": "安全与冲突",
+    "events": [
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-what-happens-if-nuclear-01",
+        "headline": "NATO responds to reports of Russian nuclear satellite plans as experts explain space nuclear risks",
+        "summary": "German media reported that Russia plans to launch a satellite with a nuclear warhead into space in coming weeks. NATO Secretary General vowed to defend against space threats following these reports. Earth's atmosphere provides protection from nuclear blasts in space, but satellites remain vulnerable to radiation damage. Radiation effects on satellites can persist for extended periods. Technical me",
+        "category": "安全与冲突"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-pakistani-astronaut-launches-into-space-",
+    "title": "Pakistani astronaut launches into space aboard Chinese rocket",
+    "category": "未分类",
+    "events": [
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-pakistani-astronaut-launches-space-01",
+        "headline": "Pakistani astronaut launches into space aboard Chinese rocket",
+        "summary": "Pakistani astronaut Muhammad Zeeshan Ali has launched into space aboard a Chinese rocket.",
+        "category": "未分类"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-iranian-singer-parastoo-ahmadi-receives-",
+    "title": "Iranian singer Parastoo Ahmadi receives 74 lashes for 2024 YouTube concert without hijab",
+    "category": "社会与公共政策",
+    "events": [
+      {
+        "date": "20261125",
+        "event_cluster_id": "20261125-iran-whips-singer-parastoo-01",
+        "headline": "Iranian singer Parastoo Ahmadi receives 74 lashes for 2024 YouTube concert without hijab",
+        "summary": "Iranian authorities administered 74 lashes to singer Parastoo Ahmadi as punishment for a 2024 virtual concert streamed on YouTube. The performance drew ire from Islamic Republic authorities because Ahmadi sang without wearing the mandatory hijab. Both sources confirm the punishment and the online concert as the catalyst. The New York Times specifies the lack of hijab as the direct cause, while Al ",
+        "category": "社会与公共政策"
       }
     ]
   }
