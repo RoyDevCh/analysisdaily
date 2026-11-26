@@ -120,7 +120,7 @@
   },
   {
     "thread_id": "thread-germany-says-russia-preparing-hybrid-att",
-    "title": "Russian warship sinks in Benghazi after suspected Ukrainian drone attack",
+    "title": "Libyan Forces Threaten Retaliation Over Ukraine’s Attack on Russian Ships",
     "category": "安全与冲突",
     "events": [
       {
@@ -205,6 +205,13 @@
         "event_cluster_id": "20261123-russian-warship-sinks-benghazi-01",
         "headline": "Russian warship sinks in Benghazi after suspected Ukrainian drone attack",
         "summary": "No one has claimed responsibility for the strike on the vessel, which had docked on its way back to Russia A Russian warship docked in the Libyan port city of Benghazi was struck in the early hours of Sunday in a suspected Ukrainian sea drone attack, causing a dramatic night-time explosion and the sinking of the vessel. The strike severely damaged the Merkury, a Russian navy corvette that had stop",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-libyan-forces-threaten-retaliation-01",
+        "headline": "Libyan Forces Threaten Retaliation Over Ukraine’s Attack on Russian Ships",
+        "summary": "A satellite image showing a capsized Russian corvette off Benghazi, Libya, on Sunday.",
         "category": "安全与冲突"
       }
     ]
@@ -722,7 +729,7 @@
   },
   {
     "thread_id": "thread-mark-carney-tells-us-to-start-being-seri",
-    "title": "Iran war live: Houthis escalate attacks on Saudi capital",
+    "title": "Defending Aden, Yemen’s Holdout Against the Houthis",
     "category": "安全与冲突",
     "events": [
       {
@@ -884,6 +891,13 @@
         "event_cluster_id": "20261120-iran-war-live-houthis-01",
         "headline": "Iran war live: Houthis escalate attacks on Saudi capital",
         "summary": "Houthi missile fire has rocked Riyadh s financial centre as the Iran war leaves lasting marks on global energy.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-defending-aden-yemen-s-01",
+        "headline": "Defending Aden, Yemen’s Holdout Against the Houthis",
+        "summary": "The war in Iran has reignited Yemen’s decade-old civil war. Saudi-backed troops are scrambling to defend against advancing Houthi fighters as the wounded are taken to the port city of Aden, the government’s provisional capital.",
         "category": "安全与冲突"
       }
     ]
@@ -3753,8 +3767,8 @@
   },
   {
     "thread_id": "thread-u-s-and-iran-exchange-military-strikes",
-    "title": "Gas Prices Are High Now, but for Many Americans They Were Even Higher in the Past",
-    "category": "安全与冲突",
+    "title": "Dozens were killed and injured when a truck carrying gas cylinders caught fire near Cairo’s Ring Road.",
+    "category": "文化体育",
     "events": [
       {
         "date": "20260902",
@@ -3846,6 +3860,13 @@
         "headline": "Gas Prices Are High Now, but for Many Americans They Were Even Higher in the Past",
         "summary": "Gas prices have surged amid the Iran conflict, but adjusted for inflation and wages, 2008 was costlier.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-deadly-truck-fire-latest-01",
+        "headline": "Dozens were killed and injured when a truck carrying gas cylinders caught fire near Cairo’s Ring Road.",
+        "summary": "Dozens were killed and injured when a truck carrying gas cylinders caught fire near Cairo’s Ring Road.",
+        "category": "文化体育"
       }
     ]
   },
@@ -4586,8 +4607,8 @@
   },
   {
     "thread_id": "thread-danish-farmers-protest-fertilizer-restri",
-    "title": "Multiple reports highlight ongoing challenges facing global agricultural sectors",
-    "category": "经济与市场",
+    "title": "Two separate climate-related reports: Kilimanjaro climbing conditions and Delhi nighttime heat",
+    "category": "气候与环境",
     "events": [
       {
         "date": "20260902",
@@ -4637,6 +4658,13 @@
         "headline": "Multiple reports highlight ongoing challenges facing global agricultural sectors",
         "summary": "Three separate reports detail difficulties encountered by farmers in different regions. In Yemen, farmers rely on date harvests amid poor infrastructure and climate constraints. A global study commissioned by Pesticide Action Network found an estimated 402-433 million cases of unintentional acute pesticide poisoning annually, with approximately 11,000 deaths per year. In Denmark, farmers drove tra",
         "category": "经济与市场"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-greetings-mount-kilimanjaro-africa-01",
+        "headline": "Two separate climate-related reports: Kilimanjaro climbing conditions and Delhi nighttime heat",
+        "summary": "NPR reports on climbing conditions at Mount Kilimanjaro in Africa, describing temperature contrasts. The New York Times reports on extreme nighttime heat in Delhi's dense neighborhoods in India. The articles cover different geographic locations and climate phenomena.",
+        "category": "气候与环境"
       }
     ]
   },
@@ -5720,8 +5748,8 @@
   },
   {
     "thread_id": "thread-bosnian-serb-war-criminal-ratko-mladic-d",
-    "title": "Women will hold half of legislative seats in a record six states in 2027.",
-    "category": "国际政治",
+    "title": "In Afghanistan, no female doctor often means no treatment for women",
+    "category": "未分类",
     "events": [
       {
         "date": "20260902",
@@ -5785,6 +5813,13 @@
         "headline": "Women will hold half of legislative seats in a record six states in 2027.",
         "summary": "Women will hold half of legislative seats in a record six states in 2027. But their growing political representation reveals a sharp divide between the two major parties.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-afghanistan-no-female-doctor-01",
+        "headline": "In Afghanistan, no female doctor often means no treatment for women",
+        "summary": "Millions of women in Afghanistan, particularly pregnant women, are suffering under Taliban restrictions and are increasingly losing access to life-saving medical care.",
+        "category": "未分类"
       }
     ]
   },
@@ -8681,8 +8716,8 @@
   },
   {
     "thread_id": "thread-u-s-consumer-concerns-over-imported-meat",
-    "title": "Drones, Texts and Diversions: How Mexico Captured a Most Wanted Man",
-    "category": "安全与冲突",
+    "title": "Mexico Investigates Possible Cartel Links of Prosecutor Who Aided C.I.A.",
+    "category": "未分类",
     "events": [
       {
         "date": "20260906",
@@ -8718,6 +8753,13 @@
         "headline": "Drones, Texts and Diversions: How Mexico Captured a Most Wanted Man",
         "summary": "Mexican soldiers on Saturday driving past a burned cargo truck on the highway between the cities of Guasave and Guamúchil in the Sinaloa State, Mexico.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-mexico-investigates-possible-cartel-01",
+        "headline": "Mexico Investigates Possible Cartel Links of Prosecutor Who Aided C.I.A.",
+        "summary": "The U.S.-Mexico border seen from Ciudad Juárez, Mexico, earlier this year.",
+        "category": "未分类"
       }
     ]
   },
@@ -8849,7 +8891,7 @@
   },
   {
     "thread_id": "thread-anak-krakatau-eruptions-disrupt-flights-",
-    "title": "Ash from Mount Etna grounds flights at Sicily airport",
+    "title": "FedEx plane overshoots Miami runway, with flights briefly suspended at airport",
     "category": "未分类",
     "events": [
       {
@@ -8864,6 +8906,13 @@
         "event_cluster_id": "20260916-ash-mount-etna-grounds-01",
         "headline": "Ash from Mount Etna grounds flights at Sicily airport",
         "summary": "All flights are suspended from one of Italy's busiest airports until Tuesday night.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-fedex-plane-overshoots-miami-01",
+        "headline": "FedEx plane overshoots Miami runway, with flights briefly suspended at airport",
+        "summary": "The brief ground stop comes on the day before the US Thanksgiving holiday, one of the busiest travel days of the year.",
         "category": "未分类"
       }
     ]
@@ -8947,8 +8996,8 @@
   },
   {
     "thread_id": "thread-two-separate-plane-crashes-in-the-united",
-    "title": "SpaceX Starship launch fails to recover booster",
-    "category": "科技与AI",
+    "title": "Gordon Ramsay to Host Revival of BBC’s ‘Top Gear’",
+    "category": "未分类",
     "events": [
       {
         "date": "20260907",
@@ -8984,6 +9033,13 @@
         "headline": "SpaceX Starship launch fails to recover booster",
         "summary": "SpaceX launched its Starship rocket in a test intended to catch and reuse both stages. The booster did not achieve a controlled catch and was lost over the Gulf of Mexico. The upper stage continued into orbit. BBC reports the catch attempt was aborted and the booster fell into the ocean. DW notes the booster exploded during descent.",
         "category": "科技与AI"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-gordon-ramsay-host-revival-01",
+        "headline": "Gordon Ramsay to Host Revival of BBC’s ‘Top Gear’",
+        "summary": "Gordon Ramsay, standing on the left of The Stig, will be the new host for a revived ‘Top Gear’ on BBC.",
+        "category": "未分类"
       }
     ]
   },
@@ -9332,8 +9388,8 @@
   },
   {
     "thread_id": "thread-israeli-strikes-in-southern-lebanese-vil",
-    "title": "Netanyahu rallies Likud voters with megaphone in shopping mall",
-    "category": "国际政治",
+    "title": "Israeli judges recommend dropping most serious charges against Netanyahu.",
+    "category": "未分类",
     "events": [
       {
         "date": "20260908",
@@ -9404,6 +9460,13 @@
         "headline": "Netanyahu rallies Likud voters with megaphone in shopping mall",
         "summary": "Israeli Prime Minister Benjamin Netanyahu has urged voters to back his Likud party minutes before polls close.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-judges-recommend-prosecutors-end-01",
+        "headline": "Israeli judges recommend dropping most serious charges against Netanyahu.",
+        "summary": "Israeli judges have ruled there is little prospect Benjamin Netanyahu will be convicted of corruption.",
+        "category": "未分类"
       }
     ]
   },
@@ -10865,8 +10928,8 @@
   },
   {
     "thread_id": "thread-houthi-advance-in-yemen-is-about-more-th",
-    "title": "North Korea expanded uranium enrichment plant, says IAEA head",
-    "category": "未分类",
+    "title": "North Korea expels Swiss diplomat in sanctions row",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260912",
@@ -10972,6 +11035,13 @@
         "headline": "North Korea expanded uranium enrichment plant, says IAEA head",
         "summary": "IAEA chief Rafael Grossi has said the ongoing expansion of North Korea's uranium enrichment program remains \"a cause for serious concern.\"",
         "category": "未分类"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-north-korea-expels-swiss-01",
+        "headline": "North Korea expels Swiss diplomat in sanctions row",
+        "summary": "Swiss officials said relations would be kept through North Korea's embassy in Bern, and its own embassy in Beijing.",
+        "category": "国际政治"
       }
     ]
   },
@@ -11537,7 +11607,7 @@
   },
   {
     "thread_id": "thread-what-to-know-about-us-federal-reserve-s-",
-    "title": "Miley Cyrus marries Maxx Morando in California ceremony",
+    "title": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
     "category": "未分类",
     "events": [
       {
@@ -11566,6 +11636,13 @@
         "event_cluster_id": "20261123-miley-cyrus-marries-maxx-01",
         "headline": "Miley Cyrus marries Maxx Morando in California ceremony",
         "summary": "The couple have been together for four years and were engaged in 2025.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-images-asteroid-targeted-test-01",
+        "headline": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
+        "summary": "The asteroid's surface was transformed after a spacecraft was deliberately crashed into it four years ago",
         "category": "未分类"
       }
     ]
@@ -11775,8 +11852,8 @@
   },
   {
     "thread_id": "thread-a-new-report-from-the-government-account",
-    "title": "National Dog Show Turns 25 With 3 New Breeds On Thanksgiving",
-    "category": "未分类",
+    "title": "Macy's postpones Thanksgiving parade due to severe weather",
+    "category": "气候与环境",
     "events": [
       {
         "date": "20260918",
@@ -11812,6 +11889,20 @@
         "headline": "National Dog Show Turns 25 With 3 New Breeds On Thanksgiving",
         "summary": "Three new breeds join the National Dog Show for its 25th anniversary on Thanksgiving. Meet the dogs making their debut and find out when and where to watch.",
         "category": "未分类"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-how-american-thanksgiving-took-01",
+        "headline": "How American Thanksgiving took root -- and evolved -- in Liberia",
+        "summary": "The first settlers of Liberia were African Americans who brought along the holiday of Thanksgiving — which has evolved to reflect the history and identity of this new nation. (Image credit: Eddie Raynes)",
+        "category": "未分类"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-macy-s-postpones-thanksgiving-01",
+        "headline": "Macy's postpones Thanksgiving parade due to severe weather",
+        "summary": "The was the first time ever that the iconic celebration was delayed because of storms. New York expects damaging winds and heavy rainfall over the Thanksgiving holiday.",
+        "category": "气候与环境"
       }
     ]
   },
@@ -12174,8 +12265,8 @@
   },
   {
     "thread_id": "thread-ireland-s-data-protection-commission-fin",
-    "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
-    "category": "科技与AI",
+    "title": "Ahead of local elections, Taiwan is seeing a surge in AI-generated attacks on mayoral candidate Puma Shen, alongside dis",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260922",
@@ -12253,6 +12344,20 @@
         "headline": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
         "summary": "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated.",
         "category": "科技与AI"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-anthropic-ceo-amodei-denies-01",
+        "headline": "Anthropic CEO Amodei denies wanting humanity to ‘surrender’ free will to AI",
+        "summary": "Dario Amodei s remarks come amid predictions that AI may soon match or surpass human intelligence.",
+        "category": "科技与AI"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-fact-check-deepfakes-us-01",
+        "headline": "Ahead of local elections, Taiwan is seeing a surge in AI-generated attacks on mayoral candidate Puma Shen, alongside dis",
+        "summary": "Ahead of local elections, Taiwan is seeing a surge in AI-generated attacks on mayoral candidate Puma Shen, alongside disinformation portraying the US as abandoning the island.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -12902,8 +13007,8 @@
   },
   {
     "thread_id": "thread-seoul-summons-ukraine-envoy-over-north-k",
-    "title": "Carlos Alcaraz Wins 1st ATP Finals Title To Join Elite Club",
-    "category": "未分类",
+    "title": "Man United denied at Sporting as referee overshadows Fernandes double",
+    "category": "文化体育",
     "events": [
       {
         "date": "20260929",
@@ -12967,6 +13072,13 @@
         "headline": "Carlos Alcaraz Wins 1st ATP Finals Title To Join Elite Club",
         "summary": "Alcaraz is just the fourth man ever to win all four Grand Slam titles and the ATP Finals, joining Andre Agassi, Novak Djokovic and Roger Federer.",
         "category": "未分类"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-man-united-denied-sporting-01",
+        "headline": "Man United denied at Sporting as referee overshadows Fernandes double",
+        "summary": "Bruno Fernandes nets twice in Lisbon, but referee s decisions in spotlight as Mauricio Pochettino denied first win.",
+        "category": "文化体育"
       }
     ]
   },
@@ -13406,8 +13518,8 @@
   },
   {
     "thread_id": "thread-south-korea-lost-shark-draws-over-half-a",
-    "title": "US intelligence chief defends Trump’s comments calling Putin his ‘friend’",
-    "category": "国际政治",
+    "title": "A meeting with Democrats over healthcare? Trump says he’s open to it",
+    "category": "社会与公共政策",
     "events": [
       {
         "date": "20261001",
@@ -13457,6 +13569,13 @@
         "headline": "US intelligence chief defends Trump’s comments calling Putin his ‘friend’",
         "summary": "US Director of National Intelligence Jay Clayton says Trump s comments were entirely appropriate in context of summit.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-meeting-democrats-healthcare-trump-01",
+        "headline": "A meeting with Democrats over healthcare? Trump says he’s open to it",
+        "summary": "Experts tell Al Jazeera they are sceptical that Trump would back Medicare for All, a proposal for national healthcare.",
+        "category": "社会与公共政策"
       }
     ]
   },
@@ -13602,7 +13721,7 @@
   },
   {
     "thread_id": "thread-icc-ends-contract-with-french-insurer-am",
-    "title": "Colombian president blames ex-FARC rebels for car bomb blast",
+    "title": "Colombian president taunts arrested supermarket hostage-takers",
     "category": "安全与冲突",
     "events": [
       {
@@ -13652,6 +13771,13 @@
         "event_cluster_id": "20261125-colombian-president-blames-ex-01",
         "headline": "Colombian president blames ex-FARC rebels for car bomb blast",
         "summary": "Colombian President De la Espriella blames the FARC for plotting a bombing that injured tens and pledges to retaliate.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-colombian-president-taunts-arrested-01",
+        "headline": "Colombian president taunts arrested supermarket hostage-takers",
+        "summary": "Colombia’s president has confronted the men who held 76 people hostage at a Cartagena supermarket.",
         "category": "安全与冲突"
       }
     ]
@@ -14162,7 +14288,7 @@
   },
   {
     "thread_id": "thread-zelenskyy-welcomes-us-announced-energy-c",
-    "title": "Russia's own figures show almost 500,000 deaths in war in Ukraine",
+    "title": "‘Russia wants more than Ukraine,’ Germany’s Merz warns – as it happened",
     "category": "安全与冲突",
     "events": [
       {
@@ -14268,6 +14394,20 @@
         "event_cluster_id": "20261125-russia-s-own-figures-01",
         "headline": "Russia's own figures show almost 500,000 deaths in war in Ukraine",
         "summary": "Leaked data reveal how the full-scale invasion of Ukraine has fundamentally changed mortality patterns in Russia.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-why-indian-nationals-still-01",
+        "headline": "Why Indian nationals are still ending up in Russia's war on Ukraine",
+        "summary": "Whether through deception or desperation, Indians continue to be drawn into Russia's war in Ukraine. What can New Delhi do to protect its citizens from ending up fighting in Ukraine?",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-russia-wants-more-than-01",
+        "headline": "‘Russia wants more than Ukraine,’ Germany’s Merz warns – as it happened",
+        "summary": "German chancellor, in wide-ranging speech, says Moscow is ‘escalating on a massive scale’ If you want to hear more about the new death toll, listen to today’s Today in Focus podcast with our Russia expert, Pjotr Sauer. “Two groups of hackers accessed Russia’s main statistics database last month and discovered a cache of 11m death certificates that revealed nearly 500,000 Russian losses in Ukraine ",
         "category": "安全与冲突"
       }
     ]
@@ -14540,8 +14680,8 @@
   },
   {
     "thread_id": "thread-six-flags-stock-plunges-after-death-at-g",
-    "title": "Fiona the hippo dies after swallowing a hat at Cincinnati Zoo",
-    "category": "文化体育",
+    "title": "Andy Taylor, Guitarist For Duran Duran, Dies At 65",
+    "category": "未分类",
     "events": [
       {
         "date": "20261014",
@@ -14563,6 +14703,13 @@
         "headline": "Fiona the hippo dies after swallowing a hat at Cincinnati Zoo",
         "summary": "Fiona, who became an internet star after her premature birth in 2017, \"fought until she couldn’t anymore\", the zoo says.",
         "category": "文化体育"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-andy-taylor-guitarist-duran-01",
+        "headline": "Andy Taylor, Guitarist For Duran Duran, Dies At 65",
+        "summary": "Andy Taylor, an original guitarist for the 1980s and 1990s new wave hitmakers Duran Duran, dies.",
+        "category": "未分类"
       }
     ]
   },
@@ -15093,8 +15240,8 @@
   },
   {
     "thread_id": "thread-brazil-s-lula-bolsonaro-draw-thousands-t",
-    "title": "What will Lula’s fourth term mean for Brazil",
-    "category": "未分类",
+    "title": "Brazil blasts ‘unacceptable’ new US tariff proposals",
+    "category": "经济与市场",
     "events": [
       {
         "date": "20261025",
@@ -15116,6 +15263,13 @@
         "headline": "What will Lula’s fourth term mean for Brazil",
         "summary": "Luiz Inacio Lula da Silva wins a fourth term as Bolsonaro disputes the result. Can he deliver on his promises of change?",
         "category": "未分类"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-brazil-blasts-unacceptable-us-01",
+        "headline": "Brazil blasts ‘unacceptable’ new US tariff proposals",
+        "summary": "President Lula’s office says Brazil will not yield to threats and aims for a negotiated resolution.",
+        "category": "经济与市场"
       }
     ]
   },
@@ -15564,6 +15718,13 @@
         "headline": "Turn Your Rising Home Equity Into Cash You Can Use",
         "summary": "Columbus directed the first two films in the \"Home Alone\" franchise.",
         "category": "未分类"
+      },
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-turn-your-rising-home-01",
+        "headline": "Turn Your Rising Home Equity Into Cash You Can Use",
+        "summary": "A patrol on Tuesday in the village of Anmer, England, near the Sandringham Estate that includes Anmer Hall, a country home of the Prince and Princess of Wales.",
+        "category": "未分类"
       }
     ]
   },
@@ -15970,6 +16131,34 @@
         "headline": "Iranian singer Parastoo Ahmadi receives 74 lashes for 2024 YouTube concert without hijab",
         "summary": "Iranian authorities administered 74 lashes to singer Parastoo Ahmadi as punishment for a 2024 virtual concert streamed on YouTube. The performance drew ire from Islamic Republic authorities because Ahmadi sang without wearing the mandatory hijab. Both sources confirm the punishment and the online concert as the catalyst. The New York Times specifies the lack of hijab as the direct cause, while Al ",
         "category": "社会与公共政策"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-mlb-turns-to-the-nba-s-2011-legal-playbo",
+    "title": "MLB Turns To The NBA’s 2011 Legal Playbook In Labor Dispute",
+    "category": "社会与公共政策",
+    "events": [
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-mlb-turns-nba-s-01",
+        "headline": "MLB Turns To The NBA’s 2011 Legal Playbook In Labor Dispute",
+        "summary": "MLB is borrowing from the NBA’s 2011 labor playbook, suing the players’ union to guard against a potential multibillion-dollar antitrust lawsuit.",
+        "category": "社会与公共政策"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-storms-push-macy-s-thanksgiving-day-para",
+    "title": "Storms push Macy’s Thanksgiving Day Parade in New York City to Saturday",
+    "category": "未分类",
+    "events": [
+      {
+        "date": "20261126",
+        "event_cluster_id": "20261126-storms-push-macy-s-01",
+        "headline": "Storms push Macy’s Thanksgiving Day Parade in New York City to Saturday",
+        "summary": "The parade, which marks its 100th edition, got a last-minute rain check ahead of heavy gusts on Thursday.",
+        "category": "未分类"
       }
     ]
   }
