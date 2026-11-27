@@ -456,8 +456,8 @@
   },
   {
     "thread_id": "thread-bus-crash-in-egypt-s-south-sinai-kills-a",
-    "title": "Tanker collision leaves riverboat passengers clinging to railings",
-    "category": "未分类",
+    "title": "New Zealand’s Opportunity Party poised to become election kingmaker",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260902",
@@ -661,6 +661,13 @@
         "headline": "Tanker collision leaves riverboat passengers clinging to railings",
         "summary": "Passengers were rescued after a tanker ship collided with a riverboat docked on the Mississippi River in New Orleans.",
         "category": "未分类"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-zealand-s-opportunity-party-01",
+        "headline": "New Zealand’s Opportunity Party poised to become election kingmaker",
+        "summary": "The newly-elected Opportunity party is now in a position to swing New Zealand’s next parliament to the left or right.",
+        "category": "国际政治"
       }
     ]
   },
@@ -2206,7 +2213,7 @@
   },
   {
     "thread_id": "thread-u-s-military-strikes-iran-while-trump-vo",
-    "title": "US appeals court lets Trump end TPS deportation protections for Venezuelans",
+    "title": "In Canada, Quebec’s religious symbols ban faces a Supreme Court test",
     "category": "社会与公共政策",
     "events": [
       {
@@ -2263,6 +2270,13 @@
         "event_cluster_id": "20261120-us-appeals-court-lets-01",
         "headline": "US appeals court lets Trump end TPS deportation protections for Venezuelans",
         "summary": "The appeals court s ruling prevents a lower-court decision from taking effect, which would block Trump from lifting TPS.",
+        "category": "社会与公共政策"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-canada-quebec-s-religious-01",
+        "headline": "In Canada, Quebec’s religious symbols ban faces a Supreme Court test",
+        "summary": "Canada’s top court weighs Bill 21, the Quebec law that shapes where Muslim women can work and where they feel welcome.",
         "category": "社会与公共政策"
       }
     ]
@@ -3669,7 +3683,7 @@
   },
   {
     "thread_id": "thread-keir-starmer-announces-departure-from-pa",
-    "title": "Deadly Protests Erupt in Bangladesh Over Exiled Former Leader. What to Know.",
+    "title": "Albania's youth are protesting in Flamingo Revolution, not leaving the country anymore",
     "category": "国际政治",
     "events": [
       {
@@ -3761,6 +3775,13 @@
         "event_cluster_id": "20261123-deadly-protests-erupt-bangladesh-01",
         "headline": "Deadly Protests Erupt in Bangladesh Over Exiled Former Leader. What to Know.",
         "summary": "Supporters of the former Prime Minister Sheikh Hasina marching during a nationwide shutdown on Thursday in Gopalganj, Bangladesh.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-albania-s-youth-protesting-01",
+        "headline": "Albania's youth are protesting in Flamingo Revolution, not leaving the country anymore",
+        "summary": "Youth protests against a rigid political system and corruption have shaken the government of Albanian Prime Minister Edi Rama. They also show that fewer young people are willing to emigrate in search of a better future.",
         "category": "国际政治"
       }
     ]
@@ -5678,8 +5699,8 @@
   },
   {
     "thread_id": "thread-three-unrelated-news-items-reported-acro",
-    "title": "Two Christmas-related events reported: film locations in Wisconsin and Krampus ban in Ontario",
-    "category": "文化体育",
+    "title": "Never Mind The Kids, Adults Are Driving The Top 10 Christmas Toys",
+    "category": "未分类",
     "events": [
       {
         "date": "20260902",
@@ -5743,6 +5764,20 @@
         "headline": "Two Christmas-related events reported: film locations in Wisconsin and Krampus ban in Ontario",
         "summary": "Forbes reports on filming locations for 'A Cherry Pie Christmas' in Door County, Wisconsin, including Lautenbach's cherry orchard and Sister Bay's Christmas market barn. The New York Times reports Krampus was banned from the 2025 Christmas parade in Strathroy, Ontario, and will be relegated to the sidelines. Sources describe different events in different locations.",
         "category": "文化体育"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-key-bruce-willis-die-01",
+        "headline": "Bruce Willis Die Hard prop auction and Paris philosophy exams reported",
+        "summary": "Forbes reports a key prop from the film Die Hard will be auctioned near Christmas. The New York Times reports philosophy exams took place in Paris in June. The two sources cover unrelated events.",
+        "category": "文化体育"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-never-mind-kids-adults-01",
+        "headline": "Never Mind The Kids, Adults Are Driving The Top 10 Christmas Toys",
+        "summary": "Toy shopping is no longer child's play as adults, let's not call them grown ups, double down on nostalgia, reflected in predictions for this year's top 10 Christmas toys.",
+        "category": "未分类"
       }
     ]
   },
@@ -8716,7 +8751,7 @@
   },
   {
     "thread_id": "thread-u-s-consumer-concerns-over-imported-meat",
-    "title": "Mexico Investigates Possible Cartel Links of Prosecutor Who Aided C.I.A.",
+    "title": "Pregnant US inmate escapes in prison vehicle after medical appointment",
     "category": "未分类",
     "events": [
       {
@@ -8759,6 +8794,13 @@
         "event_cluster_id": "20261126-mexico-investigates-possible-cartel-01",
         "headline": "Mexico Investigates Possible Cartel Links of Prosecutor Who Aided C.I.A.",
         "summary": "The U.S.-Mexico border seen from Ciudad Juárez, Mexico, earlier this year.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-pregnant-us-inmate-escapes-01",
+        "headline": "Pregnant US inmate escapes in prison vehicle after medical appointment",
+        "summary": "Rebecca Taylor had been imprisoned in New Mexico for multiple theft and burglary charges.",
         "category": "未分类"
       }
     ]
@@ -9164,8 +9206,8 @@
   },
   {
     "thread_id": "thread-how-725-game-show-winnings-kick-started-",
-    "title": "The world's largest telecoms firm is on trial and the outcome has global implications",
-    "category": "社会与公共政策",
+    "title": "Spain and Morocco under-17 stars target World Cup 2030",
+    "category": "未分类",
     "events": [
       {
         "date": "20260908",
@@ -9271,6 +9313,13 @@
         "headline": "The world's largest telecoms firm is on trial and the outcome has global implications",
         "summary": "Huawei, the world's biggest telecommunications company, is on trial in New York, accused of stealing American technology and evading US sanctions.",
         "category": "社会与公共政策"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-spain-morocco-under-17-01",
+        "headline": "Spain and Morocco under-17 stars target World Cup 2030",
+        "summary": "Spain and Morocco are two of the co-hosts of the next 2030 World Cup, and they faced off at the under-17 World Cup.",
+        "category": "未分类"
       }
     ]
   },
@@ -9696,8 +9745,8 @@
   },
   {
     "thread_id": "thread-mamdani-releases-records-on-toxic-air-in",
-    "title": "Sources report on unrelated events: AI company valuation and NFL coaching decision",
-    "category": "科技与AI",
+    "title": "Forbes and New York Post cover separate sports stories",
+    "category": "文化体育",
     "events": [
       {
         "date": "20260909",
@@ -9782,6 +9831,27 @@
         "headline": "Sources report on unrelated events: AI company valuation and NFL coaching decision",
         "summary": "BBC World reports that AI company Anthropic is valued at up to $1.5 trillion ahead of a stock market debut. New York Post reports that Baltimore Ravens coach John Harbaugh chose to receive after the New York Giants won the coin toss. The two sources cover completely different events with no overlap.",
         "category": "科技与AI"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-authoritarian-vietnam-ready-phase-01",
+        "headline": "Three sources report on different death penalty related topics",
+        "summary": "DW World reports Vietnam voted to abolish the death penalty for six additional crimes. BBC World reports female protesters in Iran are receiving death sentences in high numbers. New York Post covers an actress discussing a fictional character death scene from a television series.",
+        "category": "社会与公共政策"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-spanish-national-team-bid-01",
+        "headline": "Three separate sports events covered by right-leaning outlets",
+        "summary": "Forbes reports the Spanish national soccer team will play its final match at Valencia's Mestalla stadium on March 25 against France in the UEFA Nations League. New York Post covers the New York Knicks' win streak and coach Mike Brown's blunt assessment that the team has not arrived. New York Post also reports former Cowboys player Dez Bryant's profane rant criticizing the team after a Thanksgiving",
+        "category": "文化体育"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-florian-wirtz-finally-living-01",
+        "headline": "Forbes and New York Post cover separate sports stories",
+        "summary": "Forbes reports Florian Wirtz is performing well for Liverpool. New York Post reports San Francisco Giants may trade pitcher Logan Webb. The two articles cover different sports events with no common subject.",
+        "category": "文化体育"
       }
     ]
   },
@@ -11852,7 +11922,7 @@
   },
   {
     "thread_id": "thread-a-new-report-from-the-government-account",
-    "title": "Macy's postpones Thanksgiving parade due to severe weather",
+    "title": "Thanksgiving storms leave nearly a million without power across the US",
     "category": "气候与环境",
     "events": [
       {
@@ -11902,6 +11972,20 @@
         "event_cluster_id": "20261126-macy-s-postpones-thanksgiving-01",
         "headline": "Macy's postpones Thanksgiving parade due to severe weather",
         "summary": "The was the first time ever that the iconic celebration was delayed because of storms. New York expects damaging winds and heavy rainfall over the Thanksgiving holiday.",
+        "category": "气候与环境"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-america-s-thanksgiving-holiday-01",
+        "headline": "America’s Thanksgiving holiday seen through different eyes",
+        "summary": "As millions of Americans celebrate Thanksgiving, Indigenous people gather in Plymouth for the National Day of Mourning.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-thanksgiving-storms-leave-nearly-01",
+        "headline": "Thanksgiving storms leave nearly a million without power across the US",
+        "summary": "Severe weather across the US causes outages and flight delays as families and friends gather for the annual holiday.",
         "category": "气候与环境"
       }
     ]
@@ -12265,8 +12349,8 @@
   },
   {
     "thread_id": "thread-ireland-s-data-protection-commission-fin",
-    "title": "Ahead of local elections, Taiwan is seeing a surge in AI-generated attacks on mayoral candidate Puma Shen, alongside dis",
-    "category": "安全与冲突",
+    "title": "Threat from China looms large over Taiwan’s local elections",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260922",
@@ -12358,6 +12442,13 @@
         "headline": "Ahead of local elections, Taiwan is seeing a surge in AI-generated attacks on mayoral candidate Puma Shen, alongside dis",
         "summary": "Ahead of local elections, Taiwan is seeing a surge in AI-generated attacks on mayoral candidate Puma Shen, alongside disinformation portraying the US as abandoning the island.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-threat-china-looms-large-01",
+        "headline": "Threat from China looms large over Taiwan’s local elections",
+        "summary": "Taiwanese officials raise alarm over interference by China in elections that will shape fortunes of ruling party Taiwanese voters go to the polls on Saturday in closely watched local elections that will shape the fortunes of the ruling Democratic Progressive party (DPP) as it navigates an increasingly precarious set of relationships on the global stage. Saturday’s vote will choose mayors, council ",
+        "category": "国际政治"
       }
     ]
   },
@@ -13287,7 +13378,7 @@
   },
   {
     "thread_id": "thread-yamal-stars-as-spain-thrash-croatia",
-    "title": "Two killed in Houthi attack on airport in eastern Saudi Arabia, authorities say",
+    "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
     "category": "安全与冲突",
     "events": [
       {
@@ -13330,6 +13421,13 @@
         "event_cluster_id": "20261023-two-killed-houthi-attack-01",
         "headline": "Two killed in Houthi attack on airport in eastern Saudi Arabia, authorities say",
         "summary": "It is the latest in a series of attacks by the Houthi movement targeting airports and other sites in the kingdom.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-hamas-political-official-wife-01",
+        "headline": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
+        "summary": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
         "category": "安全与冲突"
       }
     ]
@@ -13441,7 +13539,7 @@
   },
   {
     "thread_id": "thread-passengers-tell-of-nightmare-onboard-div",
-    "title": "Crypto giant Binance attempting to recover $6.3bn stolen in hack linked to North Korea",
+    "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
     "category": "安全与冲突",
     "events": [
       {
@@ -13512,6 +13610,13 @@
         "event_cluster_id": "20261031-crypto-giant-binance-attempting-01",
         "headline": "Crypto giant Binance attempting to recover $6.3bn stolen in hack linked to North Korea",
         "summary": "The cyber-attack, which the company describes as complex, is believed to be the largest ever of its kind.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-two-italians-killed-strike-01",
+        "headline": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
+        "summary": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry.",
         "category": "安全与冲突"
       }
     ]
@@ -14288,7 +14393,7 @@
   },
   {
     "thread_id": "thread-zelenskyy-welcomes-us-announced-energy-c",
-    "title": "‘Russia wants more than Ukraine,’ Germany’s Merz warns – as it happened",
+    "title": "Russia develops Starlink counterpart while Ukraine fields laser weapon against drones",
     "category": "安全与冲突",
     "events": [
       {
@@ -14408,6 +14513,13 @@
         "event_cluster_id": "20261126-russia-wants-more-than-01",
         "headline": "‘Russia wants more than Ukraine,’ Germany’s Merz warns – as it happened",
         "summary": "German chancellor, in wide-ranging speech, says Moscow is ‘escalating on a massive scale’ If you want to hear more about the new death toll, listen to today’s Today in Focus podcast with our Russia expert, Pjotr Sauer. “Two groups of hackers accessed Russia’s main statistics database last month and discovered a cache of 11m death certificates that revealed nearly 500,000 Russian losses in Ukraine ",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-rassvet-russia-s-starlink-01",
+        "headline": "Russia develops Starlink counterpart while Ukraine fields laser weapon against drones",
+        "summary": "Russia is developing a satellite internet system called Rassvet as a counterpart to SpaceX's Starlink which has supported Ukrainian forces. Separately, Ukraine's Blysk laser weapon reportedly achieved its first kill by downing a jet-powered Shahed drone, marking rapid development of directed-energy technology. The two developments represent parallel advances in military technology by both sides in",
         "category": "安全与冲突"
       }
     ]
@@ -14939,7 +15051,7 @@
   },
   {
     "thread_id": "thread-pope-leo-needs-no-further-treatment-afte",
-    "title": "Pope Leo needs no further treatment after cancer surgery, doctors say",
+    "title": "Egypt detains driver over Cairo fuel tanker fire that killed 31",
     "category": "未分类",
     "events": [
       {
@@ -14947,6 +15059,13 @@
         "event_cluster_id": "20261022-pope-leo-needs-no-01",
         "headline": "Pope Leo needs no further treatment after cancer surgery, doctors say",
         "summary": "The 71-year-old leader of the Catholic Church has had the lower lobe of his right lung removed in surgery.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-egypt-detains-driver-cairo-01",
+        "headline": "Egypt detains driver over Cairo fuel tanker fire that killed 31",
+        "summary": "Prosecutors order drug tests for the 21-year-old suspect, who says he was overtaking when the crash happened.",
         "category": "未分类"
       }
     ]
@@ -15457,7 +15576,7 @@
   },
   {
     "thread_id": "thread-g20-family-photo-cancelled-after-protest",
-    "title": "Russia strikes Zelenskyy's hometown, killing 2",
+    "title": "Zelenskyy warns of major Russian attack as Trump urges Putin to ‘pull back’",
     "category": "安全与冲突",
     "events": [
       {
@@ -15473,12 +15592,19 @@
         "headline": "Russia strikes Zelenskyy's hometown, killing 2",
         "summary": "The attacks follow Russian President Vladimir Putin's vow of a \"painful\" response to Ukraine's attacks this week on the Kerch Bridge, linking Russian-occupied Crimea.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-zelenskyy-warns-major-russian-01",
+        "headline": "Zelenskyy warns of major Russian attack as Trump urges Putin to ‘pull back’",
+        "summary": "Trump says he urged Putin to pull back military aggression in Europe amid escalating Russian and Ukrainian attacks.",
+        "category": "安全与冲突"
       }
     ]
   },
   {
     "thread_id": "thread-two-separate-fbi-operations-reported-bev",
-    "title": "Three Unrelated Entertainment and Lifestyle Stories from Forbes and New York Times",
+    "title": "Three Unrelated Articles from Different Sources",
     "category": "文化体育",
     "events": [
       {
@@ -15522,6 +15648,20 @@
         "headline": "Three Unrelated Entertainment and Lifestyle Stories from Forbes and New York Times",
         "summary": "The provided articles cover three distinct topics: singer EJAE performing at Macy's Parade and a holiday concert, Disney+/Hulu's upcoming K-drama 'Portraits of Delusion' premiering in January, and New York Times recommendations for craft retreats including knitting and pottery. Sources do not cover the same event.",
         "category": "文化体育"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-experts-best-cash-back-01",
+        "headline": "Multiple outlets publish unrelated articles on finance, golf, and basketball",
+        "summary": "CNN published two articles on personal finance topics including cash back credit cards and home equity options. Forbes released a golf gift guide for 2026 featuring various brands and equipment. New York Post reported on basketball player Egor Demin's performance for the Nets on Thanksgiving. The four articles cover three distinct topics with no common event.",
+        "category": "文化体育"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-s-wordle-1987-hints-01",
+        "headline": "Three Unrelated Articles from Different Sources",
+        "summary": "The provided articles cover three distinct topics: Forbes provides Wordle hints for November 27, The New York Times publishes an essay about using a typewriter instead of AI for writing, and New York Post discusses potential Mets starting pitchers after signing Tarik Skubal. Sources do not cover the same event.",
+        "category": "文化体育"
       }
     ]
   },
@@ -15541,8 +15681,8 @@
   },
   {
     "thread_id": "thread-nine-die-in-cataclysmic-florida-business",
-    "title": "Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper",
-    "category": "国际政治",
+    "title": "Estonia closing land borders with Russia to keep out spies",
+    "category": "未分类",
     "events": [
       {
         "date": "20261102",
@@ -15571,6 +15711,13 @@
         "headline": "Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper",
         "summary": "The Russian embassy in Denmark has denied the allegation, which has led to Russia's defence attaché being expelled.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-estonia-closing-land-borders-01",
+        "headline": "Estonia closing land borders with Russia to keep out spies",
+        "summary": "Estonia is set to close its land border crossings to Russia by December 1.",
+        "category": "未分类"
       }
     ]
   },
@@ -16159,6 +16306,20 @@
         "headline": "Storms push Macy’s Thanksgiving Day Parade in New York City to Saturday",
         "summary": "The parade, which marks its 100th edition, got a last-minute rain check ahead of heavy gusts on Thursday.",
         "category": "未分类"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-new-zealand-s-ruling-coalition-falls-sho",
+    "title": "New Zealand's ruling coalition falls short of parliamentary majority by one seat",
+    "category": "国际政治",
+    "events": [
+      {
+        "date": "20261127",
+        "event_cluster_id": "20261127-zealand-s-ruling-coalition-01",
+        "headline": "New Zealand's ruling coalition falls short of parliamentary majority by one seat",
+        "summary": "The right-leaning ruling bloc led by the National Party has fallen short of the majority needed to govern.",
+        "category": "国际政治"
       }
     ]
   }
