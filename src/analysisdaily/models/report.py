@@ -76,6 +76,7 @@ class SourceRef(BaseModel):
 
 class FactStatement(BaseModel):
     text: str = Field(..., description="客观事实陈述，仅主谓宾，无情绪修饰")
+    text_zh: str = ""
     quote_spans: list[QuoteSpan] = Field(default_factory=list, min_length=1)
     confidence: float = Field(default=0.5, ge=0.0, le=1.0)
     single_source_claim: bool = Field(

@@ -74,10 +74,9 @@ python -m analysisdaily --run --date 2026-09-02
 把 `.env` 的 `LLM_PROVIDER` 设为 `openai`（Ollama Cloud 走 OpenAI 兼容接口），并填：
 `LLM_BASE_URL=https://ollama.com/v1`、`LLM_API_KEY=<你的 key>`、`LLM_MODEL=gemma4:31b`。
 
-开启后，`facts/llm_engine.py` 将：
-- 用**严格 JSON 提示**约束模型输出事实与左右翼侧重（temperature=0.1，防开放式生成）；
-- **证据 quote_span 由真实抓取文本回填** —— 模型只给"事实文本+来源名"，引文绝不来自模型凭空捏造；
-- **任一失败自动回退规则引擎**（engine=rules），保证日报永远可生成。
+开启后，规则引擎先从报道中提取候选事实和对应引文。模型判断文章是否描述同一事件，并用候选编号筛选和排序。模型响应异常时使用规则结果。
+
+日报优先展开有多家媒体报道同一事实的事件。每条事实标明来源情况并保留文章链接。中文版按字段翻译，缺失或数字不一致时保留英文原文。
 
 ## 本地 PostgreSQL/pgvector 容器（**可选**，仅本地落库）
 
@@ -103,11 +102,11 @@ python -m analysisdaily --run # 之后运行会自动把文章/日报写入 Post
 `.github/workflows/daily.yml`：每天 UTC 00:00（北京 08:00）跑实时管道并上传产物。
 在仓库 **Settings → Secrets → Actions** 配置对应 `LLM_*`、`SMTP_*`、`TELEGRAM_*`、
 `NOTION_*` 等 secret；空 secret 也能跑（自动落在规则引擎 + 公开 RSS 兜底）。
-若把 `COMMIT_REPORT` secret 设为 `true`，会把生成结果 commit 回仓库存档。
+工作流会将日报上传为 Actions 产物，并将跨日追踪数据提交回仓库。
 
 ## LLM 路由与成本（OpenRouter）
 
-**LLM 事实核验 / 内容综述 / 深度报道 / 中英翻译** 走 OpenRouter 的**免费模型**（LLM_PROVIDER=openrouter + key）。
+**事件一致性判断、候选事实排序和中英翻译**可通过 OpenRouter 免费模型执行（LLM_PROVIDER=openrouter + key）。
 
 ### 主模型 + 多模型回退（推荐）
 `LLM_MODELS`（逗号分隔）按优先级调用，**主模型 429/失败自动切换下一个可用免费模型**：

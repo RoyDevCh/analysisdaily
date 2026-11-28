@@ -89,8 +89,19 @@ def _d(e: ThreadSnapshot) -> str:
     return f"{e.date[:4]}-{e.date[4:6]}-{e.date[6:8]}"
 
 
-def render_tracking(threads: list[Thread], min_days: int = 2) -> list[str]:
+def render_tracking(
+    threads: list[Thread], min_days: int = 2, *, active_date: str | None = None,
+) -> list[str]:
     """返回 事件追踪 时间线（多日事件优先，逐日缩进呈现发展脉络）。"""
+    if active_date is not None:
+        relevant = [
+            t for t in threads if t.events and t.events[-1].date == active_date
+            and len({event.date for event in t.events}) >= min_days
+        ]
+        return [
+            f"- {t.title[:100]} (" + " → ".join(dict.fromkeys(_d(e) for e in t.events[-4:])) + ")"
+            for t in relevant[:4]
+        ]
     multi = [t for t in threads if len(t.events) >= min_days]
     active = [t for t in threads if len(t.events) == 1]
     def _fmt(t: Thread) -> str:

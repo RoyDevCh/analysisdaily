@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 
 from ..config import Settings
 
@@ -64,17 +65,13 @@ def _key(settings: Settings) -> str:
 
 _BATCH_SYS = (
     "You are a professional news translator. Translate each item's fields into fluent Simplified Chinese. "
-    "Output STRICT JSON: a JSON array [{\"i\": int, \"headline_zh\": str, \"summary_zh\": str, "
-    "\"left_zh\": str, \"right_zh\": str, \"blindspot_zh\": str}, ...], one entry per input item, using the same \"i\". "
-    "Keep proper nouns, numbers, and quoted phrases as-is; translate the rest into Chinese."
+    "Output only a JSON array of objects with the same keys i, headline, and facts. "
+    "Keep i and the order and count of facts unchanged. Preserve attribution, negation, uncertainty and all numbers."
 )
 
 
 def localize_zh(reports, settings: Settings, batch: int = 5) -> None:
-    """逐项翻译（批量）：每条报告的 headline/summary/left/right/blindspot 译为中文，写入报表中文字段。
-
-    批量（每批 5 条）兼顾可靠性与速度。
-    """
+    """Translate display text while retaining the original claim and source links."""
     if settings.llm_provider not in ("openai", "anthropic", "ollama", "openrouter") or not _key(settings):
         return
     from ..llm_client import chat_completion
@@ -83,28 +80,34 @@ def localize_zh(reports, settings: Settings, batch: int = 5) -> None:
         chunk = reports[start:start + batch]
         try:
             src_items = [
-                {"i": start + k,
-                 "headline": r.headline, "summary": (r.summary or "")[:450],
-                 "left": r.perspectives_divergence.left_leaning_focus,
-                 "right": r.perspectives_divergence.right_leaning_focus,
-                 "blindspot": r.perspectives_divergence.blindspot_warning}
+                {"i": start + k, "headline": r.headline, "facts": [f.text for f in r.verified_facts[:3]]}
                 for k, r in enumerate(chunk)
             ]
             out = chat_completion(settings,
                 [{"role": "system", "content": _BATCH_SYS}, {"role": "user", "content": json.dumps(src_items, ensure_ascii=False)}],
-                temperature=0.2, max_tokens=1600)
-            results = {int(x.get("i", -1)): x for x in json.loads(out)}
+                temperature=0.1, max_tokens=2400)
+            out = re.sub(r"^\x60\x60\x60(?:json)?\s*|\s*\x60\x60\x60$", "", out.strip(), flags=re.IGNORECASE)
+            results = {x["i"]: x for x in json.loads(out) if isinstance(x, dict) and type(x.get("i")) is int}
             for k, r in enumerate(chunk):
                 obj = results.get(start + k)
                 if not obj:
                     continue
-                r.headline_zh = str(obj.get("headline_zh", "")).strip()
-                r.summary_zh = str(obj.get("summary_zh", "")).strip()
-                r.left_focus_zh = str(obj.get("left_zh", "")).strip()
-                r.right_focus_zh = str(obj.get("right_zh", "")).strip()
-                r.blindspot_zh = str(obj.get("blindspot_zh", "")).strip()
+                r.headline_zh = _translation(r.headline, obj.get("headline"))
+                facts = obj.get("facts")
+                if isinstance(facts, list) and len(facts) == len(r.verified_facts[:3]):
+                    for fact, translated in zip(r.verified_facts, facts):
+                        fact.text_zh = _translation(fact.text, translated)
         except Exception:  # noqa: BLE001, S112
             continue
+
+
+def _translation(original: str, value: object) -> str:
+    if not isinstance(value, str) or not re.search(r"[\u4e00-\u9fff]", value):
+        return ""
+    numbers = r"\d+(?:[.,]\d+)*"
+    if sorted(re.findall(numbers, original)) != sorted(re.findall(numbers, value)):
+        return ""
+    return " ".join(value.split())
 
 
 def translate_feature_zh(feature_en: str, settings: Settings) -> str:

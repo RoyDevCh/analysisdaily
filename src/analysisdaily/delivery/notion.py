@@ -2,11 +2,13 @@
 from __future__ import annotations
 
 import json
+import re
 import urllib.request
 
 from ..config import Settings
 
 _NOTION_VERSION = "2022-06-28"
+_LINK = re.compile(r"\[([^\[\]\n]+)\]\(<(https?://[^<>\s]+)>\)")
 
 
 def _post(settings: Settings, url: str, payload: dict) -> int:
@@ -24,10 +26,25 @@ def _post(settings: Settings, url: str, payload: dict) -> int:
 
 
 def _block(kind: str, content: str) -> dict:
+    rich_text = []
+
+    def add_text(value: str, url: str | None = None) -> None:
+        for start in range(0, len(value), 2000):
+            text = {"content": value[start:start + 2000]}
+            if url:
+                text["link"] = {"url": url}
+            rich_text.append({"type": "text", "text": text})
+
+    offset = 0
+    for match in _LINK.finditer(content):
+        add_text(content[offset:match.start()])
+        add_text(match[1], match[2])
+        offset = match.end()
+    add_text(content[offset:])
     return {
         "object": "block",
         "type": kind,
-        kind: {"rich_text": [{"type": "text", "text": {"content": content[:2000]}}]},
+        kind: {"rich_text": rich_text},
     }
 
 

@@ -30,8 +30,8 @@ def build_report(pkg: EventPackage, report_date: date, generated_at: str) -> Str
 
     # 护城河：headline 也不能含情绪词/感叹号，否则回退到干净标题
     headline = pkg.headline
-    if not is_clean_fact(headline):
-        headline = (facts[0].text[:120] if facts else pkg.cluster.headline_hint[:120])
+    if len(headline) < 8 or not is_clean_fact(headline):
+        headline = facts[0].text
     return StructuredReport(
         event_id=pkg.cluster.event_cluster_id,
         date=report_date,

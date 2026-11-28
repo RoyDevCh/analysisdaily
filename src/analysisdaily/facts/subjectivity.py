@@ -32,10 +32,9 @@ SPECULATIVE_MARKERS = {
 
 
 def split_sentences(text: str) -> list[str]:
-    """英文/中文句子切分。统一中英文标点为英文句末标点 + 空格后切分。"""
+    """按中英文句末标点切分，保留引文标点。"""
     text = re.sub(r"\s+", " ", text or "")
-    text = text.replace("。", ". ").replace("！", "! ").replace("？", "? ").replace("。", ". ")
-    parts = re.split(r"(?<=[.!?])\s+", text)
+    parts = re.split(r"(?<=[.!?])\s+|(?<=[。！？])\s*", text)
     return [p.strip() for p in parts if p.strip() and not p.isspace()]
 
 
@@ -70,7 +69,7 @@ def is_clean_fact(text: str) -> bool:
     text = (text or "").strip()
     if not text:
         return False
-    if "!" in text:
+    if "!" in text or "！" in text:
         return False
     low = text.lower()
     return not any(w in low for w in EMOTIVE_WORDS)

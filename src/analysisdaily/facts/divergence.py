@@ -50,15 +50,15 @@ def analyze_divergence(cluster: EventCluster) -> PerspectivesDivergence:
         right_share = len(right_texts) / bias_total
         left_share = len(left_texts) / bias_total
         if right_share >= 0.8 and len(left_texts) == 0:
-            warning = f"盲区提示：该事件 {right_share:.0%} 由右翼媒体覆盖，左翼近乎零报道（可能被回避）。"
+            warning = "采集样本中有右翼媒体报道，未采集到左翼媒体报道。"
         elif left_share >= 0.8 and len(right_texts) == 0:
-            warning = f"盲区提示：该事件 {left_share:.0%} 由左翼媒体覆盖，右翼近乎零报道（可能被回避）。"
+            warning = "采集样本中有左翼媒体报道，未采集到右翼媒体报道。"
         else:
-            warning = f"盲区观察：左翼 {len(left_texts)} 篇 / 右翼 {len(right_texts)} 篇，双方均有报道，未见明显单侧回避。"
+            warning = f"采集样本包含左翼 {len(left_texts)} 篇 / 右翼 {len(right_texts)} 篇报道。"
     else:
-        warning = "样本过少，暂无法判定单侧回避。"
+        warning = "已采集的左、右翼报道样本有限。"
         if len(left_texts) == 0 and len(right_texts) == 0:
-            warning = "（无偏见源覆盖，以居中源为主，未见光谱分歧。）"
+            warning = "采集样本中未见左、右翼来源。"
 
     return PerspectivesDivergence(
         left_leaning_focus=left_focus,

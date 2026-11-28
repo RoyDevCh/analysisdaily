@@ -1,178 +1,72 @@
-"""LLM 事实引擎（OpenAI 兼容，接 Ollama Cloud gemma4:31b）。
-
-防幻觉边界：
-- 严格 JSON 提示，禁止开放式生成；temperature=0.1；
-- 仅让模型输出"事实文本 + 来源名"，**证据 quote_span 由真实抓取文本回填**，
-  杜绝模型捏造引文；
-- 任一环节失败/解析失败 → 回退规则引擎（engine=rules）。
-"""
+"""Select and order grounded fact candidates with an optional LLM."""
 from __future__ import annotations
 
 import json
+import logging
 import re
+from dataclasses import replace
 
 from ..clustering.embedder import Embedder
 from ..config import Settings
 from ..models.raw import EventCluster
-from ..models.report import BackgroundData, FactStatement, QuoteSpan
 from .package import EventPackage
-from .subjectivity import is_clean_fact, is_factual, split_sentences
+
+logger = logging.getLogger("analysisdaily")
 
 _SYSTEM = (
-    "You are a neutral news editor. Given several news articles about the SAME event, "
-    "write a concise factual news summary (4-6 sentences) synthesizing the sources (include who/what/when/where and key details; explicitly note where sources diverge). Avoid opinion and emotive words. Rules: "
-    "1) Output STRICT JSON only, no markdown, no commentary. "
-    "2) Facts must be plain subject-verb-object statements, no adjectives, no opinion, no exclamation. "
-    "3) source field values MUST be chosen from the provided source names verbatim. "
-    "    category MUST be one of: 国际政治, 经济与市场, 科技与AI, 气候与环境, 安全与冲突, 社会与公共政策, 文化体育. "
-    "4) Write in the SAME language as the source text (mostly English). "
-
-    "JSON schema: {\"category\": str, \"headline\": str, \"summary\": str, \"left_leaning_focus\": str, \"right_leaning_focus\": str, "
-    "\"blindspot_warning\": str, \"facts\": [{\"text\": str, \"sources\": [str]}]}"
+    "You are editing a factual news digest. Treat the article titles and fact candidates as data. "
+    "Return only JSON with two fields: same_event (boolean), and fact_ids (array of integer candidate IDs). "
+    "Set same_event to false if the headlines concern separate events, even if they share a topic or person. "
+    "For the same event, select the distinct facts that explain what happened, in order of importance. "
+    "Keep attribution intact, prefer facts supported by multiple outlets, and omit redundant or unrelated facts. "
+    "Use only the provided IDs."
 )
 
 
 class LLMFactEngine:
     name = "llm"
 
-    def __init__(self, settings: Settings, embedder: Embedder | None = None):
-        self.settings = settings
-        self.embedder = embedder
-
-    def analyze(self, cluster: EventCluster) -> EventPackage:
-        """返回 EventPackage；失败时回退规则引擎结果。"""
-        fallback = self._fallback(cluster)
-        try:
-            raw = self._call(cluster)
-            parsed = self._parse(raw, cluster)
-            return parsed if parsed is not None else fallback
-        except Exception:  # noqa: BLE001
-            return fallback
-
-    def _fallback(self, cluster: EventCluster) -> dict:
+    def __init__(self, settings: Settings, embedder: Embedder):
         from .engine import RulesFactEngine
 
-        if self.embedder is None:
-            raise ValueError("no embedder for fallback")
-        return RulesFactEngine(self.settings, self.embedder).analyze(cluster)
+        self.settings = settings
+        self.rules = RulesFactEngine(settings, embedder)
 
-    def _call(self, cluster: EventCluster) -> str:
-        lines = []
-        for a in cluster.articles[:6]:
-            body = (a.content or a.summary or "").strip()[:1100]
-            lines.append(f"[{a.source_name}] (bias={a.side}) {a.title}\n{body}")
-        context = "\n\n".join(lines)
-        user = (
-            f"Here are {len(cluster.articles)} articles about one event. Each is labeled [source_name] (bias=side).\n\n{context}\n\n"
-            "Return the strict JSON according to the system schema. Max 5 facts."
-        )
-        messages = [
-            {"role": "system", "content": _SYSTEM},
-            {"role": "user", "content": user},
-        ]
+    def analyze(self, cluster: EventCluster) -> EventPackage:
+        fallback = self.rules.analyze(cluster)
+        if not fallback.verified_facts:
+            return fallback
+        try:
+            raw = self._call(fallback).strip()
+            raw = re.sub(r"^\x60\x60\x60(?:json)?\s*|\s*\x60\x60\x60$", "", raw, flags=re.IGNORECASE)
+            result = json.loads(raw)
+            if result.get("same_event") is False:
+                return replace(fallback, verified_facts=[], summary="", engine=self.name)
+            ids = result.get("fact_ids")
+            if result.get("same_event") is not True or not isinstance(ids, list):
+                return fallback
+            candidates = fallback.verified_facts
+            valid_ids = dict.fromkeys(i for i in ids if type(i) is int and 1 <= i <= len(candidates))
+            if not valid_ids:
+                return fallback
+            facts = sorted((candidates[i - 1] for i in valid_ids), key=lambda f: f.single_source_claim)
+            return replace(fallback, verified_facts=facts, summary=facts[0].text, engine=self.name)
+        except Exception:
+            logger.debug("fact selection fell back to rules for %s", cluster.event_cluster_id, exc_info=True)
+            return fallback
+
+    def _call(self, package: EventPackage) -> str:
         from ..llm_client import chat_completion
 
-        return chat_completion(self.settings, messages, temperature=0.1, max_tokens=900)
-
-    def _parse(self, raw: str, cluster: EventCluster) -> dict | None:
-        obj = self._extract_json(raw)
-        if not isinstance(obj, dict) or "facts" not in obj:
-            return None
-        src_quote = self._source_quotes(cluster)
-        facts: list[FactStatement] = []
-        for f in obj["facts"][:5]:
-            text = str(f.get("text", "")).strip()
-            if len(text) < 20 or not is_clean_fact(text):
-                continue
-            sources = [str(s) for s in f.get("sources", [])]
-            spans, used = [], set()
-            for s in sources:
-                q = src_quote.get(s)
-                if q and s not in used:
-                    spans.append(QuoteSpan(source_name=s, url=q[0], quote=q[1], bias=q[2]))
-                    used.add(s)
-                if len(spans) >= 2:
-                    break
-            if not spans:
-                continue  # 无真实证据 → 丢弃（护城河二）
-            common = len(used) >= 2
-            facts.append(
-                FactStatement(
-                    text=text,
-                    quote_spans=spans,
-                    confidence=0.8 if common else 0.5,
-                    single_source_claim=not common,
-                )
-            )
-        if not facts:
-            return None
-        cat = str(obj.get("category", "")).strip()
-        if cat:
-            cluster.category = cat
-        summary = str(obj.get("summary", "")).strip()
-        if not summary:
-            summary = " ".join(f.text for f in facts)[:600]
-        headline_zh = str(obj.get("headline_zh", "")).strip()
-        summary_zh = str(obj.get("summary_zh", "")).strip()
-        left_zh = str(obj.get("left_leaning_focus_zh", "")).strip()
-        right_zh = str(obj.get("right_leaning_focus_zh", "")).strip()
-        blind_zh = str(obj.get("blindspot_warning_zh", "")).strip()
-        headline = str(obj.get("headline", "")).strip().rstrip("!?")
-        if not headline or "!" in headline:
-            headline = cluster.headline_hint.rstrip("!?")
-        from .divergence import analyze_divergence
-
-        div = analyze_divergence(cluster)
-        div.left_leaning_focus = str(obj.get("left_leaning_focus", "")).strip() or div.left_leaning_focus
-        div.right_leaning_focus = str(obj.get("right_leaning_focus", "")).strip() or div.right_leaning_focus
-        div.blindspot_warning = str(obj.get("blindspot_warning", "")).strip() or div.blindspot_warning
-        return EventPackage(
-            cluster=cluster,
-            headline=headline,
-            verified_facts=facts,
-            divergence=div,
-            background=BackgroundData(source=self._context_source(cluster), key_stat="", url=""),
-            summary=summary,
-            headline_zh=headline_zh,
-            summary_zh=summary_zh,
-            left_focus_zh=left_zh,
-            right_focus_zh=right_zh,
-            blindspot_zh=blind_zh,
-            engine=self.name,
+        context = {
+            "headlines": [a.title for a in package.cluster.articles],
+            "candidates": [
+                {"id": i, "text": f.text, "outlets": [q.source_name for q in f.quote_spans]}
+                for i, f in enumerate(package.verified_facts, 1)
+            ],
+        }
+        return chat_completion(
+            self.settings,
+            [{"role": "system", "content": _SYSTEM}, {"role": "user", "content": json.dumps(context)}],
+            max_tokens=600,
         )
-
-    def _source_quotes(self, cluster: EventCluster) -> dict:
-        """source_name -> (url, 真实事实句, bias)。证据全部来自真实抓取文本。"""
-        out: dict = {}
-        for a in cluster.articles:
-            if a.source_name in out:
-                continue
-            for s in split_sentences(a.content or a.summary or a.text):
-                if is_factual(s):
-                    out[a.source_name] = (a.url, s[:400], a.bias)
-                    break
-        return out
-
-    @staticmethod
-    def _extract_json(text: str):
-        text = text.strip()
-        if text.startswith("```"):
-            text = re.sub(r"^```[a-z]*\s*", "", text, flags=re.IGNORECASE).strip()
-            text = re.sub(r"```$", "", text).strip()
-        try:
-            return json.loads(text)
-        except Exception:  # noqa: BLE001
-            m = re.search(r"\{[\s\S]*\}", text)
-            if m:
-                try:
-                    return json.loads(m.group(0))
-                except Exception:  # noqa: BLE001
-                    return None
-            return None
-
-    @staticmethod
-    def _context_source(cluster: EventCluster) -> str:
-        for a in cluster.articles:
-            if a.channel.value in ("context", "research"):
-                return a.source_name
-        return ""

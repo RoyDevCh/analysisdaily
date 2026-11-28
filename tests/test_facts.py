@@ -7,6 +7,7 @@ from analysisdaily.facts.divergence import analyze_divergence
 from analysisdaily.facts.engine import RulesFactEngine, get_fact_engine
 from analysisdaily.facts.extractor import extract_facts
 from analysisdaily.ingestion.fixture import load_fixture_dir
+from analysisdaily.models.raw import EventCluster, RawArticle
 
 FIXTURE = Path(__file__).resolve().parents[1] / "data" / "e2e_sample"
 
@@ -32,6 +33,18 @@ def test_common_denominator_detected():
     cluster, _settings, embed = _top_cluster()
     facts = extract_facts(cluster, embed)
     assert any(not f.single_source_claim for f in facts), "应存在多源共有的核心事实"
+
+
+def test_same_entity_with_conflicting_amounts_stays_single_source():
+    embedder = Embedder(Settings(embedding_backend="tfidf"))
+    articles = [
+        RawArticle(id=str(amount), source_name=str(amount), url=f"https://example.com/{amount}",
+                   title=f"European Commission fined TechCo {amount} million euros.")
+        for amount in (10, 90)
+    ]
+    facts = extract_facts(EventCluster(event_cluster_id="20260902-tech-01", articles=articles), embedder)
+    assert len(facts) == 2
+    assert all(f.single_source_claim for f in facts)
 
 
 def test_divergence_and_blindspot():

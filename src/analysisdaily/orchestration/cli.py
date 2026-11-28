@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import argparse
+import logging
 import sys
 from datetime import date, datetime
 from pathlib import Path
@@ -26,6 +27,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--out", default=None, help="输出目录（默认 data/reports）")
     args = p.parse_args(argv)
 
+    logging.basicConfig(level=logging.WARNING)
+    logging.getLogger("analysisdaily").setLevel(logging.INFO)
     settings = get_settings()
     report_date: date | None = None
     if args.date:

@@ -5,9 +5,7 @@
 - 单一（偏）来源声称 → 标注 single_source_claim=True；
 - 每条事实携带原文 QuoteSpan 作为证据。
 
-分组信号：余弦相似度（>= SIM_THRESHOLD）**或**共享关键锚点（数字/专有名词）
-——同一事件的跨源报道措辞不同，但共享数字/实体锚点，故两者结合可稳健
-识别"同一事实的多种表述"。
+分组要求文本相似并共享数字或实体。出现明确不同的数字或否定时分别保留。
 """
 from __future__ import annotations
 
@@ -21,10 +19,11 @@ from ..models.raw import EventCluster
 from ..models.report import BiasLabel, FactStatement, QuoteSpan
 from .subjectivity import is_clean_fact, is_factual, split_sentences
 
-SIM_THRESHOLD = 0.30
+SIM_THRESHOLD = 0.40
 
 _NUMBER_RE = re.compile(r"(?<![A-Za-z])[\d]+(?:[.,]\d+)?(?:\s?(?:billion|million|percent|%|bn|mln))?", re.IGNORECASE)
 _ENTITY_RE = re.compile(r"\b[A-Z][a-z]+(?:\s[A-Z][a-z]+){0,2}\b")
+_NEGATION_RE = re.compile(r"\b(?:not|no|never|denied|denies|without)\b|n't\b", re.IGNORECASE)
 
 
 @dataclass
@@ -33,7 +32,6 @@ class _Sent:
     source_name: str
     url: str
     weight: float
-    side: str
     bias: BiasLabel
 
 
@@ -49,17 +47,19 @@ def _anchors(text: str) -> set[str]:
 def _gather_sentences(cluster: EventCluster) -> list[_Sent]:
     out: list[_Sent] = []
     for a in cluster.articles:
-        for s in split_sentences(a.text):
-            if is_factual(s):
-                out.append(_Sent(s, a.source_name, a.url, a.bias.fact_weight, a.side, a.bias))
+        for s in split_sentences(a.content or a.summary or a.title):
+            if is_factual(s) and is_clean_fact(s) and len(s) <= 400:
+                out.append(_Sent(s, a.source_name, a.url, a.bias.fact_weight, a.bias))
     return out
 
 
 def _group(sents: list[_Sent], vecs: np.ndarray) -> list[list[int]]:
-    """相似 OR 锚点一致 → 归入同一事实族。"""
+    """仅把相近且有一致锚点的陈述放在同一事实组。"""
     n = len(sents)
     sim = vecs @ vecs.T
     anchors = [_anchors(s.text) for s in sents]
+    numbers = [set(_NUMBER_RE.findall(s.text.lower())) for s in sents]
+    negated = [bool(_NEGATION_RE.search(s.text)) for s in sents]
     groups: list[list[int]] = []
     used = [False] * n
     for i in range(n):
@@ -69,8 +69,13 @@ def _group(sents: list[_Sent], vecs: np.ndarray) -> list[list[int]]:
         for j in range(i + 1, n):
             if used[j]:
                 continue
-            share_anchor = bool(anchors[i] & anchors[j])
-            if sim[i, j] >= SIM_THRESHOLD or share_anchor:
+            if all(
+                sim[m, j] >= SIM_THRESHOLD
+                and anchors[m] & anchors[j]
+                and numbers[m] == numbers[j]
+                and negated[m] == negated[j]
+                for m in members
+            ):
                 members.append(j)
         for m in members:
             used[m] = True
@@ -87,39 +92,22 @@ def extract_facts(cluster: EventCluster, embedder: Embedder, max_facts: int = 5)
 
     facts: list[FactStatement] = []
     for members in groups:
-        if len(members) < 1:
-            continue
-        group = [sents[i] for i in members]
-        distinct_sources = {s.source_name for s in group}
-        common = len(distinct_sources) >= 2
-        support = sum(s.weight for s in group)
-        rep = max(group, key=lambda s: (s.weight, len(s.text)))
-        spans: list[QuoteSpan] = []
-        seen_src = set()
-        for s in sorted(group, key=lambda s: s.weight, reverse=True):
-            if s.source_name in seen_src:
-                continue
-            seen_src.add(s.source_name)
-            spans.append(
-                QuoteSpan(
-                    source_name=s.source_name,
-                    url=s.url,
-                    quote=s.text[:400],
-                    bias=s.bias,
-                )
-            )
-            if len(spans) >= 2:
-                break
-        if not spans or not is_clean_fact(rep.text):
-            continue
-        diversity = min(len(distinct_sources), 5) / 5
-        conf = min(1.0, (support / max(1.0, len(distinct_sources))) * 0.5 + diversity * 0.5)
+        sources: dict[str, _Sent] = {}
+        for s in sorted((sents[i] for i in members), key=lambda s: (-s.weight, len(s.text))):
+            sources.setdefault(s.source_name, s)
+        support = list(sources.values())
+        spans = [
+            QuoteSpan(source_name=s.source_name, url=s.url, quote=s.text, bias=s.bias)
+            for s in support[:5]
+        ]
+        diversity = min(len(support), 5) / 5
+        conf = sum(s.weight for s in support) / len(support) * 0.5 + diversity * 0.5
         facts.append(
             FactStatement(
-                text=rep.text,
+                text=support[0].text,
                 quote_spans=spans,
                 confidence=round(conf, 2),
-                single_source_claim=not common,
+                single_source_claim=len(support) == 1,
             )
         )
 

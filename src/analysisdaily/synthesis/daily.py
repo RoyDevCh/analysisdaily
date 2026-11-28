@@ -7,10 +7,11 @@
 from __future__ import annotations
 
 from datetime import date, datetime, timezone
+from urllib.parse import quote
 
 from pydantic import BaseModel, Field
 
-from ..models.report import StructuredReport
+from ..models.report import FactStatement, StructuredReport
 
 MAX_ITEMS = 12  # 主报告展开的事件数上限
 
@@ -38,6 +39,9 @@ class DailyItem(BaseModel):
     source_count: int = 0
     coverage: str = ""
     preferred_sources: list[str] = Field(default_factory=list)
+    facts: list[FactStatement] = Field(default_factory=list)
+    corroborated_count: int = 0
+    partisan_outlets: tuple[int, int] = (0, 0)
 
 
 class CategorySection(BaseModel):
@@ -64,7 +68,7 @@ class DailyReport(BaseModel):
 
 def _to_item(r: StructuredReport, source_weights: dict | None = None) -> DailyItem:
     facts = r.verified_facts
-    single_ratio = sum(1 for f in facts if f.single_source_claim) / max(1, len(facts))
+    corroborated = sum(not f.single_source_claim for f in facts)
     source_weights = source_weights or {}
     pref = [
         s.name for s in sorted(r.sources, key=lambda s: -source_weights.get(s.name, 0.0))
@@ -72,13 +76,20 @@ def _to_item(r: StructuredReport, source_weights: dict | None = None) -> DailyIt
     ][:3]
     return DailyItem(
         headline=r.headline, event_id=r.event_id, category=r.category,
+        headline_zh=r.headline_zh,
         preferred_sources=pref,
         summary=(r.summary or "").strip(),
         left_focus=r.perspectives_divergence.left_leaning_focus or "",
         right_focus=r.perspectives_divergence.right_leaning_focus or "",
         blindspot=r.perspectives_divergence.blindspot_warning or "",
-        single_source=single_ratio > 0.5,
-        source_count=r.raw_article_count,
+        single_source=corroborated == 0,
+        source_count=len({s.name for s in r.sources}),
+        facts=facts[:3],
+        corroborated_count=corroborated,
+        partisan_outlets=(
+            sum(s.bias.side == "left_leaning" for s in r.sources),
+            sum(s.bias.side == "right_leaning" for s in r.sources),
+        ),
         coverage=(
             f"中心 {r.perspectives_divergence.center_coverage} / 左 {r.perspectives_divergence.left_coverage} / "
             f"右 {r.perspectives_divergence.right_coverage}"
@@ -88,28 +99,15 @@ def _to_item(r: StructuredReport, source_weights: dict | None = None) -> DailyIt
 
 def _item_score(it: DailyItem) -> tuple:
     # 印证度：来源多且非"单方"靠前
-    return (-it.source_count, it.single_source)
+    return (-it.corroborated_count, -it.source_count, it.event_id)
 
 
 def _lead_paragraph_zh(daily: DailyReport) -> str:
-    cats = "、".join(s.category for s in daily.sections[:3])
-    top = daily.top_stories[0].headline_zh or daily.top_stories[0].headline if daily.top_stories else ""
-    tail = (daily.top_stories[1].headline_zh or daily.top_stories[1].headline) if len(daily.top_stories) > 1 else ""
-    if daily.top_stories and len(daily.top_stories) > 1:
-        return (f"今日共汇总 {daily.event_count} 条事件，来自 {daily.source_total} 篇报道，聚焦 {cats} 等领域。最受关注：{top}；{tail}。已过滤情绪词并仅保留带引文接地的事实。")
-    return f"今日共汇总 {daily.event_count} 条事件，来自 {daily.source_total} 篇报道，聚焦 {cats} 等领域。"
+    return f"本期整理 {daily.event_count} 条事件，涉及 {daily.source_total} 家媒体。"
 
 
 def _lead_paragraph(daily: DailyReport) -> str:
-    cats = "、".join(CATEGORY_EN.get(s.category, s.category) for s in daily.sections[:3])
-    top = daily.top_stories[0].headline if daily.top_stories else ""
-    tail = daily.top_stories[1].headline if len(daily.top_stories) > 1 else ""
-    if daily.top_stories and len(daily.top_stories) > 1:
-        return (
-            f"Today's digest covers {daily.event_count} events from {daily.source_total} sources, focusing on "
-            f"{cats}. Most covered: {top}; {tail}. Emotive language is filtered and every fact is quote-grounded."
-        )
-    return f"Today's digest covers {daily.event_count} events from {daily.source_total} sources, focusing on {cats}."
+    return f"This edition covers {daily.event_count} events reported by {daily.source_total} outlets."
 
 
 def build_daily_report(reports: list[StructuredReport], generated_at: str, max_items: int = MAX_ITEMS, source_weights: dict | None = None) -> DailyReport:
@@ -136,7 +134,7 @@ def build_daily_report(reports: list[StructuredReport], generated_at: str, max_i
         date=reports[0].date if reports else datetime.now(timezone.utc).date(),
         event_count=len(reports),
         shown_count=len(shown),
-        source_total=sum(r.raw_article_count for r in reports),
+        source_total=len({s.name for r in reports for s in r.sources}),
         top_stories=shown[:5],
         sections=sections,
         more_items=more,
@@ -148,67 +146,65 @@ def build_daily_report(reports: list[StructuredReport], generated_at: str, max_i
     return daily
 
 
-def _item_line(it: DailyItem, lang: str = "zh") -> str:
-    en = lang == "en"
-    flag = " ⚠单方" if it.single_source else ""
-    head = it.headline_zh if (not en and it.headline_zh) else it.headline
-    body = it.summary_zh if (not en and it.summary_zh) else it.summary
-    lines = [f"### {head}{flag}（{it.source_count} 来源 | {it.coverage}）"]
-    if body:
-        lines.append(body.strip())
-    if it.preferred_sources:
-        lines.append("  \U0001f4cc 偏好信源：" + "、".join(it.preferred_sources))
-    focus = []
-    left = it.left_zh if (not en and it.left_zh) else it.left_focus
-    right = it.right_zh if (not en and it.right_zh) else it.right_focus
-    blind = it.blindspot_zh if (not en and it.blindspot_zh) else it.blindspot
-    if left:
-        focus.append(f"左翼：{left}")
-    if right:
-        focus.append(f"右翼：{right}")
-    if blind:
-        focus.append(f"盲区：{blind}")
-    if focus:
-        lines.append("  " + "；".join(focus))
-    return "\n".join(lines)
+def _plain(text: str) -> str:
+    return " ".join(text.split()).replace("<", "&lt;").replace(">", "&gt;").replace("[", "\\[")
+
+
+def _headline(item: DailyItem, lang: str) -> str:
+    return _plain(item.headline_zh or item.headline if lang == "zh" else item.headline)
 
 
 def render_daily_report_md(daily: DailyReport, lang: str = "zh") -> str:
     en = lang == "en"
-    _cat = lambda c: (CATEGORY_EN.get(c, c) if en else c)
-    title = f"Neutral Daily Report · {daily.date.isoformat()}" if en else f"中立客观日报 · {daily.date.isoformat()}"
-    lead = daily.lead_zh if (not en and daily.lead_zh) else daily.lead_paragraph
-    feat = daily.feature_zh if (not en and daily.feature_zh) else daily.feature
-    lines = [f"# {title}", "", lead, ""]
-    if feat:
-        lines.append("## 深度报道")
-        for para in feat.split("\n\n"):
-            if para.strip():
-                lines.append(para.strip())
-        lines.append("")
+    title = "Neutral Daily Report" if en else "中立客观日报"
+    lines = [f"# {title} · {daily.date.isoformat()}", "", daily.lead_paragraph if en else daily.lead_zh, ""]
+    if not en and any(
+        not item.headline_zh or any(not f.text_zh for f in item.facts)
+        for item in [it for sec in daily.sections for it in sec.items] + daily.more_items[:12]
+    ):
+        lines.extend(["部分条目保留英文原文。", ""])
     if daily.top_stories:
-        lines.append("## 今日要点")
-        for it in daily.top_stories:
-            lines.append(_item_line(it, lang))
+        lines.append("## Top stories" if en else "## 今日要点")
+        for item in daily.top_stories:
+            label = f"Section: {CATEGORY_EN.get(item.category, item.category)}" if en else f"见{item.category}"
+            lines.append(f"- {_headline(item, lang)} · {label}")
         lines.append("")
-    for sec in daily.sections:
-        lines.append(f"## {_cat(sec.category)}（{len(sec.items)}）")
-        for it in sec.items:
-            lines.append(_item_line(it, lang))
-        lines.append("")
+    for section in daily.sections:
+        category = CATEGORY_EN.get(section.category, section.category) if en else section.category
+        lines.extend([f"## {category}", ""])
+        for item in section.items:
+            lines.extend([f"### {_headline(item, lang)}", ""])
+            for fact in item.facts:
+                text = _plain(fact.text if en else fact.text_zh or fact.text)
+                status = (
+                    ("Single outlet" if fact.single_source_claim else "Multiple outlets") if en
+                    else ("单一媒体报道" if fact.single_source_claim else "多家媒体报道")
+                )
+                ordered = sorted(
+                    fact.quote_spans,
+                    key=lambda q: item.preferred_sources.index(q.source_name)
+                    if q.source_name in item.preferred_sources else len(item.preferred_sources),
+                )
+                links = ", ".join(
+                    f"[{_plain(q.source_name)}](<{quote(q.url, safe=':/?#[]@!$&()*+,;=%')}>)"
+                    for q in ordered if q.url.startswith(("https://", "http://"))
+                    and not any(c.isspace() for c in q.url)
+                )
+                lines.append(f"- {text} ({status}{': ' + links if links else ''})")
+            left, right = item.partisan_outlets
+            if left or right:
+                lines.append(
+                    f"Outlets sampled · Left {left} / Right {right}" if en
+                    else f"样本覆盖 · 左倾 {left} 家 / 右倾 {right} 家"
+                )
+            lines.append("")
     if daily.more_items:
-        lines.append(f"## 其它事件（{len(daily.more_items)}）")
-        for it in daily.more_items:
-            lines.append(f"- {it.headline}（{it.source_count} 来源）")
-        lines.append("")
-    if daily.reporting_gaps:
-        lines.append("## 报道盲区")
-        for g in daily.reporting_gaps:
-            lines.append(f"- {g}")
+        lines.append(f"## {'More events' if en else '其他事件'}")
+        for item in daily.more_items[:12]:
+            lines.append(f"- {_headline(item, lang)}")
         lines.append("")
     if daily.tracking:
-        lines.append("## " + ("Event Tracking (cross-day timeline)" if en else "事件追踪（跨日时间线）"))
+        lines.append("## " + ("Event tracking" if en else "事件追踪"))
         lines.extend(daily.tracking)
         lines.append("")
-    lines.append("> 生成引擎：规则/LLM 兜底；每条事实均带引文接地；无共分母证据已被过滤。")
     return "\n".join(lines)

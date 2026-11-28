@@ -61,8 +61,6 @@ def run_pipeline(
     except Exception:
         logger.warning("postgres persist skipped", exc_info=True)
 
-    for r in reports:
-        write_report(r, out_dir)
     daily = None
     if reports:
         from ..synthesis.bilingual import localize_zh
@@ -70,23 +68,17 @@ def run_pipeline(
 
         localize_zh(reports, settings)  # 逐项翻译为中文（在构建日报前）
         daily = build_daily_report(reports, generated_at, source_weights=settings.source_weights)
-        # 跨事件深度报道（LLM 执笔，失败回退规则）
-        from ..synthesis.feature import write_feature
-
-        items = [it for sec in daily.sections for it in sec.items]
-        daily.feature = write_feature(items, settings)
+        for r in reports:
+            write_report(r, out_dir)
         # 事件追踪：把今天的每条事件并入跨日线程（data/threads.json）
         from ..tracking.threads import load_threads, render_tracking, save_threads, update_threads
 
         threads_path = settings.app_data_dir / "threads.json"
         _threads = update_threads(embedder, reports, load_threads(threads_path), report_date.strftime("%Y%m%d"))
         save_threads(threads_path, _threads)
-        daily.tracking = render_tracking(_threads)
-        # 双语：英文版（原生）+ 中文版（整篇 LLM 翻译，实测最可靠）
-        from ..synthesis.bilingual import translate_to_zh
-
+        daily.tracking = render_tracking(_threads, active_date=date_str)
         brief_en = render_daily_report_md(daily, lang="en")
-        brief_zh = translate_to_zh(settings, brief_en)
+        brief_zh = render_daily_report_md(daily, lang="zh")
         (out_dir / ("daily-" + report_date.isoformat() + ".en.md")).write_text(brief_en, encoding="utf-8")
         (out_dir / ("daily-" + report_date.isoformat() + ".zh.md")).write_text(brief_zh, encoding="utf-8")
         try:

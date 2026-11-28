@@ -35,7 +35,7 @@ def _cluster_id(date_str: str, slug: str, seq: int) -> str:
 def _slugify_terms(title: str) -> str:
     seen = set()
     terms = []
-    for word in re.findall(r"[\w\u4e00-\u9fff]+", title.lower()):
+    for word in re.findall(r"[a-z0-9]+", title.lower()):
         if word in STOP or word in seen:
             continue
         seen.add(word)
@@ -43,6 +43,20 @@ def _slugify_terms(title: str) -> str:
         if len(terms) >= 4:
             break
     return "-".join(terms) or "event"
+
+
+def _has_shared_title_terms(articles: list[RawArticle]) -> bool:
+    terms = [
+        set(re.findall(r"[a-z0-9]+|[\u4e00-\u9fff]", article.title.lower())) - STOP
+        for article in articles
+    ]
+    return all(
+        any(
+            other.source_name != article.source_name and len(terms[i] & terms[j]) >= 2
+            for j, other in enumerate(articles)
+        )
+        for i, article in enumerate(articles)
+    )
 
 
 class HdbscanClusterer:
@@ -64,8 +78,7 @@ class HdbscanClusterer:
         windowed = self._sliding_window(articles)
         if not windowed:
             return []
-        texts = [a.text for a in windowed]
-        vecs = self.embedder.encode(texts)
+        vecs = self.embedder.encode([a.text for a in windowed])
         labels = self._compute_labels(windowed, vecs)
 
         groups: dict[int, list[RawArticle]] = {}
@@ -76,6 +89,8 @@ class HdbscanClusterer:
         seq_by_terms: Counter = Counter()
         for lab, arts in groups.items():
             if lab < 1 or len(arts) < self.min_samples or len({a.source_name for a in arts}) < 2:
+                continue
+            if not _has_shared_title_terms(arts):
                 continue
             arts.sort(key=lambda a: a.bias.fact_weight, reverse=True)
             slug = _slugify_terms(arts[0].title)
@@ -196,8 +211,8 @@ class HdbscanClusterer:
         return list(groups.values())
 
     def _merge_groups(self, groups: list[list[int]], vecs: np.ndarray, threshold: float) -> list[list[int]]:
-        if not groups:
-            return []
+        if len(groups) <= 1:
+            return groups
         from sklearn.cluster import AgglomerativeClustering  # type: ignore
 
         centroids = np.stack([vecs[g].mean(axis=0) for g in groups])
