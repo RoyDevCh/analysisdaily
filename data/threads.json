@@ -2213,7 +2213,7 @@
   },
   {
     "thread_id": "thread-u-s-military-strikes-iran-while-trump-vo",
-    "title": "In Canada, Quebec’s religious symbols ban faces a Supreme Court test",
+    "title": "Canada: Supreme Court largely upholds Quebec secularism bill",
     "category": "社会与公共政策",
     "events": [
       {
@@ -2277,6 +2277,13 @@
         "event_cluster_id": "20261127-canada-quebec-s-religious-01",
         "headline": "In Canada, Quebec’s religious symbols ban faces a Supreme Court test",
         "summary": "Canada’s top court weighs Bill 21, the Quebec law that shapes where Muslim women can work and where they feel welcome.",
+        "category": "社会与公共政策"
+      },
+      {
+        "date": "20261128",
+        "event_cluster_id": "20261128-canada-supreme-court-largely-01",
+        "headline": "Canada: Supreme Court largely upholds Quebec secularism bill",
+        "summary": "In a 6-1 ruling released on Friday morning , the supreme court found Quebec was permitted to shield the law, Bill 21, from most court challenges on the grounds that it violated charter rights.",
         "category": "社会与公共政策"
       }
     ]
@@ -8751,7 +8758,7 @@
   },
   {
     "thread_id": "thread-u-s-consumer-concerns-over-imported-meat",
-    "title": "Pregnant US inmate escapes in prison vehicle after medical appointment",
+    "title": "Mexico files complaint with US over DEA tip line on alleged drug dealers",
     "category": "未分类",
     "events": [
       {
@@ -8801,6 +8808,13 @@
         "event_cluster_id": "20261127-pregnant-us-inmate-escapes-01",
         "headline": "Pregnant US inmate escapes in prison vehicle after medical appointment",
         "summary": "Rebecca Taylor had been imprisoned in New Mexico for multiple theft and burglary charges.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261128",
+        "event_cluster_id": "20261128-mexico-files-complaint-us-01",
+        "headline": "Mexico files complaint with US over DEA tip line on alleged drug dealers",
+        "summary": "Tensions rise over DEA tip line, with Mexico emphasising respect for its sovereignty amidst growing bilateral discord.",
         "category": "未分类"
       }
     ]
@@ -11677,8 +11691,8 @@
   },
   {
     "thread_id": "thread-what-to-know-about-us-federal-reserve-s-",
-    "title": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
-    "category": "未分类",
+    "title": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
+    "category": "经济与市场",
     "events": [
       {
         "date": "20260917",
@@ -11714,6 +11728,13 @@
         "headline": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
         "summary": "The asteroid's surface was transformed after a spacecraft was deliberately crashed into it four years ago",
         "category": "未分类"
+      },
+      {
+        "date": "20261128",
+        "event_cluster_id": "20261128-airline-norse-atlantic-files-01",
+        "headline": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
+        "summary": "The low-cost airline was only founded a few years ago and had been struggling to turn a profit.",
+        "category": "经济与市场"
       }
     ]
   },
@@ -14365,8 +14386,8 @@
   },
   {
     "thread_id": "thread-real-madrid-beat-villarreal-1-0-but-vini",
-    "title": "TOMORROW X TOGETHER Team With POP MART For PPULBACollaboration",
-    "category": "经济与市场",
+    "title": "Bronson Reed (Jermaine Haley) has sadly passed away at Age 38.",
+    "category": "未分类",
     "events": [
       {
         "date": "20261011",
@@ -14388,6 +14409,13 @@
         "headline": "TOMORROW X TOGETHER Team With POP MART For PPULBACollaboration",
         "summary": "K-pop stars TOMORROW X TOGETHER (TXT) have teamed up with global merchandise company POP MART to create exclusive PPULBATU x TXT Star Series merchandise.",
         "category": "经济与市场"
+      },
+      {
+        "date": "20261128",
+        "event_cluster_id": "20261128-bronson-reed-jermaine-haley-01",
+        "headline": "Bronson Reed (Jermaine Haley) has sadly passed away at Age 38.",
+        "summary": "WWE star Bronson Reed, whose real name is Jermaine Haley, died Friday due to 'medical complications', the company announced.",
+        "category": "未分类"
       }
     ]
   },
@@ -14897,8 +14925,8 @@
   },
   {
     "thread_id": "thread-actress-selma-blair-says-she-did-not-int",
-    "title": "The game continued after the incident.",
-    "category": "未分类",
+    "title": "Greater Manchester police said they were working to identify the suspects and the substance involved during the incident",
+    "category": "文化体育",
     "events": [
       {
         "date": "20261018",
@@ -14913,6 +14941,13 @@
         "headline": "The game continued after the incident.",
         "summary": "The game continued after the incident. The American Conference said the decision was made before his death was known.",
         "category": "未分类"
+      },
+      {
+        "date": "20261128",
+        "event_cluster_id": "20261128-police-suspect-criminals-robbed-01",
+        "headline": "Greater Manchester police said they were working to identify the suspects and the substance involved during the incident",
+        "summary": "Greater Manchester police said they were working to identify the suspects and the substance involved during the incident at the Co-op Live Arena on Sunday evening.",
+        "category": "文化体育"
       }
     ]
   },
