@@ -2285,6 +2285,13 @@
         "headline": "Canada: Supreme Court largely upholds Quebec secularism bill",
         "summary": "In a 6-1 ruling released on Friday morning , the supreme court found Quebec was permitted to shield the law, Bill 21, from most court challenges on the grounds that it violated charter rights.",
         "category": "社会与公共政策"
+      },
+      {
+        "date": "20261128",
+        "event_cluster_id": "20261128-canada-supreme-court-largely-01",
+        "headline": "Canada: Supreme Court largely upholds Quebec secularism bill",
+        "summary": "Quebec's government passed Bill 21 to ban religious symbols for public servants, arguing it was necessary to protect its secularist society.",
+        "category": "社会与公共政策"
       }
     ]
   },
@@ -5790,7 +5797,7 @@
   },
   {
     "thread_id": "thread-bosnian-serb-war-criminal-ratko-mladic-d",
-    "title": "In Afghanistan, no female doctor often means no treatment for women",
+    "title": "Healthcare workers and other public employees have been instructed to address women as \"Bibi,\" meaning grandmother or ol",
     "category": "未分类",
     "events": [
       {
@@ -5861,6 +5868,13 @@
         "event_cluster_id": "20261126-afghanistan-no-female-doctor-01",
         "headline": "In Afghanistan, no female doctor often means no treatment for women",
         "summary": "Millions of women in Afghanistan, particularly pregnant women, are suffering under Taliban restrictions and are increasingly losing access to life-saving medical care.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261128",
+        "event_cluster_id": "20261128-taliban-reportedly-strips-women-01",
+        "headline": "Healthcare workers and other public employees have been instructed to address women as \"Bibi,\" meaning grandmother or ol",
+        "summary": "Healthcare workers and other public employees have been instructed to address women as \"Bibi,\" meaning grandmother or old woman, according to reporting by Afghan news outlet Zan Times and The Guardian cited by El País.",
         "category": "未分类"
       }
     ]
@@ -14948,6 +14962,13 @@
         "headline": "Greater Manchester police said they were working to identify the suspects and the substance involved during the incident",
         "summary": "Greater Manchester police said they were working to identify the suspects and the substance involved during the incident at the Co-op Live Arena on Sunday evening.",
         "category": "文化体育"
+      },
+      {
+        "date": "20261128",
+        "event_cluster_id": "20261128-police-suspect-criminals-robbed-01",
+        "headline": "Greater Manchester police said they were working to identify the suspects and the substance involved during the incident",
+        "summary": "A concert in Manchester, England, by the rapper Don Toliver was canceled mid-performance on Sunday after some in the crowd began feeling the effects of what the police called “an unknown substance.”",
+        "category": "文化体育"
       }
     ]
   },
@@ -14967,8 +14988,8 @@
   },
   {
     "thread_id": "thread-curfew-imposed-in-parts-of-central-paris",
-    "title": "Iran: Exiled journalists still repressed by regime",
-    "category": "经济与市场",
+    "title": "US disables ship attempting to breach Iran blockade",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261020",
@@ -14997,6 +15018,13 @@
         "headline": "Iran: Exiled journalists still repressed by regime",
         "summary": "For many independent reporters, leaving Iran does not mean fully escaping the grasp of the Iranian state. The regime uses family members, bank accounts and the property they left behind to apply pressure across borders.",
         "category": "经济与市场"
+      },
+      {
+        "date": "20261128",
+        "event_cluster_id": "20261128-us-disables-ship-attempting-01",
+        "headline": "US disables ship attempting to breach Iran blockade",
+        "summary": "The US military says it disabled a commercial ship after it left an Iranian port and ignored warnings to stop.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -15716,8 +15744,8 @@
   },
   {
     "thread_id": "thread-nine-die-in-cataclysmic-florida-business",
-    "title": "Estonia closing land borders with Russia to keep out spies",
-    "category": "未分类",
+    "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261102",
@@ -15753,6 +15781,13 @@
         "headline": "Estonia closing land borders with Russia to keep out spies",
         "summary": "Estonia is set to close its land border crossings to Russia by December 1.",
         "category": "未分类"
+      },
+      {
+        "date": "20261128",
+        "event_cluster_id": "20261128-yuri-i-used-play-01",
+        "headline": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
+        "summary": "My colleagues and I had been working our way through more than 11m death certificates leaked from Rosstat, Russia’s state statistics agency, and identifying nearly half a million Russian soldiers who had died in the war in Ukraine.",
+        "category": "安全与冲突"
       }
     ]
   },
