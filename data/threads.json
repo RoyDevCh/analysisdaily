@@ -1709,7 +1709,7 @@
   },
   {
     "thread_id": "thread-norway-s-new-king-haakon-viii-takes-oath",
-    "title": "Why a far-right cabinet minister in Israel has Netanyahu's ear",
+    "title": "Netanyahu proposes rotational govt as he fights for survival",
     "category": "国际政治",
     "events": [
       {
@@ -1787,6 +1787,13 @@
         "event_cluster_id": "20261025-why-far-right-cabinet-01",
         "headline": "Why a far-right cabinet minister in Israel has Netanyahu's ear",
         "summary": "Israel's most far-right cabinet minister helped dictate hardline policies toward Palestinians in recent years. Benjamin Netanyahu vows to give him a senior position if Netanyahu is reelected next week.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261129",
+        "event_cluster_id": "20261129-netanyahu-proposes-rotational-govt-01",
+        "headline": "Netanyahu proposes rotational govt as he fights for survival",
+        "summary": "A proposal from Israel’s caretaker prime minister Netanyahu to share Israel’s premiership with Gadi Eisenkot.",
         "category": "国际政治"
       }
     ]
@@ -3697,7 +3704,7 @@
   },
   {
     "thread_id": "thread-keir-starmer-announces-departure-from-pa",
-    "title": "Albania's youth are protesting in Flamingo Revolution, not leaving the country anymore",
+    "title": "Police officer set on fire during Albania protests",
     "category": "国际政治",
     "events": [
       {
@@ -3796,6 +3803,13 @@
         "event_cluster_id": "20261127-albania-s-youth-protesting-01",
         "headline": "Albania's youth are protesting in Flamingo Revolution, not leaving the country anymore",
         "summary": "Youth protests against a rigid political system and corruption have shaken the government of Albanian Prime Minister Edi Rama. They also show that fewer young people are willing to emigrate in search of a better future.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261129",
+        "event_cluster_id": "20261129-police-officer-set-fire-01",
+        "headline": "Police officer set on fire during Albania protests",
+        "summary": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
         "category": "国际政治"
       }
     ]
@@ -5713,8 +5727,8 @@
   },
   {
     "thread_id": "thread-three-unrelated-news-items-reported-acro",
-    "title": "Never Mind The Kids, Adults Are Driving The Top 10 Christmas Toys",
-    "category": "未分类",
+    "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+    "category": "社会与公共政策",
     "events": [
       {
         "date": "20260902",
@@ -5792,6 +5806,13 @@
         "headline": "Never Mind The Kids, Adults Are Driving The Top 10 Christmas Toys",
         "summary": "Toy shopping is no longer child's play as adults, let's not call them grown ups, double down on nostalgia, reflected in predictions for this year's top 10 Christmas toys.",
         "category": "未分类"
+      },
+      {
+        "date": "20261129",
+        "event_cluster_id": "20261129-explosion-school-eastern-afghanistan-01",
+        "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+        "summary": "An explosion at a school in northeast Afghanistan has killed at least 10 people and injured 110 more, according to a spokesperson for the Taliban's Interior Ministry and the BBC .",
+        "category": "社会与公共政策"
       }
     ]
   },
@@ -8772,7 +8793,7 @@
   },
   {
     "thread_id": "thread-u-s-consumer-concerns-over-imported-meat",
-    "title": "Mexico files complaint with US over DEA tip line on alleged drug dealers",
+    "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
     "category": "未分类",
     "events": [
       {
@@ -8829,6 +8850,13 @@
         "event_cluster_id": "20261128-mexico-files-complaint-us-01",
         "headline": "Mexico files complaint with US over DEA tip line on alleged drug dealers",
         "summary": "Tensions rise over DEA tip line, with Mexico emphasising respect for its sovereignty amidst growing bilateral discord.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261129",
+        "event_cluster_id": "20261129-un-rapporteur-albanese-arrives-01",
+        "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
+        "summary": "Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
         "category": "未分类"
       }
     ]
@@ -10333,8 +10361,8 @@
   },
   {
     "thread_id": "thread-california-bets-on-a-non-ultra-processed",
-    "title": "Hourglass founder opens NYC store; NBC host shares breast cancer diagnosis",
-    "category": "社会与公共政策",
+    "title": "Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways",
+    "category": "未分类",
     "events": [
       {
         "date": "20260910",
@@ -10384,6 +10412,13 @@
         "headline": "Hourglass founder opens NYC store; NBC host shares breast cancer diagnosis",
         "summary": "Hourglass founder Carisa Janes opened a physical store for her Outside In and Nature of Things concepts in New York's SoHo. Separately, an NBC television host disclosed on air in April that she was diagnosed with breast cancer and underwent a double mastectomy, describing a period of deep depression.",
         "category": "社会与公共政策"
+      },
+      {
+        "date": "20261129",
+        "event_cluster_id": "20261129-princess-catherine-s-cancer-01",
+        "headline": "Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways",
+        "summary": "Catherine, Princess of Wales, touring a hospital wing in Bordon, England, in November.",
+        "category": "未分类"
       }
     ]
   },
@@ -10641,7 +10676,7 @@
   },
   {
     "thread_id": "thread-china-cargo-ship-fire-kills-at-least-25",
-    "title": "Israeli strike kills four people in Gaza",
+    "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
     "category": "安全与冲突",
     "events": [
       {
@@ -10670,6 +10705,20 @@
         "event_cluster_id": "20261125-israeli-strike-kills-four-01",
         "headline": "Israeli strike kills four people in Gaza",
         "summary": "An Israeli airstrike on an apartment building in the Shati refugee camp has killed at least four people.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261129",
+        "event_cluster_id": "20261129-two-staff-killed-israeli-01",
+        "headline": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+        "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261129",
+        "event_cluster_id": "20261129-israeli-strike-kills-2-01",
+        "headline": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+        "summary": "An employee of Doctors Without Borders at the site of an Israeli airstrike in Gaza that the medical aid group said killed two of its workers.",
         "category": "安全与冲突"
       }
     ]
@@ -12384,7 +12433,7 @@
   },
   {
     "thread_id": "thread-ireland-s-data-protection-commission-fin",
-    "title": "Threat from China looms large over Taiwan’s local elections",
+    "title": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's politic",
     "category": "国际政治",
     "events": [
       {
@@ -12483,6 +12532,13 @@
         "event_cluster_id": "20261127-threat-china-looms-large-01",
         "headline": "Threat from China looms large over Taiwan’s local elections",
         "summary": "Taiwanese officials raise alarm over interference by China in elections that will shape fortunes of ruling party Taiwanese voters go to the polls on Saturday in closely watched local elections that will shape the fortunes of the ruling Democratic Progressive party (DPP) as it navigates an increasingly precarious set of relationships on the global stage. Saturday’s vote will choose mayors, council ",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261129",
+        "event_cluster_id": "20261129-taiwan-s-local-elections-01",
+        "headline": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's politic",
+        "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
         "category": "国际政治"
       }
     ]
@@ -14785,7 +14841,7 @@
   },
   {
     "thread_id": "thread-argentina-targets-uk-in-legal-claim-over",
-    "title": "Argentina targets UK in legal claim over Falklands oil exploration",
+    "title": "Argentina's bid to stop Falklands oil drilling rejected",
     "category": "未分类",
     "events": [
       {
@@ -14793,6 +14849,13 @@
         "event_cluster_id": "20261014-argentina-targets-uk-legal-01",
         "headline": "Argentina targets UK in legal claim over Falklands oil exploration",
         "summary": "The action filed with an international maritime tribunal is the latest development in an escalating row over the Falkland Islands.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261129",
+        "event_cluster_id": "20261129-argentina-s-bid-stop-01",
+        "headline": "Argentina's bid to stop Falklands oil drilling rejected",
+        "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
         "category": "未分类"
       }
     ]
@@ -15744,7 +15807,7 @@
   },
   {
     "thread_id": "thread-nine-die-in-cataclysmic-florida-business",
-    "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
+    "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
     "category": "安全与冲突",
     "events": [
       {
@@ -15787,6 +15850,13 @@
         "event_cluster_id": "20261128-yuri-i-used-play-01",
         "headline": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
         "summary": "My colleagues and I had been working our way through more than 11m death certificates leaked from Rosstat, Russia’s state statistics agency, and identifying nearly half a million Russian soldiers who had died in the war in Ukraine.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261129",
+        "event_cluster_id": "20261129-zelenskyy-rejects-trump-s-01",
+        "headline": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+        "summary": "Ukrainian President Volodymyr Zelenskyy he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.",
         "category": "安全与冲突"
       }
     ]
@@ -16213,8 +16283,8 @@
   },
   {
     "thread_id": "thread-afghanistan-s-new-road-to-china-ends-at-",
-    "title": "Afghanistan’s new road to China ends at a closed border",
-    "category": "国际政治",
+    "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+    "category": "气候与环境",
     "events": [
       {
         "date": "20261114",
@@ -16222,6 +16292,13 @@
         "headline": "Afghanistan’s new road to China ends at a closed border",
         "summary": "Taliban government hopes its Wakhan Corridor road will open new trade routes and reduce reliance on Pakistan.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261129",
+        "event_cluster_id": "20261129-el-nino-floods-hit-01",
+        "headline": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+        "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region.",
+        "category": "气候与环境"
       }
     ]
   },
@@ -16381,8 +16458,8 @@
   },
   {
     "thread_id": "thread-new-zealand-s-ruling-coalition-falls-sho",
-    "title": "New Zealand's ruling coalition falls short of parliamentary majority by one seat",
-    "category": "国际政治",
+    "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+    "category": "未分类",
     "events": [
       {
         "date": "20261127",
@@ -16390,6 +16467,13 @@
         "headline": "New Zealand's ruling coalition falls short of parliamentary majority by one seat",
         "summary": "The right-leaning ruling bloc led by the National Party has fallen short of the majority needed to govern.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261129",
+        "event_cluster_id": "20261129-taiwan-s-opposition-fends-01",
+        "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+        "category": "未分类"
       }
     ]
   }
