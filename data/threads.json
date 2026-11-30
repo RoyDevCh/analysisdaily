@@ -456,8 +456,8 @@
   },
   {
     "thread_id": "thread-bus-crash-in-egypt-s-south-sinai-kills-a",
-    "title": "New Zealand’s Opportunity Party poised to become election kingmaker",
-    "category": "国际政治",
+    "title": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
+    "category": "未分类",
     "events": [
       {
         "date": "20260902",
@@ -668,6 +668,13 @@
         "headline": "New Zealand’s Opportunity Party poised to become election kingmaker",
         "summary": "The newly-elected Opportunity party is now in a position to swing New Zealand’s next parliament to the left or right.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261130",
+        "event_cluster_id": "20261130-watch-spain-s-far-01",
+        "headline": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
+        "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+        "category": "未分类"
       }
     ]
   },
@@ -9493,7 +9500,7 @@
   },
   {
     "thread_id": "thread-israeli-strikes-in-southern-lebanese-vil",
-    "title": "Israeli judges recommend dropping most serious charges against Netanyahu.",
+    "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
     "category": "未分类",
     "events": [
       {
@@ -9571,6 +9578,13 @@
         "event_cluster_id": "20261126-judges-recommend-prosecutors-end-01",
         "headline": "Israeli judges recommend dropping most serious charges against Netanyahu.",
         "summary": "Israeli judges have ruled there is little prospect Benjamin Netanyahu will be convicted of corruption.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261130",
+        "event_cluster_id": "20261130-israeli-leadership-rivals-discuss-01",
+        "headline": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+        "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
         "category": "未分类"
       }
     ]
@@ -10284,8 +10298,8 @@
   },
   {
     "thread_id": "thread-6-facts-about-grandparents-in-the-u-s",
-    "title": "Keisha Lance Bottoms makes history as Georgia’s first Black woman governor",
-    "category": "国际政治",
+    "title": "Harry Styles fan injured after falling from balcony at concert",
+    "category": "文化体育",
     "events": [
       {
         "date": "20260910",
@@ -10342,6 +10356,13 @@
         "headline": "Keisha Lance Bottoms makes history as Georgia’s first Black woman governor",
         "summary": "Bottoms, a former adviser to ex-President Joe Biden, beat Republican Rick Jackson.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261130",
+        "event_cluster_id": "20261130-harry-styles-fan-injured-01",
+        "headline": "Harry Styles fan injured after falling from balcony at concert",
+        "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+        "category": "文化体育"
       }
     ]
   },
@@ -12342,7 +12363,7 @@
   },
   {
     "thread_id": "thread-yemenis-flee-across-red-sea-as-houthis-a",
-    "title": "Saudi Sovereign Wealth Fund Tower Damaged as Houthis Attack Riyadh",
+    "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
     "category": "安全与冲突",
     "events": [
       {
@@ -12427,6 +12448,13 @@
         "event_cluster_id": "20261120-saudi-sovereign-wealth-fund-01",
         "headline": "Saudi Sovereign Wealth Fund Tower Damaged as Houthis Attack Riyadh",
         "summary": "Towers in Riyadh, Saudi Arabia, in October, including the skyscraper, left, that houses the country’s Public Investment Fund.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261130",
+        "event_cluster_id": "20261130-pakistan-send-troops-saudi-01",
+        "headline": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+        "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
         "category": "安全与冲突"
       }
     ]
@@ -13161,8 +13189,8 @@
   },
   {
     "thread_id": "thread-5-arrested-in-u-k-near-base-used-by-u-s-",
-    "title": "Astronomers detect mysterious burst of energy from a galaxy far, far away",
-    "category": "气候与环境",
+    "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260928",
@@ -13184,6 +13212,13 @@
         "headline": "Astronomers detect mysterious burst of energy from a galaxy far, far away",
         "summary": "Intense flash of radio waves is more than 10bn years old and has travelled through ‘approximately 80% of cosmic history’ A long time ago in a galaxy far, far away, a mysterious flash of energy was released into the universe. Astronomers have now detected that flash – a burst of radio waves which travelled for more than 10bn years before reaching Earth – what they believe to be the most distant fas",
         "category": "气候与环境"
+      },
+      {
+        "date": "20261130",
+        "event_cluster_id": "20261130-spain-s-far-right-01",
+        "headline": "Spain’s far-right Vox leader celebrates Sanchez defeat",
+        "summary": "Far-right Vox leader Santiago Abascal hailed Pedro Sanchez’s election defeat shortly after the prime minister conceded.",
+        "category": "国际政治"
       }
     ]
   },
@@ -14155,7 +14190,7 @@
   },
   {
     "thread_id": "thread-israel-shuts-down-british-consulate-in-o",
-    "title": "Netanyahu and Eisenkot push for new government after election deadlock",
+    "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
     "category": "国际政治",
     "events": [
       {
@@ -14184,6 +14219,13 @@
         "event_cluster_id": "20261111-netanyahu-eisenkot-push-government-01",
         "headline": "Netanyahu and Eisenkot push for new government after election deadlock",
         "summary": "Netanyahu and Eisenkot push for new government after election deadlock",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261130",
+        "event_cluster_id": "20261130-eisenkot-plays-down-prospect-01",
+        "headline": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+        "summary": "Two hold a businesslike meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
         "category": "国际政治"
       }
     ]
