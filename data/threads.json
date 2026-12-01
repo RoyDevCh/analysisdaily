@@ -456,8 +456,8 @@
   },
   {
     "thread_id": "thread-bus-crash-in-egypt-s-south-sinai-kills-a",
-    "title": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
-    "category": "未分类",
+    "title": "What does Spain’s shift to the right mean for the pro-Palestine movement",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260902",
@@ -675,6 +675,13 @@
         "headline": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
         "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
         "category": "未分类"
+      },
+      {
+        "date": "20261201",
+        "event_cluster_id": "20261201-what-does-spain-s-01",
+        "headline": "What does Spain’s shift to the right mean for the pro-Palestine movement",
+        "summary": "A change in Spain s government policy on Palestine could be a challenge.",
+        "category": "国际政治"
       }
     ]
   },
@@ -6609,7 +6616,7 @@
   },
   {
     "thread_id": "thread-tiger-woods-pleads-guilty-to-reckless-dr",
-    "title": "What Jensen Huang's return teaches China's Xi about Trump",
+    "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
     "category": "未分类",
     "events": [
       {
@@ -6701,6 +6708,13 @@
         "event_cluster_id": "20261125-what-jensen-huang-s-01",
         "headline": "What Jensen Huang's return teaches China's Xi about Trump",
         "summary": "Huang being back at the helm of Nvidia is no guarantee of relief for Beijing.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261201",
+        "event_cluster_id": "20261201-north-korea-s-kim-01",
+        "headline": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+        "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
         "category": "未分类"
       }
     ]
@@ -11096,8 +11110,8 @@
   },
   {
     "thread_id": "thread-houthi-advance-in-yemen-is-about-more-th",
-    "title": "North Korea expels Swiss diplomat in sanctions row",
-    "category": "国际政治",
+    "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260912",
@@ -11210,6 +11224,13 @@
         "headline": "North Korea expels Swiss diplomat in sanctions row",
         "summary": "Swiss officials said relations would be kept through North Korea's embassy in Bern, and its own embassy in Beijing.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261201",
+        "event_cluster_id": "20261201-canada-warns-some-public-01",
+        "headline": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+        "summary": "The Office of the Chief Information Officer said the activity was detected over the past several weeks, adding that any shutdowns would be precautionary while security patches are installed, it said.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -14883,8 +14904,8 @@
   },
   {
     "thread_id": "thread-argentina-targets-uk-in-legal-claim-over",
-    "title": "Argentina's bid to stop Falklands oil drilling rejected",
-    "category": "未分类",
+    "title": "Israeli settlers set fire to three churches in West Bank",
+    "category": "经济与市场",
     "events": [
       {
         "date": "20261014",
@@ -14899,6 +14920,13 @@
         "headline": "Argentina's bid to stop Falklands oil drilling rejected",
         "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
         "category": "未分类"
+      },
+      {
+        "date": "20261201",
+        "event_cluster_id": "20261201-israeli-settlers-set-fire-01",
+        "headline": "Israeli settlers set fire to three churches in West Bank",
+        "summary": "Israeli settlers have attacked a church pastor and set fire to three churches and a mosque in the occupied West Bank.",
+        "category": "经济与市场"
       }
     ]
   },
@@ -15310,8 +15338,8 @@
   },
   {
     "thread_id": "thread-al-jazeera-reports-us-accuses-canada-of-",
-    "title": "Top spy agency suffers network outage, the latest US technical failure",
-    "category": "未分类",
+    "title": "India and Pakistan have a new battlefield: Netflix",
+    "category": "国际政治",
     "events": [
       {
         "date": "20261022",
@@ -15347,6 +15375,13 @@
         "headline": "Top spy agency suffers network outage, the latest US technical failure",
         "summary": "A series of unfortunate events has plagued the US. Al Jazeera’s Emma Withrow breaks down what we know.",
         "category": "未分类"
+      },
+      {
+        "date": "20261201",
+        "event_cluster_id": "20261201-india-pakistan-have-battlefield-01",
+        "headline": "India and Pakistan have a new battlefield: Netflix",
+        "summary": "Netflix faces pressure from both governments as a Pakistani series becomes the latest flashpoint between the neighbours.",
+        "category": "国际政治"
       }
     ]
   },
@@ -15905,8 +15940,8 @@
   },
   {
     "thread_id": "thread-shop-freezers-in-seven-european-countrie",
-    "title": "Europe on alert after supermarket freezers hit by cyber-attacks in 10 countries",
-    "category": "经济与市场",
+    "title": "Russia launches wave of deadly attacks on Ukrainian cities as Estonia closes land border – Europe live",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261103",
@@ -15921,6 +15956,13 @@
         "headline": "Europe on alert after supermarket freezers hit by cyber-attacks in 10 countries",
         "summary": "Supermarkets have reported problems from Estonia and Sweden to Portugal and Italy and many retainers have been forced to discard food.",
         "category": "经济与市场"
+      },
+      {
+        "date": "20261201",
+        "event_cluster_id": "20261201-russia-launches-wave-deadly-01",
+        "headline": "Russia launches wave of deadly attacks on Ukrainian cities as Estonia closes land border – Europe live",
+        "summary": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers a month who are killed or seriously injured in the conflict.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -16157,7 +16199,7 @@
   },
   {
     "thread_id": "thread-us-soldier-is-arrested-in-uk-on-suspicio",
-    "title": "US Soldier Is Arrested in UK on Suspicion of Spying for Russia",
+    "title": "Why is Estonia closing all border crossings with Russia",
     "category": "未分类",
     "events": [
       {
@@ -16165,6 +16207,13 @@
         "event_cluster_id": "20261111-us-soldier-arrested-uk-01",
         "headline": "US Soldier Is Arrested in UK on Suspicion of Spying for Russia",
         "summary": "The F.B.I. director, Kash Patel, said in a statement, “This F.B.I. has no tolerance for anyone who breaks their oath to the United States and whose actions endanger our national security and that of our partners.”",
+        "category": "未分类"
+      },
+      {
+        "date": "20261201",
+        "event_cluster_id": "20261201-why-estonia-closing-all-01",
+        "headline": "Why is Estonia closing all border crossings with Russia",
+        "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
         "category": "未分类"
       }
     ]
