@@ -456,7 +456,7 @@
   },
   {
     "thread_id": "thread-bus-crash-in-egypt-s-south-sinai-kills-a",
-    "title": "What does Spain’s shift to the right mean for the pro-Palestine movement",
+    "title": "The Sánchez era is over as Spain tilts to the right – but no one knows quite how far",
     "category": "国际政治",
     "events": [
       {
@@ -681,6 +681,13 @@
         "event_cluster_id": "20261201-what-does-spain-s-01",
         "headline": "What does Spain’s shift to the right mean for the pro-Palestine movement",
         "summary": "A change in Spain s government policy on Palestine could be a challenge.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261202",
+        "event_cluster_id": "20261202-s-nchez-era-spain-01",
+        "headline": "The Sánchez era is over as Spain tilts to the right – but no one knows quite how far",
+        "summary": "Sign up here The bus stops and lamp-posts have been stripped of their campaign posters, the spiky rhetoric of the debates has softened to talk of respect and reconciliation and, after what seems like an eternity, a wrung-out Spain is waiting to see what shape its next government will take.",
         "category": "国际政治"
       }
     ]
@@ -11530,7 +11537,7 @@
   },
   {
     "thread_id": "thread-alexander-zverev-vs-ben-shelton-us-open-",
-    "title": "Injured Ukrainian soldier rescued in first-ever drone evacuation mission",
+    "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
     "category": "安全与冲突",
     "events": [
       {
@@ -11573,6 +11580,13 @@
         "event_cluster_id": "20261020-injured-ukrainian-soldier-rescued-01",
         "headline": "Injured Ukrainian soldier rescued in first-ever drone evacuation mission",
         "summary": "The Ukrainian army says it has carried out the world’s first drone evacuation of a wounded soldier from the front line.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261202",
+        "event_cluster_id": "20261202-german-embassy-kyiv-damaged-01",
+        "headline": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+        "summary": "Drone strike near building comes hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone struck near the entrance to the German embassy in Kyiv, damaging the building, hours after Moscow again called on western diplomats to evacuate the city.",
         "category": "安全与冲突"
       }
     ]
@@ -13385,8 +13399,8 @@
   },
   {
     "thread_id": "thread-how-urban-suburban-and-rural-americans-e",
-    "title": "Prince Harry in Ukraine meeting Invictus 2027 hopefuls",
-    "category": "未分类",
+    "title": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260929",
@@ -13443,6 +13457,20 @@
         "headline": "Prince Harry in Ukraine meeting Invictus 2027 hopefuls",
         "summary": "British royal says he s taken a risk in his fourth surprise visit to Ukraine since 2022 to meet wounded veterans.",
         "category": "未分类"
+      },
+      {
+        "date": "20261202",
+        "event_cluster_id": "20261202-rubio-warns-growing-russia-01",
+        "headline": "Rubio warns of growing Russia-Ukraine war spillover threats",
+        "summary": "The US secretary of state says at NATO meeting that any broader conflict would pose almost unimaginable dangers.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261202",
+        "event_cluster_id": "20261202-asbestos-air-russian-strikes-01",
+        "headline": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+        "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -14967,8 +14995,8 @@
   },
   {
     "thread_id": "thread-six-flags-stock-plunges-after-death-at-g",
-    "title": "Andy Taylor, Guitarist For Duran Duran, Dies At 65",
-    "category": "未分类",
+    "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261014",
@@ -14997,6 +15025,13 @@
         "headline": "Andy Taylor, Guitarist For Duran Duran, Dies At 65",
         "summary": "Andy Taylor, an original guitarist for the 1980s and 1990s new wave hitmakers Duran Duran, dies.",
         "category": "未分类"
+      },
+      {
+        "date": "20261202",
+        "event_cluster_id": "20261202-obama-clinton-lead-tributes-01",
+        "headline": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+        "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -15716,7 +15751,7 @@
   },
   {
     "thread_id": "thread-deflections-abdul-el-sayed-responds-to-t",
-    "title": "‘Deflections’: Abdul El-Sayed responds to Trump’s anti-Muslim attacks",
+    "title": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
     "category": "安全与冲突",
     "events": [
       {
@@ -15724,6 +15759,13 @@
         "event_cluster_id": "20261027-deflections-abdul-el-sayed-01",
         "headline": "‘Deflections’: Abdul El-Sayed responds to Trump’s anti-Muslim attacks",
         "summary": "The Democratic candidate for the US Senate has been the subject of Islamophobic attacks from Trump.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261202",
+        "event_cluster_id": "20261202-inside-west-bank-church-01",
+        "headline": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
+        "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
         "category": "安全与冲突"
       }
     ]
@@ -16493,8 +16535,8 @@
   },
   {
     "thread_id": "thread-pakistani-astronaut-launches-into-space-",
-    "title": "Pakistani astronaut launches into space aboard Chinese rocket",
-    "category": "未分类",
+    "title": "As US, China deploy weapons into orbit, is a space war on the horizon",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261125",
@@ -16502,6 +16544,13 @@
         "headline": "Pakistani astronaut launches into space aboard Chinese rocket",
         "summary": "Pakistani astronaut Muhammad Zeeshan Ali has launched into space aboard a Chinese rocket.",
         "category": "未分类"
+      },
+      {
+        "date": "20261202",
+        "event_cluster_id": "20261202-us-china-deploy-weapons-01",
+        "headline": "As US, China deploy weapons into orbit, is a space war on the horizon",
+        "summary": "The US, China and Russia move to weaponise space, prompting concerns about future global security.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -16565,6 +16614,20 @@
         "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
         "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
         "category": "未分类"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-north-korea-and-china-pledged-closer-tie",
+    "title": "North Korea and China pledged closer ties in Kim's first state visit",
+    "category": "国际政治",
+    "events": [
+      {
+        "date": "20261202",
+        "event_cluster_id": "20261202-north-korea-china-pledged-01",
+        "headline": "North Korea and China pledged closer ties in Kim's first state visit",
+        "summary": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
+        "category": "国际政治"
       }
     ]
   }
