@@ -1730,7 +1730,7 @@
   },
   {
     "thread_id": "thread-norway-s-new-king-haakon-viii-takes-oath",
-    "title": "Netanyahu proposes rotational govt as he fights for survival",
+    "title": "Eisenkot’s push to form Israel government leaves Bennett isolated",
     "category": "国际政治",
     "events": [
       {
@@ -1815,6 +1815,13 @@
         "event_cluster_id": "20261129-netanyahu-proposes-rotational-govt-01",
         "headline": "Netanyahu proposes rotational govt as he fights for survival",
         "summary": "A proposal from Israel’s caretaker prime minister Netanyahu to share Israel’s premiership with Gadi Eisenkot.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261203",
+        "event_cluster_id": "20261203-eisenkot-s-push-form-01",
+        "headline": "Eisenkot’s push to form Israel government leaves Bennett isolated",
+        "summary": "Israel s Prime Minister-designate Gadi Eisenkot faces a Sunday deadline to form the next governing coalition",
         "category": "国际政治"
       }
     ]
@@ -6833,8 +6840,8 @@
   },
   {
     "thread_id": "thread-long-lines-at-fuel-stations-are-spreadin",
-    "title": "Mets Pitcher Sends ‘Bulldog’ Tarik Skubal Message Immediately After Record Contract Report",
-    "category": "安全与冲突",
+    "title": "Report finds illicit groups expanding their reach across Brazilian Amazon",
+    "category": "经济与市场",
     "events": [
       {
         "date": "20260902",
@@ -6968,6 +6975,13 @@
         "headline": "Mets Pitcher Sends ‘Bulldog’ Tarik Skubal Message Immediately After Record Contract Report",
         "summary": "The New York Mets’ pitcher offered a response on the two-time Cy Young Award winner after a blockbuster contract report.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261203",
+        "event_cluster_id": "20261203-finds-illicit-groups-expanding-01",
+        "headline": "Report finds illicit groups expanding their reach across Brazilian Amazon",
+        "summary": "The report by the Brazilian Forum on Public Safety (FBSP) found that crime groups had advanced into 423 of the Amazon’s 773 municipalities, up from 178 in 2023.",
+        "category": "经济与市场"
       }
     ]
   },
@@ -11537,7 +11551,7 @@
   },
   {
     "thread_id": "thread-alexander-zverev-vs-ben-shelton-us-open-",
-    "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+    "title": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
     "category": "安全与冲突",
     "events": [
       {
@@ -11587,6 +11601,13 @@
         "event_cluster_id": "20261202-german-embassy-kyiv-damaged-01",
         "headline": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
         "summary": "Drone strike near building comes hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone struck near the entrance to the German embassy in Kyiv, damaging the building, hours after Moscow again called on western diplomats to evacuate the city.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261203",
+        "event_cluster_id": "20261203-shchedryk-echoes-through-kyiv-01",
+        "headline": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
+        "summary": "Russian attacks killed at least 10 in Kyiv, damaging the capital s National Opera House and German Embassy.",
         "category": "安全与冲突"
       }
     ]
@@ -12230,8 +12251,8 @@
   },
   {
     "thread_id": "thread-malaria-outbreak-linked-to-frankfurt-air",
-    "title": "Malaria outbreak linked to Frankfurt Airport reported in Germany",
-    "category": "社会与公共政策",
+    "title": "Trump condemns decision to strip John Wayne's name from California airport",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260919",
@@ -12239,6 +12260,13 @@
         "headline": "Malaria outbreak linked to Frankfurt Airport reported in Germany",
         "summary": "An outbreak of malaria occurred near Frankfurt Airport this summer, with cases reported among individuals who had not traveled to malaria-endemic regions. Fox News reports three deaths, including an airport worker in August and a resident of Schwanheim, while DW World does not mention any fatalities and characterizes the phenomenon as infrequent. Sources diverge on the likely transmission route, w",
         "category": "社会与公共政策"
+      },
+      {
+        "date": "20261203",
+        "event_cluster_id": "20261203-trump-condemns-decision-strip-01",
+        "headline": "Trump condemns decision to strip John Wayne's name from California airport",
+        "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+        "category": "国际政治"
       }
     ]
   },
@@ -12496,8 +12524,8 @@
   },
   {
     "thread_id": "thread-ireland-s-data-protection-commission-fin",
-    "title": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's politic",
-    "category": "国际政治",
+    "title": "Norway’s ruling party declined to renominate Nobel Peace Prize chair for a second term, breaking a 125-year tradition.",
+    "category": "未分类",
     "events": [
       {
         "date": "20260922",
@@ -12603,6 +12631,13 @@
         "headline": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's politic",
         "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261203",
+        "event_cluster_id": "20261203-norway-drops-nobel-peace-01",
+        "headline": "Norway’s ruling party declined to renominate Nobel Peace Prize chair for a second term, breaking a 125-year tradition.",
+        "summary": "Norway’s ruling party declined to renominate Nobel Peace Prize chair for a second term, breaking a 125-year tradition.",
+        "category": "未分类"
       }
     ]
   },
@@ -14134,7 +14169,7 @@
   },
   {
     "thread_id": "thread-is-the-cjp-changing-india-s-political-la",
-    "title": "India's 'cockroaches' vs Election Commission: What you need to know ahead of CJP's October 10 protests",
+    "title": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
     "category": "国际政治",
     "events": [
       {
@@ -14149,6 +14184,13 @@
         "event_cluster_id": "20261010-india-s-cockroaches-vs-01",
         "headline": "India's 'cockroaches' vs Election Commission: What you need to know ahead of CJP's October 10 protests",
         "summary": "The Indian capital New Delhi has been turned into a fortress with train and metro cancelations, barricades and heavy police presence ahead of Saturday's planned protests against the chief of India's electoral body.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261203",
+        "event_cluster_id": "20261203-modi-s-bills-dramatically-01",
+        "headline": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+        "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
         "category": "国际政治"
       }
     ]
@@ -15926,7 +15968,7 @@
   },
   {
     "thread_id": "thread-nine-die-in-cataclysmic-florida-business",
-    "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+    "title": "Rubio warns Ukraine war risks spreading into other countries",
     "category": "安全与冲突",
     "events": [
       {
@@ -15976,6 +16018,13 @@
         "event_cluster_id": "20261129-zelenskyy-rejects-trump-s-01",
         "headline": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
         "summary": "Ukrainian President Volodymyr Zelenskyy he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261203",
+        "event_cluster_id": "20261203-rubio-warns-ukraine-war-01",
+        "headline": "Rubio warns Ukraine war risks spreading into other countries",
+        "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
         "category": "安全与冲突"
       }
     ]
@@ -16402,8 +16451,8 @@
   },
   {
     "thread_id": "thread-faa-grounds-all-fights-across-the-us-ove",
-    "title": "FAA grounds all fights across the US over ‘telecommunication outage’",
-    "category": "未分类",
+    "title": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261114",
@@ -16411,6 +16460,13 @@
         "headline": "FAA grounds all fights across the US over ‘telecommunication outage’",
         "summary": "The FAA has issued a ground stop for departing flights in the US after a communications failure disrupted air traffic.",
         "category": "未分类"
+      },
+      {
+        "date": "20261203",
+        "event_cluster_id": "20261203-russia-strikes-shopping-centre-01",
+        "headline": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+        "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -16628,6 +16684,20 @@
         "headline": "North Korea and China pledged closer ties in Kim's first state visit",
         "summary": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
         "category": "国际政治"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-nvidia-ceo-apologises-for-affair-amid-ch",
+    "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+    "category": "科技与AI",
+    "events": [
+      {
+        "date": "20261203",
+        "event_cluster_id": "20261203-nvidia-ceo-apologises-affair-01",
+        "headline": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+        "summary": "Nvidia CEO Jensen Huang faced public Senate questioning over his affair with alleged Chinese spy Alice Huang.",
+        "category": "科技与AI"
       }
     ]
   }
