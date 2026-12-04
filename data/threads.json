@@ -5944,8 +5944,8 @@
   },
   {
     "thread_id": "thread-乌克兰扎波罗热市一学校在地库开学以规避战争风险",
-    "title": "Mary Peltola flips Alaska's Senate seat. And, Nvidia won't reinstate Jensen Huang",
-    "category": "未分类",
+    "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+    "category": "科技与AI",
     "events": [
       {
         "date": "20260902",
@@ -6037,6 +6037,13 @@
         "headline": "Mary Peltola flips Alaska's Senate seat. And, Nvidia won't reinstate Jensen Huang",
         "summary": "Former Democratic Rep. Mary Peltola has won one of the U.S.' most watched Senate races. And, Nvidia's board says it doesn't plan to reinstate former CEO Jensen Huang despite pressure from his allies. (Image credit: Charly Triballeau)",
         "category": "未分类"
+      },
+      {
+        "date": "20261204",
+        "event_cluster_id": "20261204-nvidia-s-jensen-huang-01",
+        "headline": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+        "summary": "In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain \"leakages.\"",
+        "category": "科技与AI"
       }
     ]
   },
@@ -6175,8 +6182,8 @@
   },
   {
     "thread_id": "thread-马达加斯加前参议院主席因镇压z世代抗议被判强迫劳动-丹麦农民因化肥限令抗议",
-    "title": "Violence erupts in Bangladesh as ousted PM's supporters stage protest",
-    "category": "未分类",
+    "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260902",
@@ -6275,6 +6282,13 @@
         "headline": "Violence erupts in Bangladesh as ousted PM's supporters stage protest",
         "summary": "Supporters of Sheikh Hasina want her to return from exile in India.",
         "category": "未分类"
+      },
+      {
+        "date": "20261204",
+        "event_cluster_id": "20261204-india-s-parliament-expansion-01",
+        "headline": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+        "summary": "The expansion ties to delimitation, potentially affecting representation between northern and southern states.",
+        "category": "国际政治"
       }
     ]
   },
@@ -9535,7 +9549,7 @@
   },
   {
     "thread_id": "thread-israeli-strikes-in-southern-lebanese-vil",
-    "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+    "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
     "category": "未分类",
     "events": [
       {
@@ -9620,6 +9634,13 @@
         "event_cluster_id": "20261130-israeli-leadership-rivals-discuss-01",
         "headline": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
         "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261204",
+        "event_cluster_id": "20261204-venezuela-s-rodriguez-asks-01",
+        "headline": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+        "summary": "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile.",
         "category": "未分类"
       }
     ]
@@ -10942,8 +10963,8 @@
   },
   {
     "thread_id": "thread-scientists-say-august-was-earth-s-hottes",
-    "title": "Brazil electoral court fined Meta after President Lula coalition filed complaint",
-    "category": "国际政治",
+    "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+    "category": "社会与公共政策",
     "events": [
       {
         "date": "20260911",
@@ -10993,6 +11014,13 @@
         "headline": "Brazil electoral court fined Meta after President Lula coalition filed complaint",
         "summary": "Brazil's electoral court fined Meta after President Lula's coalition filed a complaint but found no evidence of deliberate election bias. Meta stated it will defend itself against the allegations. Separately, a court in the UK decriminalized same-sex relations in Trinidad and Tobago. The Caribbean Court of Justice is headquartered in Port of Spain but Trinidad and Tobago has not made it the final ",
         "category": "国际政治"
+      },
+      {
+        "date": "20261204",
+        "event_cluster_id": "20261204-hong-kong-court-convicts-01",
+        "headline": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+        "summary": "Choi’s ex-husband Alex Kwong, his father, Kwong Kau, and his brother Anthony Kwong were accused of killing Choi in February 2023.",
+        "category": "社会与公共政策"
       }
     ]
   },
@@ -12524,7 +12552,7 @@
   },
   {
     "thread_id": "thread-ireland-s-data-protection-commission-fin",
-    "title": "Norway’s ruling party declined to renominate Nobel Peace Prize chair for a second term, breaking a 125-year tradition.",
+    "title": "Norway ousts Nobel Peace Prize chair in rare move",
     "category": "未分类",
     "events": [
       {
@@ -12637,6 +12665,13 @@
         "event_cluster_id": "20261203-norway-drops-nobel-peace-01",
         "headline": "Norway’s ruling party declined to renominate Nobel Peace Prize chair for a second term, breaking a 125-year tradition.",
         "summary": "Norway’s ruling party declined to renominate Nobel Peace Prize chair for a second term, breaking a 125-year tradition.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261204",
+        "event_cluster_id": "20261204-norway-ousts-nobel-peace-01",
+        "headline": "Norway ousts Nobel Peace Prize chair in rare move",
+        "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
         "category": "未分类"
       }
     ]
@@ -14771,8 +14806,8 @@
   },
   {
     "thread_id": "thread-breaking-bad-actor-rj-mitte-dies-aged-34",
-    "title": "SpaceX and Anthropic show why investors may want to wait before buying a hot IPO and let the initial hype and price swin",
-    "category": "科技与AI",
+    "title": "Inside The Gambia’s election: Why votes are cast with marbles and bells",
+    "category": "国际政治",
     "events": [
       {
         "date": "20261013",
@@ -14836,6 +14871,13 @@
         "headline": "SpaceX and Anthropic show why investors may want to wait before buying a hot IPO and let the initial hype and price swin",
         "summary": "A mathematician at Anthropic says he used an AI to prove the famed Riemann hypothesis, though verification will take some time.",
         "category": "科技与AI"
+      },
+      {
+        "date": "20261204",
+        "event_cluster_id": "20261204-inside-gambia-s-election-01",
+        "headline": "Inside The Gambia’s election: Why votes are cast with marbles and bells",
+        "summary": "Colour-coded drums are also used in the voting process in a tradition dating back to the 1960s.",
+        "category": "国际政治"
       }
     ]
   },
@@ -15730,8 +15772,8 @@
   },
   {
     "thread_id": "thread-harry-kane-wins-ballon-d-or-ending-engla",
-    "title": "‘Percy Jackson’ Season 3 Returns: Release Time And What To Know Before Watching",
-    "category": "未分类",
+    "title": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
+    "category": "经济与市场",
     "events": [
       {
         "date": "20261027",
@@ -15753,6 +15795,13 @@
         "headline": "‘Percy Jackson’ Season 3 Returns: Release Time And What To Know Before Watching",
         "summary": "What time does ‘Percy Jackson and the Olympians’ Season 3 come out on Disney+? Here's everything to know about the next chapter.",
         "category": "未分类"
+      },
+      {
+        "date": "20261204",
+        "event_cluster_id": "20261204-global-number-billionaires-passes-01",
+        "headline": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
+        "summary": "World s billionaires command nearly $20 trillion between them, according to annual wealth report by UBS.",
+        "category": "经济与市场"
       }
     ]
   },
@@ -16192,8 +16241,8 @@
   },
   {
     "thread_id": "thread-watch-is-it-the-end-of-the-road-for-tesl",
-    "title": "Watch: Is it the end of the road for Tesla's Cybertruck",
-    "category": "经济与市场",
+    "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
+    "category": "未分类",
     "events": [
       {
         "date": "20261107",
@@ -16201,12 +16250,19 @@
         "headline": "Watch: Is it the end of the road for Tesla's Cybertruck",
         "summary": "The car company's CEO Elon Musk has said production will halt in Texas, to focus on the firm's self-driving Cybercabs.",
         "category": "经济与市场"
+      },
+      {
+        "date": "20261204",
+        "event_cluster_id": "20261204-canadian-museum-human-rights-01",
+        "headline": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
+        "summary": "On Thursday, Isha Khan, a former human rights lawyer, told staff at the Winnipeg-based Canadian Museum for Human Rights that she would leave the national museum after six years as chief executive officer.",
+        "category": "未分类"
       }
     ]
   },
   {
     "thread_id": "thread-migrants-arrive-in-spain-s-canary-island",
-    "title": "Overturned boat carrying mourners to funeral kills at least 24 in Nigeria",
+    "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
     "category": "未分类",
     "events": [
       {
@@ -16228,6 +16284,13 @@
         "event_cluster_id": "20261122-overturned-boat-carrying-mourners-01",
         "headline": "Overturned boat carrying mourners to funeral kills at least 24 in Nigeria",
         "summary": "Police say the boat driver fled and the vessel’s manager was taken into custody.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261204",
+        "event_cluster_id": "20261204-fire-russian-nuclear-research-01",
+        "headline": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+        "summary": "Emergency services say radiation levels are within normal range after incident.",
         "category": "未分类"
       }
     ]
@@ -16698,6 +16761,34 @@
         "headline": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
         "summary": "Nvidia CEO Jensen Huang faced public Senate questioning over his affair with alleged Chinese spy Alice Huang.",
         "category": "科技与AI"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-indonesian-police-report-at-least-62-peo",
+    "title": "Indonesian police report at least 62 people killed in Papua unrest",
+    "category": "未分类",
+    "events": [
+      {
+        "date": "20261204",
+        "event_cluster_id": "20261204-indonesian-police-least-62-01",
+        "headline": "Indonesian police report at least 62 people killed in Papua unrest",
+        "summary": "Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.",
+        "category": "未分类"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-we-will-bring-you-that-when-it-happens",
+    "title": "We will bring you that when it happens.",
+    "category": "国际政治",
+    "events": [
+      {
+        "date": "20261204",
+        "event_cluster_id": "20261204-uk-france-ambassadors-summoned-01",
+        "headline": "We will bring you that when it happens.",
+        "summary": "We will bring you that when it happens.",
+        "category": "国际政治"
       }
     ]
   }
