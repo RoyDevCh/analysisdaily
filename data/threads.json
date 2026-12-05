@@ -1730,7 +1730,7 @@
   },
   {
     "thread_id": "thread-norway-s-new-king-haakon-viii-takes-oath",
-    "title": "Eisenkot’s push to form Israel government leaves Bennett isolated",
+    "title": "Israel’s Eisenkot races to form government before Sunday deadline",
     "category": "国际政治",
     "events": [
       {
@@ -1822,6 +1822,13 @@
         "event_cluster_id": "20261203-eisenkot-s-push-form-01",
         "headline": "Eisenkot’s push to form Israel government leaves Bennett isolated",
         "summary": "Israel s Prime Minister-designate Gadi Eisenkot faces a Sunday deadline to form the next governing coalition",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261205",
+        "event_cluster_id": "20261205-israel-s-eisenkot-races-01",
+        "headline": "Israel’s Eisenkot races to form government before Sunday deadline",
+        "summary": "Eisenkot, whose party Yashar was endorsed by a majority of 67 lawmakers, was tasked by the president , Isaac Herzog, with forming a governing coalition.",
         "category": "国际政治"
       }
     ]
@@ -2612,7 +2619,7 @@
   },
   {
     "thread_id": "thread-how-indie-cinema-is-beating-hollywood-in",
-    "title": "Hany Mukhtar Continues As Nashville SC’s Money Player In MLS",
+    "title": "The Hidden Half-Life Of College Football Conference Championship Races",
     "category": "未分类",
     "events": [
       {
@@ -2711,6 +2718,13 @@
         "event_cluster_id": "20261031-hany-mukhtar-continues-nashville-01",
         "headline": "Hany Mukhtar Continues As Nashville SC’s Money Player In MLS",
         "summary": "Hany Mukhtar, one of the most consistent players in MLS, is an MVP candidate and has been a key performer for Nashville SC in its quest for the 2026 MLS Cup.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261205",
+        "event_cluster_id": "20261205-hidden-half-life-college-01",
+        "headline": "The Hidden Half-Life Of College Football Conference Championship Races",
+        "summary": "Explore how survival analysis reveals when 2026 college football conference championship races narrowed and what a 24-team playoff could mean for competition.",
         "category": "未分类"
       }
     ]
@@ -5944,8 +5958,8 @@
   },
   {
     "thread_id": "thread-乌克兰扎波罗热市一学校在地库开学以规避战争风险",
-    "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
-    "category": "科技与AI",
+    "title": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
+    "category": "未分类",
     "events": [
       {
         "date": "20260902",
@@ -6044,6 +6058,13 @@
         "headline": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
         "summary": "In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain \"leakages.\"",
         "category": "科技与AI"
+      },
+      {
+        "date": "20261205",
+        "event_cluster_id": "20261205-nvidia-ceo-accused-willful-01",
+        "headline": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
+        "summary": "Transcript shows Jensen Huang said I don t recall and I don’t know at least 200 times during closed-door testimony.",
+        "category": "未分类"
       }
     ]
   },
@@ -7344,7 +7365,7 @@
   },
   {
     "thread_id": "thread-india-rejects-hague-arbitration-ruling-o",
-    "title": "Rebel group retreats in DR Congo after heavy clashes with government forces",
+    "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
     "category": "国际政治",
     "events": [
       {
@@ -7464,6 +7485,13 @@
         "event_cluster_id": "20261125-rebel-group-retreats-dr-01",
         "headline": "Rebel group retreats in DR Congo after heavy clashes with government forces",
         "summary": "CRP halts advance towards Bunia, citing commitments made during Ugandan-mediated talks with government.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261205",
+        "event_cluster_id": "20261205-pilot-films-anti-government-01",
+        "headline": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+        "summary": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
         "category": "国际政治"
       }
     ]
@@ -9549,8 +9577,8 @@
   },
   {
     "thread_id": "thread-israeli-strikes-in-southern-lebanese-vil",
-    "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
-    "category": "未分类",
+    "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260908",
@@ -9642,6 +9670,13 @@
         "headline": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
         "summary": "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile.",
         "category": "未分类"
+      },
+      {
+        "date": "20261205",
+        "event_cluster_id": "20261205-edmundo-gonz-lez-venezuela-01",
+        "headline": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+        "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+        "category": "国际政治"
       }
     ]
   },
@@ -10963,8 +10998,8 @@
   },
   {
     "thread_id": "thread-scientists-say-august-was-earth-s-hottes",
-    "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-    "category": "社会与公共政策",
+    "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+    "category": "未分类",
     "events": [
       {
         "date": "20260911",
@@ -11021,6 +11056,13 @@
         "headline": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
         "summary": "Choi’s ex-husband Alex Kwong, his father, Kwong Kau, and his brother Anthony Kwong were accused of killing Choi in February 2023.",
         "category": "社会与公共政策"
+      },
+      {
+        "date": "20261205",
+        "event_cluster_id": "20261205-she-spent-millions-her-01",
+        "headline": "She spent millions on her ex-husband and his family - then they brutally killed her",
+        "summary": "Choi’s ex-husband Alex Kwong, his father, Kwong Kau, and his brother Anthony Kwong were accused of killing Choi in February 2023.",
+        "category": "未分类"
       }
     ]
   },
@@ -12279,8 +12321,8 @@
   },
   {
     "thread_id": "thread-malaria-outbreak-linked-to-frankfurt-air",
-    "title": "Trump condemns decision to strip John Wayne's name from California airport",
-    "category": "国际政治",
+    "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+    "category": "未分类",
     "events": [
       {
         "date": "20260919",
@@ -12295,6 +12337,13 @@
         "headline": "Trump condemns decision to strip John Wayne's name from California airport",
         "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261205",
+        "event_cluster_id": "20261205-ex-trump-adviser-john-01",
+        "headline": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+        "summary": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+        "category": "未分类"
       }
     ]
   },
@@ -13868,8 +13917,8 @@
   },
   {
     "thread_id": "thread-south-korea-lost-shark-draws-over-half-a",
-    "title": "A meeting with Democrats over healthcare? Trump says he’s open to it",
-    "category": "社会与公共政策",
+    "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+    "category": "国际政治",
     "events": [
       {
         "date": "20261001",
@@ -13926,6 +13975,13 @@
         "headline": "A meeting with Democrats over healthcare? Trump says he’s open to it",
         "summary": "Experts tell Al Jazeera they are sceptical that Trump would back Medicare for All, a proposal for national healthcare.",
         "category": "社会与公共政策"
+      },
+      {
+        "date": "20261205",
+        "event_cluster_id": "20261205-trump-us-f-16-01",
+        "headline": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+        "summary": "US President Trump confirmed an F-16 pilot was safely rescued after the fighter jet crashed off the coast of Oman.",
+        "category": "国际政治"
       }
     ]
   },
@@ -16262,7 +16318,7 @@
   },
   {
     "thread_id": "thread-migrants-arrive-in-spain-s-canary-island",
-    "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+    "title": "Russia: What really happened at the nuclear research center blast",
     "category": "未分类",
     "events": [
       {
@@ -16291,6 +16347,13 @@
         "event_cluster_id": "20261204-fire-russian-nuclear-research-01",
         "headline": "Fire at Russian nuclear research centre kills five, no wider risk reported",
         "summary": "Emergency services say radiation levels are within normal range after incident.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261205",
+        "event_cluster_id": "20261205-russia-what-really-happened-01",
+        "headline": "Russia: What really happened at the nuclear research center blast",
+        "summary": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility.",
         "category": "未分类"
       }
     ]
@@ -16766,7 +16829,7 @@
   },
   {
     "thread_id": "thread-indonesian-police-report-at-least-62-peo",
-    "title": "Indonesian police report at least 62 people killed in Papua unrest",
+    "title": "How deadly riots in Indonesia's Papua region unfolded",
     "category": "未分类",
     "events": [
       {
@@ -16774,6 +16837,13 @@
         "event_cluster_id": "20261204-indonesian-police-least-62-01",
         "headline": "Indonesian police report at least 62 people killed in Papua unrest",
         "summary": "Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261205",
+        "event_cluster_id": "20261205-how-deadly-riots-indonesia-01",
+        "headline": "How deadly riots in Indonesia's Papua region unfolded",
+        "summary": "Police say at least 62 people were killed and more than 50 of them were civilians.",
         "category": "未分类"
       }
     ]
