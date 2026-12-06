@@ -694,8 +694,8 @@
   },
   {
     "thread_id": "thread-nepal-floods-father-borrows-13-walks-for",
-    "title": "Two Workers Rescued Alive From Flood-Filled Hydropower Tunnel in Nepal After Nine Days",
-    "category": "安全与冲突",
+    "title": "Highway tunnel fire in China kills 26, state media reports",
+    "category": "未分类",
     "events": [
       {
         "date": "20260902",
@@ -752,6 +752,13 @@
         "headline": "Two Workers Rescued Alive From Flood-Filled Hydropower Tunnel in Nepal After Nine Days",
         "summary": "Rescue teams pulled two workers alive from a hydropower tunnel in Rasuwa, Nepal, more than a week after a massive flash flood struck the Nepal-China border region. The survivors were extracted from the tunnel at the Trishuli 3A Hydropower Station in Nuwakot, nine days after the flood. Rescuers faced multiple obstacles, including locating a buried tunnel entrance and blasting rocks the size of cars",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261206",
+        "event_cluster_id": "20261206-highway-tunnel-fire-china-01",
+        "headline": "Highway tunnel fire in China kills 26, state media reports",
+        "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+        "category": "未分类"
       }
     ]
   },
@@ -3340,8 +3347,8 @@
   },
   {
     "thread_id": "thread-us-energy-secretary-signs-oil-deal-in-ve",
-    "title": "Todd Blanche declines to confirm if Nvidia’s Jensen Huang was investigated",
-    "category": "未分类",
+    "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260902",
@@ -3419,6 +3426,13 @@
         "headline": "Todd Blanche declines to confirm if Nvidia’s Jensen Huang was investigated",
         "summary": "The US attorney general refused to discuss claims by Donald Trump that his administration conducted a thorough probe.",
         "category": "未分类"
+      },
+      {
+        "date": "20261206",
+        "event_cluster_id": "20261206-who-mike-waltz-donald-01",
+        "headline": "Who is Mike Waltz, Donald Trump’s new White House press secretary",
+        "summary": "The US ambassador to the UN takes on a new role as the public face of the Trump administration.",
+        "category": "国际政治"
       }
     ]
   },
@@ -4145,7 +4159,7 @@
   },
   {
     "thread_id": "thread-guinea-bissau-voters-approve-new-constit",
-    "title": "Israel strikes Gaza hospital, says Hamas senior figure inside",
+    "title": "Exclusive video shows Hamas terrorists using Gaza aid warehouse as military base",
     "category": "安全与冲突",
     "events": [
       {
@@ -4300,6 +4314,13 @@
         "event_cluster_id": "20261113-israel-strikes-gaza-hospital-01",
         "headline": "Israel strikes Gaza hospital, says Hamas senior figure inside",
         "summary": "Israel says Hamas was using the hospital as a military command center, while Palestinian officials report at least six people killed, including a surgeon. The strike comes amid an increasingly fragile ceasefire.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261206",
+        "event_cluster_id": "20261206-exclusive-video-shows-hamas-01",
+        "headline": "Exclusive video shows Hamas terrorists using Gaza aid warehouse as military base",
+        "summary": "Exclusive GoPro footage shows Hamas terrorists using a Gaza humanitarian aid warehouse containing World Central Kitchen supplies as a combat base.",
         "category": "安全与冲突"
       }
     ]
@@ -7365,7 +7386,7 @@
   },
   {
     "thread_id": "thread-india-rejects-hague-arbitration-ruling-o",
-    "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+    "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
     "category": "国际政治",
     "events": [
       {
@@ -7492,6 +7513,13 @@
         "event_cluster_id": "20261205-pilot-films-anti-government-01",
         "headline": "Pilot films anti-government leaflet drop stunt over Cuban capital",
         "summary": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261206",
+        "event_cluster_id": "20261206-cuba-condemns-plane-dropping-01",
+        "headline": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+        "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
         "category": "国际政治"
       }
     ]
@@ -12839,7 +12867,7 @@
   },
   {
     "thread_id": "thread-delegates-walk-out-of-netanyahu-s-un-spe",
-    "title": "Four grizzly bears killed in Canada after fatal attack on mother and daughter",
+    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
     "category": "安全与冲突",
     "events": [
       {
@@ -12896,6 +12924,13 @@
         "event_cluster_id": "20261112-four-grizzly-bears-killed-01",
         "headline": "Four grizzly bears killed in Canada after fatal attack on mother and daughter",
         "summary": "The sow and her three cubs were responsible for killing Jennifer Balcarras, 48, and her daughter Selah Reed, 20, earlier this month.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261206",
+        "event_cluster_id": "20261206-three-foreigners-among-eight-01",
+        "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+        "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
         "category": "安全与冲突"
       }
     ]
@@ -13378,8 +13413,8 @@
   },
   {
     "thread_id": "thread-seoul-summons-ukraine-envoy-over-north-k",
-    "title": "Man United denied at Sporting as referee overshadows Fernandes double",
-    "category": "文化体育",
+    "title": "Man United fans block team bus, delaying Coventry match",
+    "category": "未分类",
     "events": [
       {
         "date": "20260929",
@@ -13450,6 +13485,13 @@
         "headline": "Man United denied at Sporting as referee overshadows Fernandes double",
         "summary": "Bruno Fernandes nets twice in Lisbon, but referee s decisions in spotlight as Mauricio Pochettino denied first win.",
         "category": "文化体育"
+      },
+      {
+        "date": "20261206",
+        "event_cluster_id": "20261206-man-united-fans-block-01",
+        "headline": "Man United fans block team bus, delaying Coventry match",
+        "summary": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
+        "category": "未分类"
       }
     ]
   },
@@ -13595,8 +13637,8 @@
   },
   {
     "thread_id": "thread-protesters-have-set-up-tent-encampments-",
-    "title": "France opens ‘attempted murder’ probe into petrol bomb attacks on police",
-    "category": "安全与冲突",
+    "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+    "category": "未分类",
     "events": [
       {
         "date": "20260929",
@@ -13646,6 +13688,13 @@
         "headline": "France opens ‘attempted murder’ probe into petrol bomb attacks on police",
         "summary": "No arrests made after several security officers were reportedly injured during incidents at Saturday s protests.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261206",
+        "event_cluster_id": "20261206-grenade-injures-lebanese-security-01",
+        "headline": "Grenade injures Lebanese security forces during Hezbollah protests",
+        "summary": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
+        "category": "未分类"
       }
     ]
   },
@@ -15919,8 +15968,8 @@
   },
   {
     "thread_id": "thread-egypt-orders-closure-of-independent-news",
-    "title": "Myanmar ruling gives new relevance to genocide convention and is ‘full of messages’ for Israel",
-    "category": "未分类",
+    "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261028",
@@ -15949,6 +15998,13 @@
         "headline": "Myanmar ruling gives new relevance to genocide convention and is ‘full of messages’ for Israel",
         "summary": "Hailed as ‘a rare moment of justice’, judges’ decision sets out a roadmap for assessing the question of intent The international court of justice (ICJ) verdict making Myanmar the first country in history to be found guilty of committing genocide does not just deliver justice for Rohingya victims. It also gives the 1948 genocide convention new relevance in governing the actions of nation states. In",
         "category": "未分类"
+      },
+      {
+        "date": "20261206",
+        "event_cluster_id": "20261206-hegseth-calls-fort-hood-01",
+        "headline": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+        "summary": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -16675,7 +16731,7 @@
   },
   {
     "thread_id": "thread-international-un-talks-on-controlling-us",
-    "title": "International UN talks on controlling use of autonomous weapons collapse",
+    "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
     "category": "安全与冲突",
     "events": [
       {
@@ -16683,6 +16739,13 @@
         "event_cluster_id": "20261122-international-un-talks-controlling-01",
         "headline": "International UN talks on controlling use of autonomous weapons collapse",
         "summary": "Week-long efforts fail to establish negotiating mandate on AI warfare after Russian ‘filibustering’ Week-long efforts to agree a negotiating mandate for a legally binding international treaty to control the use of autonomous weapons collapsed just before 5am after all-night talks failed to overcome Russian objections. Despite an overwhelming majority of states at the UN’s Convention on Certain Con",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261206",
+        "event_cluster_id": "20261206-mi6-chief-warns-catastrophic-01",
+        "headline": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+        "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks?",
         "category": "安全与冲突"
       }
     ]
@@ -16815,8 +16878,8 @@
   },
   {
     "thread_id": "thread-nvidia-ceo-apologises-for-affair-amid-ch",
-    "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
-    "category": "科技与AI",
+    "title": "Where Is Jensen Huang’s Leather Jacket",
+    "category": "未分类",
     "events": [
       {
         "date": "20261203",
@@ -16824,6 +16887,13 @@
         "headline": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
         "summary": "Nvidia CEO Jensen Huang faced public Senate questioning over his affair with alleged Chinese spy Alice Huang.",
         "category": "科技与AI"
+      },
+      {
+        "date": "20261206",
+        "event_cluster_id": "20261206-where-jensen-huang-s-01",
+        "headline": "Where Is Jensen Huang’s Leather Jacket",
+        "summary": "Jensen Huang after testifying at the Senate Banking Committee hearing on Capitol Hill on Thursday.",
+        "category": "未分类"
       }
     ]
   },
