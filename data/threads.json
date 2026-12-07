@@ -2626,7 +2626,7 @@
   },
   {
     "thread_id": "thread-how-indie-cinema-is-beating-hollywood-in",
-    "title": "The Hidden Half-Life Of College Football Conference Championship Races",
+    "title": "Kyle Whittingham’s Firing Brings College Football Coach Buyouts To Near $150 Million",
     "category": "未分类",
     "events": [
       {
@@ -2732,6 +2732,13 @@
         "event_cluster_id": "20261205-hidden-half-life-college-01",
         "headline": "The Hidden Half-Life Of College Football Conference Championship Races",
         "summary": "Explore how survival analysis reveals when 2026 college football conference championship races narrowed and what a 24-team playoff could mean for competition.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261207",
+        "event_cluster_id": "20261207-kyle-whittingham-s-firing-01",
+        "headline": "Kyle Whittingham’s Firing Brings College Football Coach Buyouts To Near $150 Million",
+        "summary": "The firing season got underway in October and the list of college football coaches continued to grow along with the combined buyout amounts.",
         "category": "未分类"
       }
     ]
@@ -13721,7 +13728,7 @@
   },
   {
     "thread_id": "thread-yamal-stars-as-spain-thrash-croatia",
-    "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
+    "title": "Israeli strike kills Hamas military chief in Gaza",
     "category": "安全与冲突",
     "events": [
       {
@@ -13771,6 +13778,13 @@
         "event_cluster_id": "20261127-hamas-political-official-wife-01",
         "headline": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
         "summary": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261207",
+        "event_cluster_id": "20261207-israeli-strike-kills-hamas-01",
+        "headline": "Israeli strike kills Hamas military chief in Gaza",
+        "summary": "Nafez Sbaih is the fifth head of Hamas’s military wing to be killed since the war began, according to Israeli leaders.",
         "category": "安全与冲突"
       }
     ]
@@ -13966,8 +13980,8 @@
   },
   {
     "thread_id": "thread-south-korea-lost-shark-draws-over-half-a",
-    "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-    "category": "国际政治",
+    "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261001",
@@ -14031,6 +14045,20 @@
         "headline": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
         "summary": "US President Trump confirmed an F-16 pilot was safely rescued after the fighter jet crashed off the coast of Oman.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261207",
+        "event_cluster_id": "20261207-iran-war-live-us-01",
+        "headline": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+        "summary": "A preliminary US assessment supports Iran s claim that another US aircraft targeted the fighter jet.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261207",
+        "event_cluster_id": "20261207-f-16-fighter-jet-01",
+        "headline": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+        "summary": "F-16 fighter jet near the Strait of Hormuz on Friday.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -15331,8 +15359,8 @@
   },
   {
     "thread_id": "thread-search-for-amelia-earhart-s-plane-resume",
-    "title": "Search for Amelia Earhart's plane resumes after stormy weather",
-    "category": "气候与环境",
+    "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+    "category": "文化体育",
     "events": [
       {
         "date": "20261019",
@@ -15340,6 +15368,13 @@
         "headline": "Search for Amelia Earhart's plane resumes after stormy weather",
         "summary": "An expedition to a remote Pacific island hoping to uncover the American aviator's wreckage was on hold for three days.",
         "category": "气候与环境"
+      },
+      {
+        "date": "20261207",
+        "event_cluster_id": "20261207-search-missing-malaysia-airlines-01",
+        "headline": "Search for missing Malaysia Airlines Flight MH370 resumes",
+        "summary": "Malaysia s Transport Ministry says the search will ⁠be conducted intermittently over a cumulative period of 60 days.",
+        "category": "文化体育"
       }
     ]
   },
@@ -15387,8 +15422,8 @@
   },
   {
     "thread_id": "thread-houthi-missile-strike-on-yemen-camp-kill",
-    "title": "Houthi missile strike on Yemen camp kills 50 security recruits, local authorities say",
-    "category": "安全与冲突",
+    "title": "Traveller returning from DRC tested for possible Ebola in Australia",
+    "category": "社会与公共政策",
     "events": [
       {
         "date": "20261020",
@@ -15396,6 +15431,13 @@
         "headline": "Houthi missile strike on Yemen camp kills 50 security recruits, local authorities say",
         "summary": "Three missiles hit a camp in government-controlled Shabwa province that officials say was being used as a training centre for new recruits.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261207",
+        "event_cluster_id": "20261207-traveller-returning-drc-tested-01",
+        "headline": "Traveller returning from DRC tested for possible Ebola in Australia",
+        "summary": "New South Wales health authorities say the person has non-specific symptoms of an infection similar to those of Ebola.",
+        "category": "社会与公共政策"
       }
     ]
   },
@@ -15471,8 +15513,8 @@
   },
   {
     "thread_id": "thread-pope-leo-needs-no-further-treatment-afte",
-    "title": "Egypt detains driver over Cairo fuel tanker fire that killed 31",
-    "category": "未分类",
+    "title": "Surfer dies in shark attack in eastern Australia",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261022",
@@ -15487,6 +15529,13 @@
         "headline": "Egypt detains driver over Cairo fuel tanker fire that killed 31",
         "summary": "Prosecutors order drug tests for the 21-year-old suspect, who says he was overtaking when the crash happened.",
         "category": "未分类"
+      },
+      {
+        "date": "20261207",
+        "event_cluster_id": "20261207-surfer-dies-shark-attack-01",
+        "headline": "Surfer dies in shark attack in eastern Australia",
+        "summary": "Police identified the surfer as 22-year-old Phillip Davies.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -16612,8 +16661,8 @@
   },
   {
     "thread_id": "thread-ufc-334-kayla-harrison-vs-amanda-nunes-o",
-    "title": "‘Dancing With The Stars’ Semifinals Dances Revealed As Six Couples Battle For Finale Spots",
-    "category": "未分类",
+    "title": "Context as Eisenkot says he has formed a new government in Israel",
+    "category": "国际政治",
     "events": [
       {
         "date": "20261112",
@@ -16628,6 +16677,13 @@
         "headline": "‘Dancing With The Stars’ Semifinals Dances Revealed As Six Couples Battle For Finale Spots",
         "summary": "The stakes are higher than ever as six couples head into the ‘Dancing With the Stars’ semifinals. Each pair will perform two new routines. Here’s everything you need to know.",
         "category": "未分类"
+      },
+      {
+        "date": "20261207",
+        "event_cluster_id": "20261207-context-eisenkot-he-has-01",
+        "headline": "Context as Eisenkot says he has formed a new government in Israel",
+        "summary": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu s rule.",
+        "category": "国际政治"
       }
     ]
   },
@@ -16928,6 +16984,20 @@
         "event_cluster_id": "20261204-uk-france-ambassadors-summoned-01",
         "headline": "We will bring you that when it happens.",
         "summary": "We will bring you that when it happens.",
+        "category": "国际政治"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-the-gambia-s-incumbent-barrow-re-elected",
+    "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+    "category": "国际政治",
+    "events": [
+      {
+        "date": "20261207",
+        "event_cluster_id": "20261207-gambia-s-incumbent-barrow-01",
+        "headline": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+        "summary": "Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.",
         "category": "国际政治"
       }
     ]
