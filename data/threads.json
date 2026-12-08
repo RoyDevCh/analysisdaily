@@ -1394,7 +1394,7 @@
   },
   {
     "thread_id": "thread-alex-eala-cruises-into-us-open-second-ro",
-    "title": "Yankees Backstop Announces Retirement Immediately After Season Ends",
+    "title": "Snubs and surprises from this year's Golden Globe nominations",
     "category": "安全与冲突",
     "events": [
       {
@@ -1423,6 +1423,13 @@
         "event_cluster_id": "20261022-yankees-backstop-announces-retirement-01",
         "headline": "Yankees Backstop Announces Retirement Immediately After Season Ends",
         "summary": "A 10-year big leaguer, Silver Slugger Award winner and World Series champion ended his career shortly after joining the New York Yankees.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261208",
+        "event_cluster_id": "20261208-snubs-surprises-s-golden-01",
+        "headline": "Snubs and surprises from this year's Golden Globe nominations",
+        "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
         "category": "安全与冲突"
       }
     ]
@@ -10732,8 +10739,8 @@
   },
   {
     "thread_id": "thread-emergency-slide-deployed-on-trump-s-qata",
-    "title": "Trump's plans for massive arch move ahead",
-    "category": "安全与冲突",
+    "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+    "category": "经济与市场",
     "events": [
       {
         "date": "20260910",
@@ -10769,6 +10776,13 @@
         "headline": "Trump's plans for massive arch move ahead",
         "summary": "Opposition to building the 250-foot arch, and using it for military purposes, is growing with one Democrat blasting Trump's plans as \"foolhardy\".",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261208",
+        "event_cluster_id": "20261208-vietnam-unveils-plans-86-01",
+        "headline": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+        "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital’s skyline as its tallest skyscraper and cost more than $900m.",
+        "category": "经济与市场"
       }
     ]
   },
@@ -10921,7 +10935,7 @@
   },
   {
     "thread_id": "thread-royal-family-rift-after-popular-tv-news-",
-    "title": "Democrats win largest House majority since 1992 with North Carolina seat",
+    "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
     "category": "未分类",
     "events": [
       {
@@ -11027,6 +11041,13 @@
         "event_cluster_id": "20261123-democrats-win-largest-house-01",
         "headline": "Democrats win largest House majority since 1992 with North Carolina seat",
         "summary": "At least 258 US House seats are now under Democratic control, with four more midterm races yet to be decided.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261208",
+        "event_cluster_id": "20261208-us-lawmakers-release-transcript-01",
+        "headline": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+        "summary": "Teter s testimony to members of the US House included information about how Nvidia vetted the computing firm Megaspeed.",
         "category": "未分类"
       }
     ]
@@ -11824,8 +11845,8 @@
   },
   {
     "thread_id": "thread-flash-flooding-interrupts-half-marathon-",
-    "title": "Flash flooding interrupts half-marathon, submerges cars",
-    "category": "气候与环境",
+    "title": "New York subway teens face murder over Chinese immigrant death",
+    "category": "未分类",
     "events": [
       {
         "date": "20260915",
@@ -11833,6 +11854,13 @@
         "headline": "Flash flooding interrupts half-marathon, submerges cars",
         "summary": "Parts of New York, New Jersey and Connecticut were hit by flash flooding, leading to water rescues, stranded motorists and half-marathon runners battling the floodwaters.",
         "category": "气候与环境"
+      },
+      {
+        "date": "20261208",
+        "event_cluster_id": "20261208-york-subway-teens-face-01",
+        "headline": "New York subway teens face murder over Chinese immigrant death",
+        "summary": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.",
+        "category": "未分类"
       }
     ]
   },
@@ -12356,7 +12384,7 @@
   },
   {
     "thread_id": "thread-malaria-outbreak-linked-to-frankfurt-air",
-    "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+    "title": "Belgian murderer swaps clothes with daughter to escape prison",
     "category": "未分类",
     "events": [
       {
@@ -12378,6 +12406,13 @@
         "event_cluster_id": "20261205-ex-trump-adviser-john-01",
         "headline": "Ex-Trump adviser John Bolton sentenced to six months in prison",
         "summary": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261208",
+        "event_cluster_id": "20261208-belgian-murderer-swaps-clothes-01",
+        "headline": "Belgian murderer swaps clothes with daughter to escape prison",
+        "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
         "category": "未分类"
       }
     ]
@@ -14148,7 +14183,7 @@
   },
   {
     "thread_id": "thread-protesters-halt-game-as-calls-grow-on-ir",
-    "title": "How Does a 74-Year-Old in Argentina Escape House Arrest on the Fifth Floor",
+    "title": "Australian man arrested on suspicion of spying for China",
     "category": "未分类",
     "events": [
       {
@@ -14198,6 +14233,13 @@
         "event_cluster_id": "20261115-how-does-74-old-01",
         "headline": "How Does a 74-Year-Old in Argentina Escape House Arrest on the Fifth Floor",
         "summary": "Leonardo Bertulazzi after being arrested in 2002 in Buenos Aires.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261208",
+        "event_cluster_id": "20261208-australian-man-arrested-suspicion-01",
+        "headline": "Australian man arrested on suspicion of spying for China",
+        "summary": "Australian police have arrested a 40-year-old man accused of spying for China’s Ministry of State Security.",
         "category": "未分类"
       }
     ]
@@ -16998,6 +17040,20 @@
         "event_cluster_id": "20261207-gambia-s-incumbent-barrow-01",
         "headline": "The Gambia’s incumbent Barrow re-elected for third presidential term",
         "summary": "Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.",
+        "category": "国际政治"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-uk-to-enforce-under-16-social-media-ban-",
+    "title": "UK to enforce under-16 social media ban from May 2027",
+    "category": "国际政治",
+    "events": [
+      {
+        "date": "20261208",
+        "event_cluster_id": "20261208-uk-enforce-under-16-01",
+        "headline": "UK to enforce under-16 social media ban from May 2027",
+        "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
         "category": "国际政治"
       }
     ]
