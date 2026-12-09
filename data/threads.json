@@ -10935,8 +10935,8 @@
   },
   {
     "thread_id": "thread-royal-family-rift-after-popular-tv-news-",
-    "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
-    "category": "未分类",
+    "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "category": "科技与AI",
     "events": [
       {
         "date": "20260911",
@@ -11049,6 +11049,13 @@
         "headline": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
         "summary": "Teter s testimony to members of the US House included information about how Nvidia vetted the computing firm Megaspeed.",
         "category": "未分类"
+      },
+      {
+        "date": "20261209",
+        "event_cluster_id": "20261209-executive-linked-megaspeed-charged-01",
+        "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+        "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology.",
+        "category": "科技与AI"
       }
     ]
   },
@@ -12573,7 +12580,7 @@
   },
   {
     "thread_id": "thread-yemenis-flee-across-red-sea-as-houthis-a",
-    "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+    "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
     "category": "安全与冲突",
     "events": [
       {
@@ -12665,6 +12672,13 @@
         "event_cluster_id": "20261130-pakistan-send-troops-saudi-01",
         "headline": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
         "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261209",
+        "event_cluster_id": "20261209-houthi-missile-attack-riyadh-01",
+        "headline": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+        "summary": "Thirteen people ⁠were injured when a ​projectile launched by Yemen’s Houthis struck the tower in Riyadh, Saudi Arabia’s civil defence authority said in the early hours of Wednesday.",
         "category": "安全与冲突"
       }
     ]
@@ -14099,7 +14113,7 @@
   },
   {
     "thread_id": "thread-what-a-pearly-king-taught-me-about-cockn",
-    "title": "The 160-page volume, \"The Private Diary of Pope Francis,\" was compiled by Cardinal Victor Fernandez and spans entries fr",
+    "title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
     "category": "未分类",
     "events": [
       {
@@ -14178,12 +14192,19 @@
         "headline": "The 160-page volume, \"The Private Diary of Pope Francis,\" was compiled by Cardinal Victor Fernandez and spans entries fr",
         "summary": "Published extracts from the late pontiff's diary claim one of the visions happened \"in the choir loft\" during Mass.",
         "category": "未分类"
+      },
+      {
+        "date": "20261209",
+        "event_cluster_id": "20261209-photos-roads-blocked-beirut-01",
+        "headline": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
+        "summary": "Hezbollah is calling for a general shutdown and mass demonstrations starting at 07:00 GMT on December 9.",
+        "category": "未分类"
       }
     ]
   },
   {
     "thread_id": "thread-protesters-halt-game-as-calls-grow-on-ir",
-    "title": "Australian man arrested on suspicion of spying for China",
+    "title": "Australian police charge accountant with spying for China",
     "category": "未分类",
     "events": [
       {
@@ -14240,6 +14261,13 @@
         "event_cluster_id": "20261208-australian-man-arrested-suspicion-01",
         "headline": "Australian man arrested on suspicion of spying for China",
         "summary": "Australian police have arrested a 40-year-old man accused of spying for China’s Ministry of State Security.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261209",
+        "event_cluster_id": "20261209-australian-police-charge-accountant-01",
+        "headline": "Australian police charge accountant with spying for China",
+        "summary": "The Australian authorities said a citizen “proactively arranged” contact with a member of China’s Ministry of State Security.",
         "category": "未分类"
       }
     ]
@@ -14491,7 +14519,7 @@
   },
   {
     "thread_id": "thread-israel-shuts-down-british-consulate-in-o",
-    "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+    "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
     "category": "国际政治",
     "events": [
       {
@@ -14527,6 +14555,13 @@
         "event_cluster_id": "20261130-eisenkot-plays-down-prospect-01",
         "headline": "Eisenkot plays down prospect of forming unity government with Netanyahu",
         "summary": "Two hold a businesslike meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261209",
+        "event_cluster_id": "20261209-eisenkot-drafts-deal-ultra-01",
+        "headline": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
+        "summary": "Support of long-term Netanyahu ally United Torah Judaism should allow opposition coalition to take power Israel’s ultra-orthodox United Torah Judaism party is expected to break a long-term alliance with Benjamin Netanyahu to back an opposition coalition led by Gadi Eisenkot, clearing a significant hurdle from his path to power.",
         "category": "国际政治"
       }
     ]
@@ -16689,7 +16724,7 @@
   },
   {
     "thread_id": "thread-former-italian-red-brigades-member-escap",
-    "title": "Former Italian Red Brigades member escapes house arrest in Argentina",
+    "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
     "category": "未分类",
     "events": [
       {
@@ -16697,6 +16732,13 @@
         "event_cluster_id": "20261112-former-italian-red-brigades-01",
         "headline": "Former Italian Red Brigades member escapes house arrest in Argentina",
         "summary": "Bertulazzi used a rope and harness to climb down from a fifth-floor apartment and evade authorities in Argentina.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261209",
+        "event_cluster_id": "20261209-house-panel-cia-interfered-01",
+        "headline": "House panel says CIA interfered with findings about 'Havana syndrome'",
+        "summary": "The House Intelligence Committee said Tuesday that U.S.",
         "category": "未分类"
       }
     ]
@@ -17055,6 +17097,20 @@
         "headline": "UK to enforce under-16 social media ban from May 2027",
         "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
         "category": "国际政治"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-far-right-takes-power-in-german-state-fo",
+    "title": "Far right takes power in German state for first time since World War Two",
+    "category": "安全与冲突",
+    "events": [
+      {
+        "date": "20261209",
+        "event_cluster_id": "20261209-far-right-takes-power-01",
+        "headline": "Far right takes power in German state for first time since World War Two",
+        "summary": "Germany's chancellor called it \"a profound turning point.\" (Image credit: Matthias Schrader)",
+        "category": "安全与冲突"
       }
     ]
   }
