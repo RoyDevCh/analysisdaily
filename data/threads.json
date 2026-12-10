@@ -1744,8 +1744,8 @@
   },
   {
     "thread_id": "thread-norway-s-new-king-haakon-viii-takes-oath",
-    "title": "Israel’s Eisenkot races to form government before Sunday deadline",
-    "category": "国际政治",
+    "title": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset",
+    "category": "未分类",
     "events": [
       {
         "date": "20260902",
@@ -1844,6 +1844,13 @@
         "headline": "Israel’s Eisenkot races to form government before Sunday deadline",
         "summary": "Eisenkot, whose party Yashar was endorsed by a majority of 67 lawmakers, was tasked by the president , Isaac Herzog, with forming a governing coalition.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261210",
+        "event_cluster_id": "20261210-ahead-eisenkot-s-vote-01",
+        "headline": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset",
+        "summary": "Eisenkot s coalition of right, centrist and left-wing parties aims to end Netanyahu’s time in office.",
+        "category": "未分类"
       }
     ]
   },
@@ -2241,8 +2248,8 @@
   },
   {
     "thread_id": "thread-putin-signals-support-for-iran-in-ongoin",
-    "title": "Putin signals support for Iran in ongoing war with the U.S.",
-    "category": "安全与冲突",
+    "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260902",
@@ -2264,6 +2271,13 @@
         "headline": "Putin signals support for Iran in ongoing war with the U.S.",
         "summary": "Russia's Vladimir Putin is signaling unwavering support for Iran, as Tehran thanks Moscow for backing amid the escalating Middle East war.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261210",
+        "event_cluster_id": "20261210-iran-shuts-government-offices-01",
+        "headline": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+        "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs?",
+        "category": "国际政治"
       }
     ]
   },
@@ -10935,8 +10949,8 @@
   },
   {
     "thread_id": "thread-royal-family-rift-after-popular-tv-news-",
-    "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-    "category": "科技与AI",
+    "title": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260911",
@@ -11056,6 +11070,13 @@
         "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
         "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology.",
         "category": "科技与AI"
+      },
+      {
+        "date": "20261210",
+        "event_cluster_id": "20261210-nvidia-cuts-jensen-huang-01",
+        "headline": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by",
+        "summary": "The chipmaker s CEO will give up bonuses and new stock awards until 2028, while Nvidia rewards its other executives.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -11873,7 +11894,7 @@
   },
   {
     "thread_id": "thread-nato-jets-down-drone-that-entered-lithua",
-    "title": "Royal Navy Launches A Heavy U.S. Torpedo From An Underwater Drone",
+    "title": "Colombia president says he was targeted by drone strike",
     "category": "安全与冲突",
     "events": [
       {
@@ -11888,6 +11909,13 @@
         "event_cluster_id": "20260930-royal-navy-launches-heavy-01",
         "headline": "Royal Navy Launches A Heavy U.S. Torpedo From An Underwater Drone",
         "summary": "A small British undersea drone fired the same type of heavy torpedo that the U.S. used to sink an Iranian warship in a major development for technology and naval tactics.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261210",
+        "event_cluster_id": "20261210-colombia-president-he-targeted-01",
+        "headline": "Colombia president says he was targeted by drone strike",
+        "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
         "category": "安全与冲突"
       }
     ]
@@ -12580,7 +12608,7 @@
   },
   {
     "thread_id": "thread-yemenis-flee-across-red-sea-as-houthis-a",
-    "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+    "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
     "category": "安全与冲突",
     "events": [
       {
@@ -12679,6 +12707,13 @@
         "event_cluster_id": "20261209-houthi-missile-attack-riyadh-01",
         "headline": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
         "summary": "Thirteen people ⁠were injured when a ​projectile launched by Yemen’s Houthis struck the tower in Riyadh, Saudi Arabia’s civil defence authority said in the early hours of Wednesday.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261210",
+        "event_cluster_id": "20261210-houthis-hit-saudi-arabia-01",
+        "headline": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+        "summary": "Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on the kingdom.",
         "category": "安全与冲突"
       }
     ]
@@ -12923,7 +12958,7 @@
   },
   {
     "thread_id": "thread-delegates-walk-out-of-netanyahu-s-un-spe",
-    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "title": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
     "category": "安全与冲突",
     "events": [
       {
@@ -12987,6 +13022,13 @@
         "event_cluster_id": "20261206-three-foreigners-among-eight-01",
         "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
         "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261210",
+        "event_cluster_id": "20261210-pakistan-afghanistan-trade-strikes-01",
+        "headline": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
+        "summary": "Paramedics moving the body of a person killed days earlier in a separatist militant attack on the Reko Diq copper and gold mine in southwestern Pakistan on Tuesday.",
         "category": "安全与冲突"
       }
     ]
@@ -13434,8 +13476,8 @@
   },
   {
     "thread_id": "thread-5-arrested-in-u-k-near-base-used-by-u-s-",
-    "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
-    "category": "国际政治",
+    "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+    "category": "未分类",
     "events": [
       {
         "date": "20260928",
@@ -13464,6 +13506,13 @@
         "headline": "Spain’s far-right Vox leader celebrates Sanchez defeat",
         "summary": "Far-right Vox leader Santiago Abascal hailed Pedro Sanchez’s election defeat shortly after the prime minister conceded.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261210",
+        "event_cluster_id": "20261210-germany-s-merz-heavily-01",
+        "headline": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+        "summary": "In today’s newsletter: The AfD’s victory in Saxony-Anhalt has exposed the weakness in Germany’s frontier against the far right, and the rise of populism across Europe Good morning.",
+        "category": "未分类"
       }
     ]
   },
@@ -16241,8 +16290,8 @@
   },
   {
     "thread_id": "thread-halloween-observed-in-thailand-and-austr",
-    "title": "Halloween observed in Thailand and Australia with local variations",
-    "category": "文化体育",
+    "title": "Cyberattacks against Australia’s retailers expand",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261101",
@@ -16250,6 +16299,13 @@
         "headline": "Halloween observed in Thailand and Australia with local variations",
         "summary": "Thai Red Cross workers in Bangkok wore costumes for a Halloween-themed blood donation drive. In Australia, Halloween is growing in popularity but differs from the American version and has prompted debate about cultural influence. The two countries are adopting the holiday in distinct ways. Sources report on separate national events occurring around the same seasonal period.",
         "category": "文化体育"
+      },
+      {
+        "date": "20261210",
+        "event_cluster_id": "20261210-cyberattacks-against-australia-s-01",
+        "headline": "Cyberattacks against Australia’s retailers expand",
+        "summary": "At least 14 Australian companies, including Woolworths and Australia Post, have reported cyberattacks.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -16318,8 +16374,8 @@
   },
   {
     "thread_id": "thread-shop-freezers-in-seven-european-countrie",
-    "title": "Russia launches wave of deadly attacks on Ukrainian cities as Estonia closes land border – Europe live",
-    "category": "安全与冲突",
+    "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
+    "category": "国际政治",
     "events": [
       {
         "date": "20261103",
@@ -16341,6 +16397,13 @@
         "headline": "Russia launches wave of deadly attacks on Ukrainian cities as Estonia closes land border – Europe live",
         "summary": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers a month who are killed or seriously injured in the conflict.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261210",
+        "event_cluster_id": "20261210-vladimir-putin-discusses-xi-01",
+        "headline": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
+        "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months ⁠in prison, ​ the newspaper’s ‌spokesperson said in comments reported by Reuters.",
+        "category": "国际政治"
       }
     ]
   },
@@ -16542,8 +16605,8 @@
   },
   {
     "thread_id": "thread-cop31-has-opened-in-turkiye-amid-war-dri",
-    "title": "Energy Watchdog Forecasts Data Center Revolution: Gas, Solar, Coal In",
-    "category": "气候与环境",
+    "title": "Iran in public shutdown over flu outbreak and gas shortages",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261110",
@@ -16558,6 +16621,13 @@
         "headline": "Energy Watchdog Forecasts Data Center Revolution: Gas, Solar, Coal In",
         "summary": "Global changes in power sources, solar PV, nuclear, and natural gas, are documented by IEA in its World Energy Outlook. U.S., EU, and China are featured.",
         "category": "气候与环境"
+      },
+      {
+        "date": "20261210",
+        "event_cluster_id": "20261210-iran-public-shutdown-flu-01",
+        "headline": "Iran in public shutdown over flu outbreak and gas shortages",
+        "summary": "Iran declares public holiday to save gas and thwart flu outbreak",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -16598,7 +16668,7 @@
   },
   {
     "thread_id": "thread-us-soldier-is-arrested-in-uk-on-suspicio",
-    "title": "Why is Estonia closing all border crossings with Russia",
+    "title": "US confirms FBI’s Patel made unannounced trip to Russia",
     "category": "未分类",
     "events": [
       {
@@ -16613,6 +16683,13 @@
         "event_cluster_id": "20261201-why-estonia-closing-all-01",
         "headline": "Why is Estonia closing all border crossings with Russia",
         "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261210",
+        "event_cluster_id": "20261210-us-confirms-fbi-s-01",
+        "headline": "US confirms FBI’s Patel made unannounced trip to Russia",
+        "summary": "Axios reported Patel met with Russia’s Federal Security Service director Alexander Bortnikov, according to sources The FBI director, Kash Patel, made an unannounced visit to Moscow on Sunday, becoming the first head of the US agency to travel to Russia in over a decade.",
         "category": "未分类"
       }
     ]
@@ -16745,7 +16822,7 @@
   },
   {
     "thread_id": "thread-ufc-334-kayla-harrison-vs-amanda-nunes-o",
-    "title": "Context as Eisenkot says he has formed a new government in Israel",
+    "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
     "category": "国际政治",
     "events": [
       {
@@ -16767,6 +16844,13 @@
         "event_cluster_id": "20261207-context-eisenkot-he-has-01",
         "headline": "Context as Eisenkot says he has formed a new government in Israel",
         "summary": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu s rule.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261210",
+        "event_cluster_id": "20261210-israeli-parliament-expected-approve-01",
+        "headline": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+        "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
         "category": "国际政治"
       }
     ]
