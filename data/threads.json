@@ -1058,7 +1058,7 @@
   },
   {
     "thread_id": "thread-palestinian-artist-saint-levant-delays-t",
-    "title": "36 years later: Hungary opens Communist-era secret service files",
+    "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
     "category": "未分类",
     "events": [
       {
@@ -1143,6 +1143,13 @@
         "event_cluster_id": "20261105-36-later-hungary-opens-01",
         "headline": "36 years later: Hungary opens Communist-era secret service files",
         "summary": "Decades after the end of Soviet rule, Hungary is releasing all its secret service files. The disclosure is sparking fresh debate about informants, guilt and responsibility.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261211",
+        "event_cluster_id": "20261211-canada-has-been-quietly-01",
+        "headline": "Canada has been quietly building its first ever foreign spy service, Carney says",
+        "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
         "category": "未分类"
       }
     ]
@@ -4082,7 +4089,7 @@
   },
   {
     "thread_id": "thread-unrelated-reports-on-tiger-woods-and-bmw",
-    "title": "Hippo Fiona dies days after swallowing visitor’s hat",
+    "title": "Internet-famous monkey Punch dies aged one",
     "category": "未分类",
     "events": [
       {
@@ -4181,6 +4188,13 @@
         "event_cluster_id": "20261120-hippo-fiona-dies-swallowing-01",
         "headline": "Hippo Fiona dies days after swallowing visitor’s hat",
         "summary": "Hippo Fiona, who became a global sensation after being born six weeks premature in 2017, has died at Cincinnati Zoo.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261211",
+        "event_cluster_id": "20261211-internet-famous-monkey-punch-01",
+        "headline": "Internet-famous monkey Punch dies aged one",
+        "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
         "category": "未分类"
       }
     ]
@@ -4887,8 +4901,8 @@
   },
   {
     "thread_id": "thread-u-s-officials-meet-g20-finance-ministers",
-    "title": "Trump confirms US-Iran meeting at UN to discuss ending war",
-    "category": "安全与冲突",
+    "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
+    "category": "未分类",
     "events": [
       {
         "date": "20260902",
@@ -4903,6 +4917,13 @@
         "headline": "Trump confirms US-Iran meeting at UN to discuss ending war",
         "summary": "US President Donald Trump stated that US officials held a three-hour meeting with Iranian officials at the United Nations in New York on Tuesday. Trump described the meeting as \"very good.\" The purpose of the meeting was to discuss ending the ongoing war between the United States and Iran. Sources differ on whether Trump personally attended the meeting or whether US officials conducted it on his b",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261211",
+        "event_cluster_id": "20261211-afd-s-ulrich-siegmund-01",
+        "headline": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
+        "summary": "Having been sworn into office on Tuesday, Ulrich Siegmund’s presence in Berlin marks the first time the anti-immigrant Alternative für Deutschland has participated at the meeting to discuss wide-ranging federal policies.",
+        "category": "未分类"
       }
     ]
   },
@@ -6007,7 +6028,7 @@
   },
   {
     "thread_id": "thread-乌克兰扎波罗热市一学校在地库开学以规避战争风险",
-    "title": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
+    "title": "Looking back at the career of American Pie singer Don McLean",
     "category": "未分类",
     "events": [
       {
@@ -6113,6 +6134,13 @@
         "event_cluster_id": "20261205-nvidia-ceo-accused-willful-01",
         "headline": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
         "summary": "Transcript shows Jensen Huang said I don t recall and I don’t know at least 200 times during closed-door testimony.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261211",
+        "event_cluster_id": "20261211-looking-back-career-american-01",
+        "headline": "Looking back at the career of American Pie singer Don McLean",
+        "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
         "category": "未分类"
       }
     ]
@@ -11894,8 +11922,8 @@
   },
   {
     "thread_id": "thread-nato-jets-down-drone-that-entered-lithua",
-    "title": "Colombia president says he was targeted by drone strike",
-    "category": "安全与冲突",
+    "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260916",
@@ -11917,6 +11945,13 @@
         "headline": "Colombia president says he was targeted by drone strike",
         "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261211",
+        "event_cluster_id": "20261211-colombia-s-president-declares-01",
+        "headline": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+        "summary": "President Abelardo De La Espriella has overseen a clampdown on rebel groups and drug gangs since taking power.",
+        "category": "国际政治"
       }
     ]
   },
@@ -14918,8 +14953,8 @@
   },
   {
     "thread_id": "thread-zelenskyy-welcomes-us-announced-energy-c",
-    "title": "Russia develops Starlink counterpart while Ukraine fields laser weapon against drones",
-    "category": "安全与冲突",
+    "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+    "category": "未分类",
     "events": [
       {
         "date": "20261012",
@@ -15046,6 +15081,13 @@
         "headline": "Russia develops Starlink counterpart while Ukraine fields laser weapon against drones",
         "summary": "Russia is developing a satellite internet system called Rassvet as a counterpart to SpaceX's Starlink which has supported Ukrainian forces. Separately, Ukraine's Blysk laser weapon reportedly achieved its first kill by downing a jet-powered Shahed drone, marking rapid development of directed-energy technology. The two developments represent parallel advances in military technology by both sides in",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261211",
+        "event_cluster_id": "20261211-putin-boasts-about-russia-01",
+        "headline": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+        "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
+        "category": "未分类"
       }
     ]
   },
@@ -16822,7 +16864,7 @@
   },
   {
     "thread_id": "thread-ufc-334-kayla-harrison-vs-amanda-nunes-o",
-    "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+    "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
     "category": "国际政治",
     "events": [
       {
@@ -16852,12 +16894,33 @@
         "headline": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
         "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261211",
+        "event_cluster_id": "20261211-rise-eisenkot-israel-s-01",
+        "headline": "Rise of Eisenkot, Israel’s first Mizrahi premier, not an ‘Obama moment’",
+        "summary": "Born to Moroccan Jewish immigrants, Eisenkot is the first prime minister of North African descent.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261211",
+        "event_cluster_id": "20261211-watch-eisenkot-israel-s-01",
+        "headline": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu",
+        "summary": "Last night, after weeks of negotiations, members of the Knesset voted in a new Israeli government.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261211",
+        "event_cluster_id": "20261211-eisenkot-becomes-israel-s-01",
+        "headline": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+        "summary": "And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
+        "category": "国际政治"
       }
     ]
   },
   {
     "thread_id": "thread-faa-grounds-all-fights-across-the-us-ove",
-    "title": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+    "title": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
     "category": "安全与冲突",
     "events": [
       {
@@ -16872,6 +16935,13 @@
         "event_cluster_id": "20261203-russia-strikes-shopping-centre-01",
         "headline": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
         "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261211",
+        "event_cluster_id": "20261211-car-bomb-rocks-central-01",
+        "headline": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+        "summary": "At least four people were killed in a blast in central Kyiv on Friday Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case.",
         "category": "安全与冲突"
       }
     ]
