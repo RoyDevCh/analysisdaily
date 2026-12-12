@@ -12083,7 +12083,7 @@
   },
   {
     "thread_id": "thread-lost-on-mount-fuji-off-season-you-ll-hav",
-    "title": "U.S. Navy Will Pay Boeing $16 Million To End Super Hornet Production",
+    "title": "Mourners pay tribute to Punch the lonely monkey in Japan",
     "category": "未分类",
     "events": [
       {
@@ -12105,6 +12105,13 @@
         "event_cluster_id": "20261016-u-s-navy-pay-01",
         "headline": "U.S. Navy Will Pay Boeing $16 Million To End Super Hornet Production",
         "summary": "The United States Navy will receive its final F/A-18 Super Hornet next year, and the service will pay Boeing to shut down the production lines.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261212",
+        "event_cluster_id": "20261212-mourners-pay-tribute-punch-01",
+        "headline": "Mourners pay tribute to Punch the lonely monkey in Japan",
+        "summary": "The 16-month-old macaque became an internet sensation for clinging to an IKEA orangutan toy.",
         "category": "未分类"
       }
     ]
@@ -14197,8 +14204,8 @@
   },
   {
     "thread_id": "thread-what-a-pearly-king-taught-me-about-cockn",
-    "title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
-    "category": "未分类",
+    "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+    "category": "国际政治",
     "events": [
       {
         "date": "20261002",
@@ -14283,6 +14290,13 @@
         "headline": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
         "summary": "Hezbollah is calling for a general shutdown and mass demonstrations starting at 07:00 GMT on December 9.",
         "category": "未分类"
+      },
+      {
+        "date": "20261212",
+        "event_cluster_id": "20261212-us-senate-passes-bill-01",
+        "headline": "US Senate passes bill to avert government shutdown, sending it to Trump",
+        "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+        "category": "国际政治"
       }
     ]
   },
@@ -14491,8 +14505,8 @@
   },
   {
     "thread_id": "thread-is-the-cjp-changing-india-s-political-la",
-    "title": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
-    "category": "国际政治",
+    "title": "India’s Modi faces Sikh protesters at Toronto rally",
+    "category": "未分类",
     "events": [
       {
         "date": "20261004",
@@ -14514,6 +14528,13 @@
         "headline": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
         "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261212",
+        "event_cluster_id": "20261212-india-s-modi-faces-01",
+        "headline": "India’s Modi faces Sikh protesters at Toronto rally",
+        "summary": "Sikh separatist activists were heckled as they tried to protest Indian PM Narendra Modi at his rally in Toronto, Canada.",
+        "category": "未分类"
       }
     ]
   },
@@ -15527,7 +15548,7 @@
   },
   {
     "thread_id": "thread-search-for-amelia-earhart-s-plane-resume",
-    "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+    "title": "Emergency services race to treat the wounded as residents evacuate the town near Belgrade.",
     "category": "文化体育",
     "events": [
       {
@@ -15542,6 +15563,13 @@
         "event_cluster_id": "20261207-search-missing-malaysia-airlines-01",
         "headline": "Search for missing Malaysia Airlines Flight MH370 resumes",
         "summary": "Malaysia s Transport Ministry says the search will ⁠be conducted intermittently over a cumulative period of 60 days.",
+        "category": "文化体育"
+      },
+      {
+        "date": "20261212",
+        "event_cluster_id": "20261212-large-blasts-explosives-factory-01",
+        "headline": "Emergency services race to treat the wounded as residents evacuate the town near Belgrade.",
+        "summary": "Serbian Interior Ministry official confirms deaths, including a firefighter; says about 700 injured.",
         "category": "文化体育"
       }
     ]
@@ -16241,7 +16269,7 @@
   },
   {
     "thread_id": "thread-g20-family-photo-cancelled-after-protest",
-    "title": "Zelenskyy warns of major Russian attack as Trump urges Putin to ‘pull back’",
+    "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
     "category": "安全与冲突",
     "events": [
       {
@@ -16263,6 +16291,13 @@
         "event_cluster_id": "20261127-zelenskyy-warns-major-russian-01",
         "headline": "Zelenskyy warns of major Russian attack as Trump urges Putin to ‘pull back’",
         "summary": "Trump says he urged Putin to pull back military aggression in Europe amid escalating Russian and Ukrainian attacks.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261212",
+        "event_cluster_id": "20261212-trump-putin-announce-holiday-01",
+        "headline": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+        "summary": "President Trump meeting with Russian President Vladimir V.",
         "category": "安全与冲突"
       }
     ]
@@ -16738,7 +16773,7 @@
   },
   {
     "thread_id": "thread-everything-and-everyone-we-love-is-at-st",
-    "title": "What did Xi Jinping get from the bear hug with Trump at the Shenzhen summit",
+    "title": "What does China want to achieve at Trump's G20 summit",
     "category": "国际政治",
     "events": [
       {
@@ -16823,6 +16858,13 @@
         "event_cluster_id": "20261122-what-did-xi-jinping-01",
         "headline": "What did Xi Jinping get from the bear hug with Trump at the Shenzhen summit",
         "summary": "NPR's Rob Schmitz speaks with Robert Daly, director of the program on US China relations at University of Maryland's School of Public Policy, about President Trump's trip to China this week.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261212",
+        "event_cluster_id": "20261212-what-does-china-want-01",
+        "headline": "What does China want to achieve at Trump's G20 summit",
+        "summary": "At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.",
         "category": "国际政治"
       }
     ]
@@ -16920,7 +16962,7 @@
   },
   {
     "thread_id": "thread-faa-grounds-all-fights-across-the-us-ove",
-    "title": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+    "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
     "category": "安全与冲突",
     "events": [
       {
@@ -16942,6 +16984,13 @@
         "event_cluster_id": "20261211-car-bomb-rocks-central-01",
         "headline": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
         "summary": "At least four people were killed in a blast in central Kyiv on Friday Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261212",
+        "event_cluster_id": "20261212-scene-kyiv-car-bomb-01",
+        "headline": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+        "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
         "category": "安全与冲突"
       }
     ]
