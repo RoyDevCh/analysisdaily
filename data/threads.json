@@ -4012,7 +4012,7 @@
   },
   {
     "thread_id": "thread-various-impacts-of-us-immigration-and-fo",
-    "title": "Clashes erupt at protest over university funding law in Argentina",
+    "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
     "category": "国际政治",
     "events": [
       {
@@ -4034,6 +4034,13 @@
         "event_cluster_id": "20261016-clashes-erupt-protest-university-01",
         "headline": "Clashes erupt at protest over university funding law in Argentina",
         "summary": "Protesters in Buenos Aires demanded the government implement a law to boost university funding.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261213",
+        "event_cluster_id": "20261213-thousands-heed-netanyahu-s-01",
+        "headline": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+        "summary": "Protesters blocked a highway in Tel Aviv on Saturday at a demonstration opposing the new governing coalition that ousted Benjamin Netanyahu as prime minister.",
         "category": "国际政治"
       }
     ]
@@ -4404,7 +4411,7 @@
   },
   {
     "thread_id": "thread-david-bowie-xr-documentary-debuts-at-ven",
-    "title": "Who really owns the Albanian land Jared Kushner wants to turn into a 5-star resort",
+    "title": "Belgium's prime minister resigns after failed budget negotiations",
     "category": "国际政治",
     "events": [
       {
@@ -4468,6 +4475,13 @@
         "event_cluster_id": "20261125-who-really-owns-albanian-01",
         "headline": "Who really owns the Albanian land Jared Kushner wants to turn into a 5-star resort",
         "summary": "Albania's Prime Minister Edi Rama has vowed that Kushner's resort project will go ahead as planned. But an ongoing investigation by Albania's state prosecutor into forged land titles could halt the project. (Image credit: Rob Schmitz/NPR)",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261213",
+        "event_cluster_id": "20261213-belgium-s-prime-minister-01",
+        "headline": "Belgium's prime minister resigns after failed budget negotiations",
+        "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
         "category": "国际政治"
       }
     ]
@@ -10879,7 +10893,7 @@
   },
   {
     "thread_id": "thread-china-cargo-ship-fire-kills-at-least-25",
-    "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
     "category": "安全与冲突",
     "events": [
       {
@@ -10922,6 +10936,13 @@
         "event_cluster_id": "20261129-israeli-strike-kills-2-01",
         "headline": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
         "summary": "An employee of Doctors Without Borders at the site of an Israeli airstrike in Gaza that the medical aid group said killed two of its workers.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261213",
+        "event_cluster_id": "20261213-gaza-doctors-save-baby-01",
+        "headline": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+        "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
         "category": "安全与冲突"
       }
     ]
@@ -13441,8 +13462,8 @@
   },
   {
     "thread_id": "thread-two-mass-shootings-in-south-africa-leave",
-    "title": "Paris extends curfew as Marseille and Lyon ban protests after riots",
-    "category": "未分类",
+    "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260928",
@@ -13471,6 +13492,13 @@
         "headline": "Paris extends curfew as Marseille and Lyon ban protests after riots",
         "summary": "Protests will only be allowed in some towns and cities if organised by unions, and top museums will be closed on Saturday.",
         "category": "未分类"
+      },
+      {
+        "date": "20261213",
+        "event_cluster_id": "20261213-thousands-rally-across-us-01",
+        "headline": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
+        "summary": "The protests and marches on what has been declared “National Jacky Liang Day” spanned from coast to coast, as well as in Europe and Asia.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -17314,6 +17342,20 @@
         "headline": "Far right takes power in German state for first time since World War Two",
         "summary": "Germany's chancellor called it \"a profound turning point.\" (Image credit: Matthias Schrader)",
         "category": "安全与冲突"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-at-least-11-killed-in-serbia-explosions-",
+    "title": "At Least 11 Killed in Serbia Explosions: What to Know",
+    "category": "文化体育",
+    "events": [
+      {
+        "date": "20261213",
+        "event_cluster_id": "20261213-least-11-killed-serbia-01",
+        "headline": "At Least 11 Killed in Serbia Explosions: What to Know",
+        "summary": "The epicenter of the blast, a facility run by state-owned defense and chemical manufacturing company Prva Iskra-Namenska Proizvodnja in the suburb of Baric, still smoldered on Sunday.",
+        "category": "文化体育"
       }
     ]
   }
