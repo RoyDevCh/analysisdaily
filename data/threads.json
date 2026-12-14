@@ -694,7 +694,7 @@
   },
   {
     "thread_id": "thread-nepal-floods-father-borrows-13-walks-for",
-    "title": "Highway tunnel fire in China kills 26, state media reports",
+    "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
     "category": "未分类",
     "events": [
       {
@@ -758,6 +758,13 @@
         "event_cluster_id": "20261206-highway-tunnel-fire-china-01",
         "headline": "Highway tunnel fire in China kills 26, state media reports",
         "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261214",
+        "event_cluster_id": "20261214-china-earthquake-kills-least-01",
+        "headline": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
+        "summary": "Rescuers searched for people trapped in the rubble in freezing temperatures.",
         "category": "未分类"
       }
     ]
@@ -2227,8 +2234,8 @@
   },
   {
     "thread_id": "thread-putin-pledges-increased-strikes-in-ukrai",
-    "title": "Iran designates Argentine navy and air force as terrorist organizations",
-    "category": "国际政治",
+    "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260902",
@@ -2250,6 +2257,13 @@
         "headline": "Iran designates Argentine navy and air force as terrorist organizations",
         "summary": "Iran has declared Argentina's navy and air force as terrorist organizations. The move follows Argentina's earlier designation of Iran's Islamic Revolutionary Guard Corps as a terrorist group. Iranian officials described the action as a tit-for-tat response and warned Buenos Aires of further consequences. Both Al Jazeera and DW World report the designations and the retaliatory context.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261214",
+        "event_cluster_id": "20261214-kuwait-condemns-iranian-drone-01",
+        "headline": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+        "summary": "Iran’s IRGC said it launched drones and missiles at a US communications control centre at Kuwait’s Ali al Salem air base",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -4012,8 +4026,8 @@
   },
   {
     "thread_id": "thread-various-impacts-of-us-immigration-and-fo",
-    "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
-    "category": "国际政治",
+    "title": "Police blast Netanyahu ally's face with water cannon as ousted PM urges Israelis to 'rise up'",
+    "category": "未分类",
     "events": [
       {
         "date": "20260902",
@@ -4042,6 +4056,13 @@
         "headline": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
         "summary": "Protesters blocked a highway in Tel Aviv on Saturday at a demonstration opposing the new governing coalition that ousted Benjamin Netanyahu as prime minister.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261214",
+        "event_cluster_id": "20261214-police-blast-netanyahu-ally-01",
+        "headline": "Police blast Netanyahu ally's face with water cannon as ousted PM urges Israelis to 'rise up'",
+        "summary": "Israeli police blasted right-wing politician Itamar Ben-Gvir with a water cannon Saturday night as thousands of anti-government protesters took to the streets of Tel Aviv following a call to demonstrate by ousted Prime Minister Benjamin Netanyahu .",
+        "category": "未分类"
       }
     ]
   },
@@ -4411,7 +4432,7 @@
   },
   {
     "thread_id": "thread-david-bowie-xr-documentary-debuts-at-ven",
-    "title": "Belgium's prime minister resigns after failed budget negotiations",
+    "title": "Canada's former Prime Minister Paul Martin dies aged 88",
     "category": "国际政治",
     "events": [
       {
@@ -4483,6 +4504,13 @@
         "headline": "Belgium's prime minister resigns after failed budget negotiations",
         "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261214",
+        "event_cluster_id": "20261214-canada-s-former-prime-01",
+        "headline": "Canada's former Prime Minister Paul Martin dies aged 88",
+        "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+        "category": "国际政治"
       }
     ]
   },
@@ -4530,8 +4558,8 @@
   },
   {
     "thread_id": "thread-us-and-iran-exchange-airstrikes-in-middl",
-    "title": "Microsoft says all services working again",
-    "category": "国际政治",
+    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+    "category": "科技与AI",
     "events": [
       {
         "date": "20260902",
@@ -4679,6 +4707,13 @@
         "headline": "Microsoft says all services working again",
         "summary": "US tech giant Microsoft says it has fixed problems that led to a global outage of its services. The glitch severely disrupted online communications in businesses and governments for more than 24 hours.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261214",
+        "event_cluster_id": "20261214-meta-resolves-outage-instagram-01",
+        "headline": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+        "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+        "category": "科技与AI"
       }
     ]
   },
@@ -6294,8 +6329,8 @@
   },
   {
     "thread_id": "thread-马达加斯加前参议院主席因镇压z世代抗议被判强迫劳动-丹麦农民因化肥限令抗议",
-    "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
-    "category": "国际政治",
+    "title": "Search underway for dozens trapped by India mine blast",
+    "category": "社会与公共政策",
     "events": [
       {
         "date": "20260902",
@@ -6401,6 +6436,13 @@
         "headline": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
         "summary": "The expansion ties to delimitation, potentially affecting representation between northern and southern states.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261214",
+        "event_cluster_id": "20261214-search-underway-dozens-trapped-01",
+        "headline": "Search underway for dozens trapped by India mine blast",
+        "summary": "At least two workers have died and dozens remain trapped after a coal mine explosion in India s West Bengal state.",
+        "category": "社会与公共政策"
       }
     ]
   },
@@ -8821,8 +8863,8 @@
   },
   {
     "thread_id": "thread-harrison-ford-and-michael-j-fox-collabor",
-    "title": "Adidas sues Australian label White Fox over four stripes design",
-    "category": "文化体育",
+    "title": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre",
+    "category": "未分类",
     "events": [
       {
         "date": "20260905",
@@ -8837,6 +8879,13 @@
         "headline": "Adidas sues Australian label White Fox over four stripes design",
         "summary": "The German sportswear brand wants the Sydney-based label to stop selling the clothes and pay damages.",
         "category": "文化体育"
+      },
+      {
+        "date": "20261214",
+        "event_cluster_id": "20261214-tributes-sydney-s-bondi-01",
+        "headline": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre",
+        "summary": "Surf lifesavers have paused at Sydney’s Bondi Beach to mark the one-year anniversary of the Hanukkah massacre.",
+        "category": "未分类"
       }
     ]
   },
@@ -16297,7 +16346,7 @@
   },
   {
     "thread_id": "thread-g20-family-photo-cancelled-after-protest",
-    "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+    "title": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
     "category": "安全与冲突",
     "events": [
       {
@@ -16326,6 +16375,20 @@
         "event_cluster_id": "20261212-trump-putin-announce-holiday-01",
         "headline": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
         "summary": "President Trump meeting with Russian President Vladimir V.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261214",
+        "event_cluster_id": "20261214-burnham-he-call-out-01",
+        "headline": "Burnham says he will call out Putin if he joins G20 via video",
+        "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261214",
+        "event_cluster_id": "20261214-putin-warns-europe-touts-01",
+        "headline": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
+        "summary": "Russian President Vladimir Putin warned Sunday that Moscow was ready for war if Europe attacked Russia, claiming its newest nuclear-capable intercontinental ballistic missile, dubbed \"Satan 2,\" was on \"combat duty.\" The warning came a day before President Donald Trump is set to host world leaders at the G20 summit in Miami, amid renewed U.S.",
         "category": "安全与冲突"
       }
     ]
@@ -16647,8 +16710,8 @@
   },
   {
     "thread_id": "thread-watch-is-it-the-end-of-the-road-for-tesl",
-    "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
-    "category": "未分类",
+    "title": "Somalia's national airline takes off again after 35 years on the ground",
+    "category": "文化体育",
     "events": [
       {
         "date": "20261107",
@@ -16663,6 +16726,13 @@
         "headline": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
         "summary": "On Thursday, Isha Khan, a former human rights lawyer, told staff at the Winnipeg-based Canadian Museum for Human Rights that she would leave the national museum after six years as chief executive officer.",
         "category": "未分类"
+      },
+      {
+        "date": "20261214",
+        "event_cluster_id": "20261214-somalia-s-national-airline-01",
+        "headline": "Somalia's national airline takes off again after 35 years on the ground",
+        "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+        "category": "文化体育"
       }
     ]
   },
