@@ -9962,8 +9962,8 @@
   },
   {
     "thread_id": "thread-good-to-have-choice-australians-on-optin",
-    "title": "Pope condemns murders of Peruvian Indigenous leaders; violence rises against Brazilian Indigenous communities after Lula victory",
-    "category": "安全与冲突",
+    "title": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
+    "category": "未分类",
     "events": [
       {
         "date": "20260909",
@@ -10006,6 +10006,13 @@
         "headline": "Pope condemns murders of Peruvian Indigenous leaders; violence rises against Brazilian Indigenous communities after Lula victory",
         "summary": "Pope Francis condemned the killings of Indigenous leaders in Peru and called for justice for environmental defenders. In Brazil, reports indicate increased violence against Indigenous communities following Luiz Inácio Lula da Silva's election win over Jair Bolsonaro.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261215",
+        "event_cluster_id": "20261215-brazil-indigenous-chief-guardian-01",
+        "headline": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
+        "summary": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
+        "category": "未分类"
       }
     ]
   },
@@ -13273,8 +13280,8 @@
   },
   {
     "thread_id": "thread-reporter-s-notebook-call-for-a-free-iran",
-    "title": "South Africa convicts Zimbabwean who tried to fight Ukraine for Russia",
-    "category": "未分类",
+    "title": "Russia and Ukraine conduct largest prisoner swap of war",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260925",
@@ -13331,6 +13338,13 @@
         "headline": "South Africa convicts Zimbabwean who tried to fight Ukraine for Russia",
         "summary": "The Zimbabwean man was arrested on November 8 at a Johannesburg airport while attempting to board a flight to Russia.",
         "category": "未分类"
+      },
+      {
+        "date": "20261215",
+        "event_cluster_id": "20261215-russia-ukraine-conduct-largest-01",
+        "headline": "Russia and Ukraine conduct largest prisoner swap of war",
+        "summary": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -16605,8 +16619,8 @@
   },
   {
     "thread_id": "thread-republicans-suffer-midterms-defeat-sourc",
-    "title": "Venezuela signs military deal with US less than a year after Maduro's removal",
-    "category": "安全与冲突",
+    "title": "Venezuela pardons more than 1,000 people detained over political protests",
+    "category": "未分类",
     "events": [
       {
         "date": "20261105",
@@ -16635,6 +16649,13 @@
         "headline": "Venezuela signs military deal with US less than a year after Maduro's removal",
         "summary": "The US Secretary of Defence says Venezuela has \"gone from our most aggressive regional threat to a compliant security partner\".",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261215",
+        "event_cluster_id": "20261215-venezuela-pardons-more-than-01",
+        "headline": "Venezuela pardons more than 1,000 people detained over political protests",
+        "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners.",
+        "category": "未分类"
       }
     ]
   },
@@ -17426,6 +17447,20 @@
         "headline": "At Least 11 Killed in Serbia Explosions: What to Know",
         "summary": "The epicenter of the blast, a facility run by state-owned defense and chemical manufacturing company Prva Iskra-Namenska Proizvodnja in the suburb of Baric, still smoldered on Sunday.",
         "category": "文化体育"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-afd-premier-plans-office-to-organise-rem",
+    "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+    "category": "未分类",
+    "events": [
+      {
+        "date": "20261215",
+        "event_cluster_id": "20261215-afd-premier-plans-office-01",
+        "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
+        "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+        "category": "未分类"
       }
     ]
   }
