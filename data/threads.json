@@ -13280,7 +13280,7 @@
   },
   {
     "thread_id": "thread-reporter-s-notebook-call-for-a-free-iran",
-    "title": "Russia and Ukraine conduct largest prisoner swap of war",
+    "title": "Russia and Ukraine begin largest prisoner exchange of the war",
     "category": "安全与冲突",
     "events": [
       {
@@ -13344,6 +13344,13 @@
         "event_cluster_id": "20261215-russia-ukraine-conduct-largest-01",
         "headline": "Russia and Ukraine conduct largest prisoner swap of war",
         "summary": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261216",
+        "event_cluster_id": "20261216-russia-ukraine-begin-largest-01",
+        "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
         "category": "安全与冲突"
       }
     ]
@@ -13798,7 +13805,7 @@
   },
   {
     "thread_id": "thread-how-urban-suburban-and-rural-americans-e",
-    "title": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+    "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
     "category": "安全与冲突",
     "events": [
       {
@@ -13869,6 +13876,13 @@
         "event_cluster_id": "20261202-asbestos-air-russian-strikes-01",
         "headline": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
         "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261216",
+        "event_cluster_id": "20261216-russia-hits-ukraine-deadly-01",
+        "headline": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+        "summary": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
         "category": "安全与冲突"
       }
     ]
@@ -14463,8 +14477,8 @@
   },
   {
     "thread_id": "thread-icc-ends-contract-with-french-insurer-am",
-    "title": "Colombian president taunts arrested supermarket hostage-takers",
-    "category": "安全与冲突",
+    "title": "Colombia eyes extraditing four suspects to US over alleged plot to assassinate president",
+    "category": "国际政治",
     "events": [
       {
         "date": "20261002",
@@ -14521,6 +14535,13 @@
         "headline": "Colombian president taunts arrested supermarket hostage-takers",
         "summary": "Colombia’s president has confronted the men who held 76 people hostage at a Cartagena supermarket.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261216",
+        "event_cluster_id": "20261216-colombia-eyes-extraditing-four-01",
+        "headline": "Colombia eyes extraditing four suspects to US over alleged plot to assassinate president",
+        "summary": "Colombia's government is seeking to extradite at least four suspects to the United States over an alleged assassination attempt on President Abelardo de la Espriella, officials announced Tuesday.",
+        "category": "国际政治"
       }
     ]
   },
@@ -16003,8 +16024,8 @@
   },
   {
     "thread_id": "thread-raghad-and-raad-s-family-had-to-flee-the",
-    "title": "Raghad and Raad's family had to flee their home on foot because of the fighting between pro-government forces and the Ho",
-    "category": "安全与冲突",
+    "title": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
+    "category": "未分类",
     "events": [
       {
         "date": "20261023",
@@ -16012,6 +16033,13 @@
         "headline": "Raghad and Raad's family had to flee their home on foot because of the fighting between pro-government forces and the Ho",
         "summary": "Raghad and Raad's family had to flee their home on foot because of the fighting between pro-government forces and the Houthis.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261216",
+        "event_cluster_id": "20261216-algeria-s-olympic-boxing-01",
+        "headline": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
+        "summary": "Algerian Olympic boxing champion Imane Khelif has won her first professional fight.",
+        "category": "未分类"
       }
     ]
   },
@@ -16493,7 +16521,7 @@
   },
   {
     "thread_id": "thread-nine-die-in-cataclysmic-florida-business",
-    "title": "Rubio warns Ukraine war risks spreading into other countries",
+    "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
     "category": "安全与冲突",
     "events": [
       {
@@ -16550,6 +16578,13 @@
         "event_cluster_id": "20261203-rubio-warns-ukraine-war-01",
         "headline": "Rubio warns Ukraine war risks spreading into other countries",
         "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261216",
+        "event_cluster_id": "20261216-g20-declaration-makes-no-01",
+        "headline": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+        "summary": "Donald Trump scrambled to get the summit back on track after rambling speeches and a late night at his Mar-a-Lago club on Monday, where Rubio, the US secretary of state, and the US vice-president had friendly exchanges with Lavrov that attracted widespread criticism.",
         "category": "安全与冲突"
       }
     ]
@@ -16655,6 +16690,13 @@
         "event_cluster_id": "20261215-venezuela-pardons-more-than-01",
         "headline": "Venezuela pardons more than 1,000 people detained over political protests",
         "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261216",
+        "event_cluster_id": "20261216-venezuela-pardons-more-than-01",
+        "headline": "Venezuela pardons more than 1,000 people detained over political protests",
+        "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
         "category": "未分类"
       }
     ]
@@ -16892,8 +16934,8 @@
   },
   {
     "thread_id": "thread-everything-and-everyone-we-love-is-at-st",
-    "title": "What does China want to achieve at Trump's G20 summit",
-    "category": "国际政治",
+    "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+    "category": "科技与AI",
     "events": [
       {
         "date": "20261111",
@@ -16985,6 +17027,13 @@
         "headline": "What does China want to achieve at Trump's G20 summit",
         "summary": "At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261216",
+        "event_cluster_id": "20261216-argentina-s-milei-rejects-01",
+        "headline": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+        "summary": "Argentina s Milei rejects AI regulation at G20, backs Trump s stance",
+        "category": "科技与AI"
       }
     ]
   },
@@ -17460,6 +17509,34 @@
         "event_cluster_id": "20261215-afd-premier-plans-office-01",
         "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
         "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+        "category": "未分类"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-avengers-doomsday-reviews-pan-marvel-s-h",
+    "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+    "category": "文化体育",
+    "events": [
+      {
+        "date": "20261216",
+        "event_cluster_id": "20261216-avengers-doomsday-reviews-pan-01",
+        "headline": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+        "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+        "category": "文化体育"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-un-decries-haiti-raids-that-killed-nearl",
+    "title": "UN decries Haiti raids that killed nearly 300 people",
+    "category": "未分类",
+    "events": [
+      {
+        "date": "20261216",
+        "event_cluster_id": "20261216-un-decries-haiti-raids-01",
+        "headline": "UN decries Haiti raids that killed nearly 300 people",
+        "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
         "category": "未分类"
       }
     ]
