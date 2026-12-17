@@ -1065,8 +1065,8 @@
   },
   {
     "thread_id": "thread-palestinian-artist-saint-levant-delays-t",
-    "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-    "category": "未分类",
+    "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260902",
@@ -1158,6 +1158,13 @@
         "headline": "Canada has been quietly building its first ever foreign spy service, Carney says",
         "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
         "category": "未分类"
+      },
+      {
+        "date": "20261217",
+        "event_cluster_id": "20261217-canada-spy-chief-iran-01",
+        "headline": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+        "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -10242,7 +10249,7 @@
   },
   {
     "thread_id": "thread-british-widow-faces-deportation-from-swe",
-    "title": "Jordan sentences three men to death over deadly church attack in Karak",
+    "title": "Israeli attack on UN troops raises questions over Syria mission",
     "category": "安全与冲突",
     "events": [
       {
@@ -10327,6 +10334,13 @@
         "event_cluster_id": "20261116-jordan-sentences-three-men-01",
         "headline": "Jordan sentences three men to death over deadly church attack in Karak",
         "summary": "Jordan sentences three men to death over deadly church attack in Karak",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261217",
+        "event_cluster_id": "20261217-israeli-attack-un-troops-01",
+        "headline": "Israeli attack on UN troops raises questions over Syria mission",
+        "summary": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
         "category": "安全与冲突"
       }
     ]
@@ -13280,7 +13294,7 @@
   },
   {
     "thread_id": "thread-reporter-s-notebook-call-for-a-free-iran",
-    "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
     "category": "安全与冲突",
     "events": [
       {
@@ -13351,6 +13365,13 @@
         "event_cluster_id": "20261216-russia-ukraine-begin-largest-01",
         "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
         "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261217",
+        "event_cluster_id": "20261217-us-envoys-kushner-witkoff-01",
+        "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
         "category": "安全与冲突"
       }
     ]
@@ -13616,7 +13637,7 @@
   },
   {
     "thread_id": "thread-5-arrested-in-u-k-near-base-used-by-u-s-",
-    "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+    "title": "Far-right Tommy Robinson avoids jail for harassing journalists",
     "category": "未分类",
     "events": [
       {
@@ -13652,6 +13673,13 @@
         "event_cluster_id": "20261210-germany-s-merz-heavily-01",
         "headline": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
         "summary": "In today’s newsletter: The AfD’s victory in Saxony-Anhalt has exposed the weakness in Germany’s frontier against the far right, and the rise of populism across Europe Good morning.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261217",
+        "event_cluster_id": "20261217-far-right-tommy-robinson-01",
+        "headline": "Far-right Tommy Robinson avoids jail for harassing journalists",
+        "summary": "British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.",
         "category": "未分类"
       }
     ]
@@ -16654,7 +16682,7 @@
   },
   {
     "thread_id": "thread-republicans-suffer-midterms-defeat-sourc",
-    "title": "Venezuela pardons more than 1,000 people detained over political protests",
+    "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
     "category": "未分类",
     "events": [
       {
@@ -16697,6 +16725,13 @@
         "event_cluster_id": "20261216-venezuela-pardons-more-than-01",
         "headline": "Venezuela pardons more than 1,000 people detained over political protests",
         "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261217",
+        "event_cluster_id": "20261217-cuba-it-releasing-more-01",
+        "headline": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+        "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
         "category": "未分类"
       }
     ]
