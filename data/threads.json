@@ -946,8 +946,8 @@
   },
   {
     "thread_id": "thread-nepal-search-operations-continue-a-week-",
-    "title": "Mexican mayor found alive after hours-long abduction",
-    "category": "未分类",
+    "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+    "category": "社会与公共政策",
     "events": [
       {
         "date": "20260902",
@@ -1011,6 +1011,13 @@
         "headline": "Mexican mayor found alive after hours-long abduction",
         "summary": "Rio Bravo mayor freed by captors after being abducted in Zacatecas state, known for cartel-linked violence.",
         "category": "未分类"
+      },
+      {
+        "date": "20261218",
+        "event_cluster_id": "20261218-icc-seeks-arrest-two-01",
+        "headline": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+        "summary": "Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga are accused of committing the crimes of imprisonment, torture, persecution, rape and other forms of sexual violence between March 2017 and May 2020.",
+        "category": "社会与公共政策"
       }
     ]
   },
@@ -3676,8 +3683,8 @@
   },
   {
     "thread_id": "thread-search-operations-continue-after-floods-",
-    "title": "Why has the COP31 climate summit failed to reach agreement",
-    "category": "国际政治",
+    "title": "New climate fund approves first tranche of $84m for five countries",
+    "category": "气候与环境",
     "events": [
       {
         "date": "20260902",
@@ -3811,6 +3818,13 @@
         "headline": "Why has the COP31 climate summit failed to reach agreement",
         "summary": "Hopes for an agreement on tackling climate change collapsed after a row about mentioning fossil fuels",
         "category": "国际政治"
+      },
+      {
+        "date": "20261218",
+        "event_cluster_id": "20261218-climate-fund-approves-first-01",
+        "headline": "New climate fund approves first tranche of $84m for five countries",
+        "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+        "category": "气候与环境"
       }
     ]
   },
@@ -4033,8 +4047,8 @@
   },
   {
     "thread_id": "thread-various-impacts-of-us-immigration-and-fo",
-    "title": "Police blast Netanyahu ally's face with water cannon as ousted PM urges Israelis to 'rise up'",
-    "category": "未分类",
+    "title": "Netanyahu calls for new rally against government after days of violent protests",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260902",
@@ -4070,6 +4084,13 @@
         "headline": "Police blast Netanyahu ally's face with water cannon as ousted PM urges Israelis to 'rise up'",
         "summary": "Israeli police blasted right-wing politician Itamar Ben-Gvir with a water cannon Saturday night as thousands of anti-government protesters took to the streets of Tel Aviv following a call to demonstrate by ousted Prime Minister Benjamin Netanyahu .",
         "category": "未分类"
+      },
+      {
+        "date": "20261218",
+        "event_cluster_id": "20261218-netanyahu-calls-rally-against-01",
+        "headline": "Netanyahu calls for new rally against government after days of violent protests",
+        "summary": "The former prime minister also condemned violence by his supporters, saying it could undermine “the just struggle to topple the government of fraud and surrender.”",
+        "category": "国际政治"
       }
     ]
   },
@@ -4236,8 +4257,8 @@
   },
   {
     "thread_id": "thread-guinea-bissau-voters-approve-new-constit",
-    "title": "Exclusive video shows Hamas terrorists using Gaza aid warehouse as military base",
-    "category": "安全与冲突",
+    "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+    "category": "未分类",
     "events": [
       {
         "date": "20260902",
@@ -4399,6 +4420,13 @@
         "headline": "Exclusive video shows Hamas terrorists using Gaza aid warehouse as military base",
         "summary": "Exclusive GoPro footage shows Hamas terrorists using a Gaza humanitarian aid warehouse containing World Central Kitchen supplies as a combat base.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261218",
+        "event_cluster_id": "20261218-board-peace-cairo-sign-01",
+        "headline": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+        "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+        "category": "未分类"
       }
     ]
   },
@@ -6084,8 +6112,8 @@
   },
   {
     "thread_id": "thread-乌克兰扎波罗热市一学校在地库开学以规避战争风险",
-    "title": "Looking back at the career of American Pie singer Don McLean",
-    "category": "未分类",
+    "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260902",
@@ -6198,6 +6226,13 @@
         "headline": "Looking back at the career of American Pie singer Don McLean",
         "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
         "category": "未分类"
+      },
+      {
+        "date": "20261218",
+        "event_cluster_id": "20261218-macron-condemns-le-pen-01",
+        "headline": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
+        "summary": "Presiding over the ceremony in Paris on Thursday, the French president praised Ginette Kolinka, who died last week aged 101, as a “voice against oblivion” who “spoke out to ensure nothing would fade from our memories”.",
+        "category": "国际政治"
       }
     ]
   },
@@ -11579,7 +11614,7 @@
   },
   {
     "thread_id": "thread-15m-fund-launched-to-create-unstoppable-",
-    "title": "Violence in Pakistan over emergency rule in Imran Khan stronghold",
+    "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
     "category": "未分类",
     "events": [
       {
@@ -11601,6 +11636,13 @@
         "event_cluster_id": "20261014-violence-pakistan-emergency-rule-01",
         "headline": "Violence in Pakistan over emergency rule in Imran Khan stronghold",
         "summary": "Protesters in Pakistan’s Khyber Pakhtunkhwa province clashed with police over emergency and governor’s rule.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261218",
+        "event_cluster_id": "20261218-venezuela-s-maduro-seeks-01",
+        "headline": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+        "summary": "The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.",
         "category": "未分类"
       }
     ]
@@ -15849,8 +15891,8 @@
   },
   {
     "thread_id": "thread-pope-leo-needs-no-further-treatment-afte",
-    "title": "Surfer dies in shark attack in eastern Australia",
-    "category": "安全与冲突",
+    "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+    "category": "国际政治",
     "events": [
       {
         "date": "20261022",
@@ -15872,6 +15914,13 @@
         "headline": "Surfer dies in shark attack in eastern Australia",
         "summary": "Police identified the surfer as 22-year-old Phillip Davies.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261218",
+        "event_cluster_id": "20261218-sara-duterte-ousted-philippines-01",
+        "headline": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+        "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+        "category": "国际政治"
       }
     ]
   },
@@ -16528,8 +16577,8 @@
   },
   {
     "thread_id": "thread-halloween-observed-in-thailand-and-austr",
-    "title": "Cyberattacks against Australia’s retailers expand",
-    "category": "安全与冲突",
+    "title": "Former fighter pilot extradited from Australia to face charges in US",
+    "category": "未分类",
     "events": [
       {
         "date": "20261101",
@@ -16544,6 +16593,13 @@
         "headline": "Cyberattacks against Australia’s retailers expand",
         "summary": "At least 14 Australian companies, including Woolworths and Australia Post, have reported cyberattacks.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261218",
+        "event_cluster_id": "20261218-former-fighter-pilot-extradited-01",
+        "headline": "Former fighter pilot extradited from Australia to face charges in US",
+        "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+        "category": "未分类"
       }
     ]
   },
@@ -16682,8 +16738,8 @@
   },
   {
     "thread_id": "thread-republicans-suffer-midterms-defeat-sourc",
-    "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-    "category": "未分类",
+    "title": "Is Cuba next? Trump ramps up pressure on Havana",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261105",
@@ -16733,6 +16789,13 @@
         "headline": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
         "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
         "category": "未分类"
+      },
+      {
+        "date": "20261218",
+        "event_cluster_id": "20261218-cuba-next-trump-ramps-01",
+        "headline": "Is Cuba next? Trump ramps up pressure on Havana",
+        "summary": "pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -16969,8 +17032,8 @@
   },
   {
     "thread_id": "thread-everything-and-everyone-we-love-is-at-st",
-    "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
-    "category": "科技与AI",
+    "title": "Republicans defy Trump and override veto to release Epstein files",
+    "category": "未分类",
     "events": [
       {
         "date": "20261111",
@@ -17069,6 +17132,13 @@
         "headline": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
         "summary": "Argentina s Milei rejects AI regulation at G20, backs Trump s stance",
         "category": "科技与AI"
+      },
+      {
+        "date": "20261218",
+        "event_cluster_id": "20261218-republicans-defy-trump-override-01",
+        "headline": "Republicans defy Trump and override veto to release Epstein files",
+        "summary": "Republican lawmakers have joined Democrats to override Trump s veto of a law forcing the release of more Epstein files.",
+        "category": "未分类"
       }
     ]
   },
