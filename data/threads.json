@@ -2318,7 +2318,7 @@
   },
   {
     "thread_id": "thread-u-s-military-strikes-iran-while-trump-vo",
-    "title": "Canada: Supreme Court largely upholds Quebec secularism bill",
+    "title": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had op",
     "category": "社会与公共政策",
     "events": [
       {
@@ -2396,6 +2396,13 @@
         "event_cluster_id": "20261128-canada-supreme-court-largely-01",
         "headline": "Canada: Supreme Court largely upholds Quebec secularism bill",
         "summary": "Quebec's government passed Bill 21 to ban religious symbols for public servants, arguing it was necessary to protect its secularist society.",
+        "category": "社会与公共政策"
+      },
+      {
+        "date": "20261219",
+        "event_cluster_id": "20261219-black-man-stopped-police-01",
+        "headline": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had op",
+        "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
         "category": "社会与公共政策"
       }
     ]
@@ -3501,7 +3508,7 @@
   },
   {
     "thread_id": "thread-canadian-prime-minister-mark-carney-resp",
-    "title": "Ukraine blames Russia after air alert app sends out false warnings",
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
     "category": "安全与冲突",
     "events": [
       {
@@ -3677,6 +3684,13 @@
         "event_cluster_id": "20261102-ukraine-blames-russia-air-01",
         "headline": "Ukraine blames Russia after air alert app sends out false warnings",
         "summary": "Russian Emergencies Ministry also says its mobile app suffered a massive cyberattack , leading to false information .",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261219",
+        "event_cluster_id": "20261219-ukraine-strikes-russian-bridge-01",
+        "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
         "category": "安全与冲突"
       }
     ]
@@ -4593,8 +4607,8 @@
   },
   {
     "thread_id": "thread-us-and-iran-exchange-airstrikes-in-middl",
-    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-    "category": "科技与AI",
+    "title": "German states back commission to assess possible ban on far-right AfD",
+    "category": "未分类",
     "events": [
       {
         "date": "20260902",
@@ -4749,6 +4763,13 @@
         "headline": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
         "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
         "category": "科技与AI"
+      },
+      {
+        "date": "20261219",
+        "event_cluster_id": "20261219-german-states-back-commission-01",
+        "headline": "German states back commission to assess possible ban on far-right AfD",
+        "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+        "category": "未分类"
       }
     ]
   },
@@ -4985,8 +5006,8 @@
   },
   {
     "thread_id": "thread-u-s-officials-meet-g20-finance-ministers",
-    "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
-    "category": "未分类",
+    "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260902",
@@ -5008,6 +5029,13 @@
         "headline": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
         "summary": "Having been sworn into office on Tuesday, Ulrich Siegmund’s presence in Berlin marks the first time the anti-immigrant Alternative für Deutschland has participated at the meeting to discuss wide-ranging federal policies.",
         "category": "未分类"
+      },
+      {
+        "date": "20261219",
+        "event_cluster_id": "20261219-trump-threatens-pull-us-01",
+        "headline": "Trump threatens to pull US troops in meeting with South Korean leader",
+        "summary": "Trump threatens to pull US troops in meeting with South Korean leader",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -12594,8 +12622,8 @@
   },
   {
     "thread_id": "thread-malaria-outbreak-linked-to-frankfurt-air",
-    "title": "Belgian murderer swaps clothes with daughter to escape prison",
-    "category": "未分类",
+    "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+    "category": "社会与公共政策",
     "events": [
       {
         "date": "20260919",
@@ -12624,6 +12652,13 @@
         "headline": "Belgian murderer swaps clothes with daughter to escape prison",
         "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
         "category": "未分类"
+      },
+      {
+        "date": "20261219",
+        "event_cluster_id": "20261219-mangione-sentenced-35-killing-01",
+        "headline": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+        "summary": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
+        "category": "社会与公共政策"
       }
     ]
   },
@@ -13231,7 +13266,7 @@
   },
   {
     "thread_id": "thread-susan-sarandon-hannah-einbinder-arrested",
-    "title": "Can the UK and EU turn the page on Brexit",
+    "title": "How tricky will it be to scrap the House of Lords",
     "category": "未分类",
     "events": [
       {
@@ -13288,6 +13323,13 @@
         "event_cluster_id": "20261121-uk-eu-turn-page-01",
         "headline": "Can the UK and EU turn the page on Brexit",
         "summary": "A decade after the Brexit vote, the UK and EU have struck deals. But divisions persist.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261219",
+        "event_cluster_id": "20261219-how-tricky-it-scrap-01",
+        "headline": "How tricky will it be to scrap the House of Lords",
+        "summary": "UK PM Andy Burnham s surprise announcement raises rare royal reaction to political question.",
         "category": "未分类"
       }
     ]
@@ -17643,6 +17685,20 @@
         "headline": "UN decries Haiti raids that killed nearly 300 people",
         "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
         "category": "未分类"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-chile-firefighters-forestry-workers-get-",
+    "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+    "category": "社会与公共政策",
+    "events": [
+      {
+        "date": "20261219",
+        "event_cluster_id": "20261219-chile-firefighters-forestry-workers-01",
+        "headline": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+        "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+        "category": "社会与公共政策"
       }
     ]
   }
