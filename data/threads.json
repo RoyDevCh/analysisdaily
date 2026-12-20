@@ -6280,8 +6280,8 @@
   },
   {
     "thread_id": "thread-独立电影与f1意大利大奖赛2026年相关报道概述",
-    "title": "Protesters clash with police over Venezuela’s poor minimum wage",
-    "category": "国际政治",
+    "title": "Police and courts crack down on France’s pre-Christmas protests",
+    "category": "社会与公共政策",
     "events": [
       {
         "date": "20260902",
@@ -6394,6 +6394,13 @@
         "headline": "Protesters clash with police over Venezuela’s poor minimum wage",
         "summary": "Labour organisers shared videos of police violently clashing with protesters near Venezuela’s presidential palace.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261220",
+        "event_cluster_id": "20261220-police-courts-crack-down-01",
+        "headline": "Police and courts crack down on France’s pre-Christmas protests",
+        "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day before Christmas.",
+        "category": "社会与公共政策"
       }
     ]
   },
@@ -16038,8 +16045,8 @@
   },
   {
     "thread_id": "thread-al-jazeera-reports-us-accuses-canada-of-",
-    "title": "India and Pakistan have a new battlefield: Netflix",
-    "category": "国际政治",
+    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+    "category": "未分类",
     "events": [
       {
         "date": "20261022",
@@ -16082,6 +16089,13 @@
         "headline": "India and Pakistan have a new battlefield: Netflix",
         "summary": "Netflix faces pressure from both governments as a Pakistani series becomes the latest flashpoint between the neighbours.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261220",
+        "event_cluster_id": "20261220-sydney-host-william-s-01",
+        "headline": "Sydney to host William's environmental Earthshot Prize in 2027",
+        "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+        "category": "未分类"
       }
     ]
   },
