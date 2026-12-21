@@ -316,7 +316,7 @@
   },
   {
     "thread_id": "thread-apple-maps-renames-lake-ontario-as-lake-",
-    "title": "Apple Maps renames Lake Ontario as 'Lake America' for US users following Trump executive order",
+    "title": "Local New York governments sue Trump over Lake Ontario name change",
     "category": "国际政治",
     "events": [
       {
@@ -366,6 +366,13 @@
         "event_cluster_id": "20260903-apple-maps-renames-lake-01",
         "headline": "Apple Maps renames Lake Ontario as 'Lake America' for US users following Trump executive order",
         "summary": "Apple has renamed Lake Ontario as 'Lake America' for US users of its Maps app following an executive order from President Donald Trump. The lake, located between New York state and the Canadian province of Ontario, was renamed amid Trump's trade dispute with Canada. Apple Maps users outside the US continue to see the original Lake Ontario name. The renaming sparked public reactions in Ontario, New",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261221",
+        "event_cluster_id": "20261221-local-york-governments-sue-01",
+        "headline": "Local New York governments sue Trump over Lake Ontario name change",
+        "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
         "category": "国际政治"
       }
     ]
@@ -3508,7 +3515,7 @@
   },
   {
     "thread_id": "thread-canadian-prime-minister-mark-carney-resp",
-    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
     "category": "安全与冲突",
     "events": [
       {
@@ -3692,6 +3699,13 @@
         "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
         "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261221",
+        "event_cluster_id": "20261221-ukraine-fresh-strikes-crimean-01",
+        "headline": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+        "summary": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -3844,7 +3858,7 @@
   },
   {
     "thread_id": "thread-keir-starmer-announces-departure-from-pa",
-    "title": "Police officer set on fire during Albania protests",
+    "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
     "category": "国际政治",
     "events": [
       {
@@ -3950,6 +3964,13 @@
         "event_cluster_id": "20261129-police-officer-set-fire-01",
         "headline": "Police officer set on fire during Albania protests",
         "summary": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261221",
+        "event_cluster_id": "20261221-jerusalem-daily-israeli-protests-01",
+        "headline": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+        "summary": "Clashing with the police in Tel Aviv on Saturday during a protest by right-wing activists against Israel’s new government.",
         "category": "国际政治"
       }
     ]
@@ -4061,7 +4082,7 @@
   },
   {
     "thread_id": "thread-various-impacts-of-us-immigration-and-fo",
-    "title": "Netanyahu calls for new rally against government after days of violent protests",
+    "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
     "category": "国际政治",
     "events": [
       {
@@ -4104,6 +4125,13 @@
         "event_cluster_id": "20261218-netanyahu-calls-rally-against-01",
         "headline": "Netanyahu calls for new rally against government after days of violent protests",
         "summary": "The former prime minister also condemned violence by his supporters, saying it could undermine “the just struggle to topple the government of fraud and surrender.”",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261221",
+        "event_cluster_id": "20261221-israeli-pm-eisenkot-condemns-01",
+        "headline": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+        "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in.",
         "category": "国际政治"
       }
     ]
@@ -8513,8 +8541,8 @@
   },
   {
     "thread_id": "thread-trump-posts-ai-generated-videos-of-milit",
-    "title": "White House replaces cyber security chief after tech outages",
-    "category": "未分类",
+    "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260904",
@@ -8557,6 +8585,13 @@
         "headline": "White House replaces cyber security chief after tech outages",
         "summary": "Sean Cairncross is leaving his role as national cyber director after a chaotic week of tech outages. Kirsten Davies, the Pentagon's chief information officer, will assume the position in an acting capacity.",
         "category": "未分类"
+      },
+      {
+        "date": "20261221",
+        "event_cluster_id": "20261221-australia-s-home-affairs-01",
+        "headline": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+        "summary": "The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was “responding to a cyber incident affecting a limited number of non-core online services”.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -11033,8 +11068,8 @@
   },
   {
     "thread_id": "thread-china-cargo-ship-fire-kills-at-least-25",
-    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-    "category": "安全与冲突",
+    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260911",
@@ -11084,6 +11119,13 @@
         "headline": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
         "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261221",
+        "event_cluster_id": "20261221-thousands-gather-israel-s-01",
+        "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+        "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+        "category": "国际政治"
       }
     ]
   },
@@ -12461,8 +12503,8 @@
   },
   {
     "thread_id": "thread-a-new-report-from-the-government-account",
-    "title": "Thanksgiving storms leave nearly a million without power across the US",
-    "category": "气候与环境",
+    "title": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
+    "category": "科技与AI",
     "events": [
       {
         "date": "20260918",
@@ -12526,6 +12568,13 @@
         "headline": "Thanksgiving storms leave nearly a million without power across the US",
         "summary": "Severe weather across the US causes outages and flight delays as families and friends gather for the annual holiday.",
         "category": "气候与环境"
+      },
+      {
+        "date": "20261221",
+        "event_cluster_id": "20261221-us-senate-passes-chip-01",
+        "headline": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
+        "summary": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
+        "category": "科技与AI"
       }
     ]
   },
@@ -14736,8 +14785,8 @@
   },
   {
     "thread_id": "thread-is-the-cjp-changing-india-s-political-la",
-    "title": "India’s Modi faces Sikh protesters at Toronto rally",
-    "category": "未分类",
+    "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+    "category": "国际政治",
     "events": [
       {
         "date": "20261004",
@@ -14766,6 +14815,13 @@
         "headline": "India’s Modi faces Sikh protesters at Toronto rally",
         "summary": "Sikh separatist activists were heckled as they tried to protest Indian PM Narendra Modi at his rally in Toronto, Canada.",
         "category": "未分类"
+      },
+      {
+        "date": "20261221",
+        "event_cluster_id": "20261221-lebanon-s-pm-reacts-01",
+        "headline": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+        "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
+        "category": "国际政治"
       }
     ]
   },
@@ -17025,8 +17081,8 @@
   },
   {
     "thread_id": "thread-bulgaria-highway-pileup-kills-12-dozens-",
-    "title": "NFL Week 12 Thanksgiving Eve Best Player Props—Rams Vs. Packers",
-    "category": "未分类",
+    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261111",
@@ -17041,6 +17097,13 @@
         "headline": "NFL Week 12 Thanksgiving Eve Best Player Props—Rams Vs. Packers",
         "summary": "Check out two receiving yards props that are the most appealing player props for the NFL Week 12 Thanksgiving Eve matchup between the Rams and the Packers.",
         "category": "未分类"
+      },
+      {
+        "date": "20261221",
+        "event_cluster_id": "20261221-pope-welcomes-christmas-initiatives-01",
+        "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+        "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+        "category": "安全与冲突"
       }
     ]
   },
