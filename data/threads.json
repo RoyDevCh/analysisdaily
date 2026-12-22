@@ -3515,7 +3515,7 @@
   },
   {
     "thread_id": "thread-canadian-prime-minister-mark-carney-resp",
-    "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+    "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
     "category": "安全与冲突",
     "events": [
       {
@@ -3705,6 +3705,13 @@
         "event_cluster_id": "20261221-ukraine-fresh-strikes-crimean-01",
         "headline": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
         "summary": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261222",
+        "event_cluster_id": "20261222-ukraine-strikes-putin-s-01",
+        "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+        "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
         "category": "安全与冲突"
       }
     ]
@@ -10746,7 +10753,7 @@
   },
   {
     "thread_id": "thread-california-bets-on-a-non-ultra-processed",
-    "title": "Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways",
+    "title": "UN Security Council recommends Catherine Pollard as interim chief",
     "category": "未分类",
     "events": [
       {
@@ -10803,6 +10810,13 @@
         "event_cluster_id": "20261129-princess-catherine-s-cancer-01",
         "headline": "Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways",
         "summary": "Catherine, Princess of Wales, touring a hospital wing in Bordon, England, in November.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261222",
+        "event_cluster_id": "20261222-un-security-council-recommends-01",
+        "headline": "UN Security Council recommends Catherine Pollard as interim chief",
+        "summary": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
         "category": "未分类"
       }
     ]
@@ -12832,7 +12846,7 @@
   },
   {
     "thread_id": "thread-german-chancellor-merz-vows-to-stay-afte",
-    "title": "Ecuadorian fishermen sue Trump administration over drone strike",
+    "title": "Iraq condemns drone strike amid suspicion of assassination",
     "category": "安全与冲突",
     "events": [
       {
@@ -12868,6 +12882,13 @@
         "event_cluster_id": "20261118-ecuadorian-fishermen-sue-trump-01",
         "headline": "Ecuadorian fishermen sue Trump administration over drone strike",
         "summary": "Crew say their boat was attacked by drones launched from US-operated vessel as part of manifestly unlawful campaign.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261222",
+        "event_cluster_id": "20261222-iraq-condemns-drone-strike-01",
+        "headline": "Iraq condemns drone strike amid suspicion of assassination",
+        "summary": "Iraqi authorities launched an investigation Monday after three Iranians were said to have been killed in a drone strike on a southern highway connecting Baghdad and Basra, Reuters reported.",
         "category": "安全与冲突"
       }
     ]
@@ -14309,7 +14330,7 @@
   },
   {
     "thread_id": "thread-passengers-tell-of-nightmare-onboard-div",
-    "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
+    "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
     "category": "安全与冲突",
     "events": [
       {
@@ -14387,6 +14408,13 @@
         "event_cluster_id": "20261127-two-italians-killed-strike-01",
         "headline": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
         "summary": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261222",
+        "event_cluster_id": "20261222-iran-war-live-irgc-01",
+        "headline": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+        "summary": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
         "category": "安全与冲突"
       }
     ]
@@ -16500,8 +16528,8 @@
   },
   {
     "thread_id": "thread-deflections-abdul-el-sayed-responds-to-t",
-    "title": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
-    "category": "安全与冲突",
+    "title": "What We Know About Sam Altman’s California Compound Upgrades—Sparking Doomsday Prep Speculation",
+    "category": "未分类",
     "events": [
       {
         "date": "20261027",
@@ -16516,6 +16544,13 @@
         "headline": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
         "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261222",
+        "event_cluster_id": "20261222-what-we-know-about-01",
+        "headline": "What We Know About Sam Altman’s California Compound Upgrades—Sparking Doomsday Prep Speculation",
+        "summary": "New tests reveal the towering 500-foot trash geyser in California blasted toxic lead into the sky, leaving nearby families stuck in hotels ahead of Christmas.",
+        "category": "未分类"
       }
     ]
   },
@@ -17354,7 +17389,7 @@
   },
   {
     "thread_id": "thread-faa-grounds-all-fights-across-the-us-ove",
-    "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+    "title": "Four people killed in drone attack on Iraq highway",
     "category": "安全与冲突",
     "events": [
       {
@@ -17383,6 +17418,13 @@
         "event_cluster_id": "20261212-scene-kyiv-car-bomb-01",
         "headline": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
         "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261222",
+        "event_cluster_id": "20261222-four-people-killed-drone-01",
+        "headline": "Four people killed in drone attack on Iraq highway",
+        "summary": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
         "category": "安全与冲突"
       }
     ]
