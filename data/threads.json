@@ -120,7 +120,7 @@
   },
   {
     "thread_id": "thread-germany-says-russia-preparing-hybrid-att",
-    "title": "Libyan Forces Threaten Retaliation Over Ukraine’s Attack on Russian Ships",
+    "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
     "category": "安全与冲突",
     "events": [
       {
@@ -212,6 +212,13 @@
         "event_cluster_id": "20261126-libyan-forces-threaten-retaliation-01",
         "headline": "Libyan Forces Threaten Retaliation Over Ukraine’s Attack on Russian Ships",
         "summary": "A satellite image showing a capsized Russian corvette off Benghazi, Libya, on Sunday.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261223",
+        "event_cluster_id": "20261223-u-s-chips-powered-01",
+        "headline": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+        "summary": "An Nvidia Jetson Orin module that was used in a Russian A.I.-powered drone in Ukraine.",
         "category": "安全与冲突"
       }
     ]
@@ -9108,8 +9115,8 @@
   },
   {
     "thread_id": "thread-oxford-museum-to-repatriate-colonial-era",
-    "title": "A brutal assault reignites fears over women's safety in India",
-    "category": "未分类",
+    "title": "India bans foreigners from joining anti-government protests",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260906",
@@ -9138,6 +9145,13 @@
         "headline": "A brutal assault reignites fears over women's safety in India",
         "summary": "A string of sexual assault cases has revived questions about women's safety in India, fuelling fear, protests and demands for action.",
         "category": "未分类"
+      },
+      {
+        "date": "20261223",
+        "event_cluster_id": "20261223-india-bans-foreigners-joining-01",
+        "headline": "India bans foreigners from joining anti-government protests",
+        "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+        "category": "国际政治"
       }
     ]
   },
@@ -9612,8 +9626,8 @@
   },
   {
     "thread_id": "thread-how-725-game-show-winnings-kick-started-",
-    "title": "Spain and Morocco under-17 stars target World Cup 2030",
-    "category": "未分类",
+    "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+    "category": "社会与公共政策",
     "events": [
       {
         "date": "20260908",
@@ -9726,6 +9740,13 @@
         "headline": "Spain and Morocco under-17 stars target World Cup 2030",
         "summary": "Spain and Morocco are two of the co-hosts of the next 2030 World Cup, and they faced off at the under-17 World Cup.",
         "category": "未分类"
+      },
+      {
+        "date": "20261223",
+        "event_cluster_id": "20261223-spain-s-supreme-court-01",
+        "headline": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+        "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+        "category": "社会与公共政策"
       }
     ]
   },
@@ -11082,7 +11103,7 @@
   },
   {
     "thread_id": "thread-china-cargo-ship-fire-kills-at-least-25",
-    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "title": "Anti-Eisenkot government protests in Israel",
     "category": "国际政治",
     "events": [
       {
@@ -11139,6 +11160,20 @@
         "event_cluster_id": "20261221-thousands-gather-israel-s-01",
         "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
         "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261223",
+        "event_cluster_id": "20261223-trump-meets-israel-s-01",
+        "headline": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+        "summary": "US president says there is no immediate plan for military action on Iran after meeting Israel s new prime minister.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261223",
+        "event_cluster_id": "20261223-anti-eisenkot-government-protests-01",
+        "headline": "Anti-Eisenkot government protests in Israel",
+        "summary": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
         "category": "国际政治"
       }
     ]
@@ -14078,7 +14113,7 @@
   },
   {
     "thread_id": "thread-protesters-have-set-up-tent-encampments-",
-    "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+    "title": "Are Hezbollah protests an existential fight",
     "category": "未分类",
     "events": [
       {
@@ -14135,6 +14170,13 @@
         "event_cluster_id": "20261206-grenade-injures-lebanese-security-01",
         "headline": "Grenade injures Lebanese security forces during Hezbollah protests",
         "summary": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261223",
+        "event_cluster_id": "20261223-hezbollah-protests-existential-fight-01",
+        "headline": "Are Hezbollah protests an existential fight",
+        "summary": "“Hezbollah has made it existential”.",
         "category": "未分类"
       }
     ]
@@ -14330,7 +14372,7 @@
   },
   {
     "thread_id": "thread-passengers-tell-of-nightmare-onboard-div",
-    "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+    "title": "Iran blames US for deadly drone strike in Iraq",
     "category": "安全与冲突",
     "events": [
       {
@@ -14415,6 +14457,13 @@
         "event_cluster_id": "20261222-iran-war-live-irgc-01",
         "headline": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
         "summary": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261223",
+        "event_cluster_id": "20261223-iran-blames-us-deadly-01",
+        "headline": "Iran blames US for deadly drone strike in Iraq",
+        "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
         "category": "安全与冲突"
       }
     ]
@@ -15051,7 +15100,7 @@
   },
   {
     "thread_id": "thread-bold-and-inventive-canadian-poet-anne-ca",
-    "title": "Lock of former US President George Washington's hair sells for $4,000",
+    "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
     "category": "国际政治",
     "events": [
       {
@@ -15150,6 +15199,13 @@
         "event_cluster_id": "20261122-lock-former-us-president-01",
         "headline": "Lock of former US President George Washington's hair sells for $4,000",
         "summary": "The hair was given as a sign of friendship shortly before Washington's death in 1799, according to a descendent of its former owner.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261223",
+        "event_cluster_id": "20261223-mexico-s-president-condemns-01",
+        "headline": "Mexico’s president condemns death of another Mexican in US ICE custody",
+        "summary": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
         "category": "国际政治"
       }
     ]
@@ -17818,6 +17874,20 @@
         "headline": "Chile firefighters, forestry workers get long jail terms for fatal arson",
         "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
         "category": "社会与公共政策"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-how-disney-springs-boathouse-became-amer",
+    "title": "How Disney Springs’ Boathouse Became America’s No. 1 Independent Restaurant",
+    "category": "经济与市场",
+    "events": [
+      {
+        "date": "20261223",
+        "event_cluster_id": "20261223-how-disney-springs-boathouse-01",
+        "headline": "How Disney Springs’ Boathouse Became America’s No. 1 Independent Restaurant",
+        "summary": "In an exclusive interview, Steven Schussler reveals how The Boathouse at Disney Springs became America’s No.",
+        "category": "经济与市场"
       }
     ]
   }
