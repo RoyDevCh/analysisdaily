@@ -3522,7 +3522,7 @@
   },
   {
     "thread_id": "thread-canadian-prime-minister-mark-carney-resp",
-    "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+    "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
     "category": "安全与冲突",
     "events": [
       {
@@ -3719,6 +3719,13 @@
         "event_cluster_id": "20261222-ukraine-strikes-putin-s-01",
         "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
         "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261224",
+        "event_cluster_id": "20261224-spacex-it-slowed-starlink-01",
+        "headline": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+        "summary": "Elon Musk s company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
         "category": "安全与冲突"
       }
     ]
@@ -4201,8 +4208,8 @@
   },
   {
     "thread_id": "thread-unrelated-reports-on-tiger-woods-and-bmw",
-    "title": "Internet-famous monkey Punch dies aged one",
-    "category": "未分类",
+    "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+    "category": "文化体育",
     "events": [
       {
         "date": "20260902",
@@ -4308,6 +4315,13 @@
         "headline": "Internet-famous monkey Punch dies aged one",
         "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
         "category": "未分类"
+      },
+      {
+        "date": "20261224",
+        "event_cluster_id": "20261224-clint-eastwood-hollywood-star-01",
+        "headline": "Clint Eastwood, Hollywood star and director, dies at 96",
+        "summary": "He died peacefully of natural causes.",
+        "category": "文化体育"
       }
     ]
   },
@@ -10669,8 +10683,8 @@
   },
   {
     "thread_id": "thread-trump-gave-45-000-cash-gifts-to-natalie-",
-    "title": "Can Trump really pay $5,000 to every American adult",
-    "category": "国际政治",
+    "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+    "category": "未分类",
     "events": [
       {
         "date": "20260910",
@@ -10685,6 +10699,13 @@
         "headline": "Can Trump really pay $5,000 to every American adult",
         "summary": "Analysts question if the US president's election year offer is workable, legal or affordable.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261224",
+        "event_cluster_id": "20261224-taliban-give-u-s-01",
+        "headline": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+        "summary": "Mahmood Habibi, the Afghan American dual citizen who worked as the head of civil aviation for the American-backed Afghan government and went missing in Afghanistan in 2022, was positively confirmed dead by a DNA test conducted by U.S.",
+        "category": "未分类"
       }
     ]
   },
@@ -11992,7 +12013,7 @@
   },
   {
     "thread_id": "thread-alexander-zverev-vs-ben-shelton-us-open-",
-    "title": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
+    "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
     "category": "安全与冲突",
     "events": [
       {
@@ -12049,6 +12070,13 @@
         "event_cluster_id": "20261203-shchedryk-echoes-through-kyiv-01",
         "headline": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
         "summary": "Russian attacks killed at least 10 in Kyiv, damaging the capital s National Opera House and German Embassy.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261224",
+        "event_cluster_id": "20261224-russian-strikes-kill-least-01",
+        "headline": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+        "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
         "category": "安全与冲突"
       }
     ]
@@ -14113,8 +14141,8 @@
   },
   {
     "thread_id": "thread-protesters-have-set-up-tent-encampments-",
-    "title": "Are Hezbollah protests an existential fight",
-    "category": "未分类",
+    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260929",
@@ -14178,6 +14206,13 @@
         "headline": "Are Hezbollah protests an existential fight",
         "summary": "“Hezbollah has made it existential”.",
         "category": "未分类"
+      },
+      {
+        "date": "20261224",
+        "event_cluster_id": "20261224-protests-bring-beirut-near-01",
+        "headline": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+        "summary": "A Hezbollah supporter waving a flag bearing a portrait of the group’s slain former leader, Hassan Nasrallah, as people blocked roads in Beirut on Wednesday.",
+        "category": "国际政治"
       }
     ]
   },
@@ -16584,8 +16619,8 @@
   },
   {
     "thread_id": "thread-deflections-abdul-el-sayed-responds-to-t",
-    "title": "What We Know About Sam Altman’s California Compound Upgrades—Sparking Doomsday Prep Speculation",
-    "category": "未分类",
+    "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261027",
@@ -16607,6 +16642,13 @@
         "headline": "What We Know About Sam Altman’s California Compound Upgrades—Sparking Doomsday Prep Speculation",
         "summary": "New tests reveal the towering 500-foot trash geyser in California blasted toxic lead into the sky, leaving nearby families stuck in hotels ahead of Christmas.",
         "category": "未分类"
+      },
+      {
+        "date": "20261224",
+        "event_cluster_id": "20261224-russia-refuses-compromise-ahead-01",
+        "headline": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+        "summary": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -16941,7 +16983,7 @@
   },
   {
     "thread_id": "thread-republicans-suffer-midterms-defeat-sourc",
-    "title": "Is Cuba next? Trump ramps up pressure on Havana",
+    "title": "Is Trump planning to invade Cuba? What we know",
     "category": "安全与冲突",
     "events": [
       {
@@ -16998,6 +17040,13 @@
         "event_cluster_id": "20261218-cuba-next-trump-ramps-01",
         "headline": "Is Cuba next? Trump ramps up pressure on Havana",
         "summary": "pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261224",
+        "event_cluster_id": "20261224-trump-planning-invade-cuba-01",
+        "headline": "Is Trump planning to invade Cuba? What we know",
+        "summary": "Oscar Perez-Oliva Fraga, right, walks past an image of Fidel Castro in Havana earlier this year.",
         "category": "安全与冲突"
       }
     ]
@@ -17172,8 +17221,8 @@
   },
   {
     "thread_id": "thread-bulgaria-highway-pileup-kills-12-dozens-",
-    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-    "category": "安全与冲突",
+    "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+    "category": "经济与市场",
     "events": [
       {
         "date": "20261111",
@@ -17195,6 +17244,20 @@
         "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
         "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261224",
+        "event_cluster_id": "20261224-russian-attacks-ukraine-kill-01",
+        "headline": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+        "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was scheduled to take effect.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261224",
+        "event_cluster_id": "20261224-did-your-holiday-flight-01",
+        "headline": "Did your holiday flight get delayed or canceled? Here's what to do first",
+        "summary": "Thousands of flights delayed or canceled two days before Christmas.",
+        "category": "经济与市场"
       }
     ]
   },
@@ -17888,6 +17951,76 @@
         "headline": "How Disney Springs’ Boathouse Became America’s No. 1 Independent Restaurant",
         "summary": "In an exclusive interview, Steven Schussler reveals how The Boathouse at Disney Springs became America’s No.",
         "category": "经济与市场"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-uk-renews-calls-for-release-of-jimmy-lai",
+    "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+    "category": "安全与冲突",
+    "events": [
+      {
+        "date": "20261224",
+        "event_cluster_id": "20261224-uk-renews-calls-release-01",
+        "headline": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+        "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+        "category": "安全与冲突"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-outcry-as-mexican-vampire-author-charged",
+    "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+    "category": "国际政治",
+    "events": [
+      {
+        "date": "20261224",
+        "event_cluster_id": "20261224-outcry-mexican-vampire-author-01",
+        "headline": "Outcry as Mexican vampire author charged with inciting real-life murder",
+        "summary": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year.",
+        "category": "国际政治"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-us-and-china-extend-trade-truce-by-6-mon",
+    "title": "US and China extend trade truce by 6 months, Trump administration says",
+    "category": "经济与市场",
+    "events": [
+      {
+        "date": "20261224",
+        "event_cluster_id": "20261224-us-china-extend-trade-01",
+        "headline": "US and China extend trade truce by 6 months, Trump administration says",
+        "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+        "category": "经济与市场"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-record-el-nino-unleashes-deadly-south-am",
+    "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+    "category": "气候与环境",
+    "events": [
+      {
+        "date": "20261224",
+        "event_cluster_id": "20261224-record-el-nino-unleashes-01",
+        "headline": "Record El Nino unleashes deadly South American floods ahead of holidays",
+        "summary": "In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz.",
+        "category": "气候与环境"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-catherine-pollard-becomes-first-woman-to",
+    "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+    "category": "未分类",
+    "events": [
+      {
+        "date": "20261224",
+        "event_cluster_id": "20261224-catherine-pollard-becomes-first-01",
+        "headline": "Catherine Pollard becomes first woman to lead UN on interim basis",
+        "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+        "category": "未分类"
       }
     ]
   }
