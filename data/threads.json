@@ -36,7 +36,7 @@
   },
   {
     "thread_id": "thread-nearly-200-nations-agree-to-phase-down-c",
-    "title": "Krakow mass shooting suspect has died in hospital, police in Poland say",
+    "title": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
     "category": "未分类",
     "events": [
       {
@@ -114,6 +114,13 @@
         "event_cluster_id": "20261110-krakow-mass-shooting-suspect-01",
         "headline": "Krakow mass shooting suspect has died in hospital, police in Poland say",
         "summary": "The alleged gunman who killed six people in a shooting spree in the Polish city of Krakow has died of injuries sustained in a shootout with police, authorities say.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261225",
+        "event_cluster_id": "20261225-singapore-bus-driver-shot-01",
+        "headline": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+        "summary": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his employer’s empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45 vehicles, authorities say.",
         "category": "未分类"
       }
     ]
@@ -4103,7 +4110,7 @@
   },
   {
     "thread_id": "thread-various-impacts-of-us-immigration-and-fo",
-    "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+    "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
     "category": "国际政治",
     "events": [
       {
@@ -4153,6 +4160,13 @@
         "event_cluster_id": "20261221-israeli-pm-eisenkot-condemns-01",
         "headline": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
         "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261225",
+        "event_cluster_id": "20261225-hezbollah-pauses-protests-christmas-01",
+        "headline": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+        "summary": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
         "category": "国际政治"
       }
     ]
@@ -13819,8 +13833,8 @@
   },
   {
     "thread_id": "thread-deadly-strike-hits-market-in-yemen-s-tai",
-    "title": "US Army plans emergency detonation of lead azide in Iowa despite court stay",
-    "category": "安全与冲突",
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "category": "未分类",
     "events": [
       {
         "date": "20260928",
@@ -13856,6 +13870,13 @@
         "headline": "US Army plans emergency detonation of lead azide in Iowa despite court stay",
         "summary": "The US Army intends to detonate approximately four tonnes of lead azide at its Iowa ammunition plant using emergency powers. A court had previously ordered a stay on the detonation. The Army states swift action is necessary to protect personnel and nearby communities. Al Jazeera reports the plan involves lead azide specifically, while BBC describes the material as unstable explosives. Both sources",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261225",
+        "event_cluster_id": "20261225-sale-meta-smart-glasses-01",
+        "headline": "Sale of Meta smart glasses banned in Netherlands",
+        "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.",
+        "category": "未分类"
       }
     ]
   },
@@ -14589,7 +14610,7 @@
   },
   {
     "thread_id": "thread-what-a-pearly-king-taught-me-about-cockn",
-    "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+    "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
     "category": "国际政治",
     "events": [
       {
@@ -14681,6 +14702,13 @@
         "event_cluster_id": "20261212-us-senate-passes-bill-01",
         "headline": "US Senate passes bill to avert government shutdown, sending it to Trump",
         "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261225",
+        "event_cluster_id": "20261225-trump-rubio-talks-cuba-01",
+        "headline": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+        "summary": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
         "category": "国际政治"
       }
     ]
@@ -15135,8 +15163,8 @@
   },
   {
     "thread_id": "thread-bold-and-inventive-canadian-poet-anne-ca",
-    "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
-    "category": "国际政治",
+    "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+    "category": "未分类",
     "events": [
       {
         "date": "20261009",
@@ -15242,6 +15270,13 @@
         "headline": "Mexico’s president condemns death of another Mexican in US ICE custody",
         "summary": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261225",
+        "event_cluster_id": "20261225-why-sheikh-hasina-s-01",
+        "headline": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+        "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+        "category": "未分类"
       }
     ]
   },
@@ -16619,7 +16654,7 @@
   },
   {
     "thread_id": "thread-deflections-abdul-el-sayed-responds-to-t",
-    "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
     "category": "安全与冲突",
     "events": [
       {
@@ -16648,6 +16683,20 @@
         "event_cluster_id": "20261224-russia-refuses-compromise-ahead-01",
         "headline": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
         "summary": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261225",
+        "event_cluster_id": "20261225-holiday-travel-faces-major-01",
+        "headline": "And, temporary ceasefire begins in Ukraine, Russia",
+        "summary": "And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261225",
+        "event_cluster_id": "20261225-russia-ukraine-accuse-each-01",
+        "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+        "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire.",
         "category": "安全与冲突"
       }
     ]
@@ -17676,8 +17725,8 @@
   },
   {
     "thread_id": "thread-pakistani-astronaut-launches-into-space-",
-    "title": "As US, China deploy weapons into orbit, is a space war on the horizon",
-    "category": "安全与冲突",
+    "title": "A Christmas message from the International Space Station",
+    "category": "未分类",
     "events": [
       {
         "date": "20261125",
@@ -17692,6 +17741,13 @@
         "headline": "As US, China deploy weapons into orbit, is a space war on the horizon",
         "summary": "The US, China and Russia move to weaponise space, prompting concerns about future global security.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261225",
+        "event_cluster_id": "20261225-christmas-message-international-space-01",
+        "headline": "A Christmas message from the International Space Station",
+        "summary": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
+        "category": "未分类"
       }
     ]
   },
@@ -17774,8 +17830,8 @@
   },
   {
     "thread_id": "thread-nvidia-ceo-apologises-for-affair-amid-ch",
-    "title": "Where Is Jensen Huang’s Leather Jacket",
-    "category": "未分类",
+    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261203",
@@ -17790,6 +17846,13 @@
         "headline": "Where Is Jensen Huang’s Leather Jacket",
         "summary": "Jensen Huang after testifying at the Senate Banking Committee hearing on Capitol Hill on Thursday.",
         "category": "未分类"
+      },
+      {
+        "date": "20261225",
+        "event_cluster_id": "20261225-least-19-people-killed-01",
+        "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+        "summary": "Relatives identifying a victim’s body after a suicide bombing at a funeral in the Khyber Pakhtunkhwa province of Pakistan on Thursday.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -18020,6 +18083,20 @@
         "event_cluster_id": "20261224-catherine-pollard-becomes-first-01",
         "headline": "Catherine Pollard becomes first woman to lead UN on interim basis",
         "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+        "category": "未分类"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-cédric-doumbé-knocked-out-jake-paul-at-2",
+    "title": "Cédric Doumbé knocked out Jake Paul at 2:59 of Round 6 in Dubai, Paul's second straight sixth-round KO loss.",
+    "category": "未分类",
+    "events": [
+      {
+        "date": "20261225",
+        "event_cluster_id": "20261225-jake-paul-knocked-out-01",
+        "headline": "Cédric Doumbé knocked out Jake Paul at 2:59 of Round 6 in Dubai, Paul's second straight sixth-round KO loss.",
+        "summary": "Cédric Doumbé knocked out Jake Paul at 2:59 of Round 6 in Dubai, Paul's second straight sixth-round KO loss.",
         "category": "未分类"
       }
     ]
