@@ -1198,7 +1198,7 @@
   },
   {
     "thread_id": "thread-experts-this-is-the-best-cash-back-card-",
-    "title": "Stampede at Nigeria Christmas charity event kills 19",
+    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
     "category": "未分类",
     "events": [
       {
@@ -1254,6 +1254,13 @@
         "date": "20261226",
         "event_cluster_id": "20261226-stampede-nigeria-christmas-charity-01",
         "headline": "Stampede at Nigeria Christmas charity event kills 19",
+        "summary": "A still image made from a video posted on social media showing people at the site of a deadly stampede where residents had gathered for an expected food drive in Calabar, Nigeria.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261227",
+        "event_cluster_id": "20261227-crowd-crush-kills-21-01",
+        "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
         "summary": "A still image made from a video posted on social media showing people at the site of a deadly stampede where residents had gathered for an expected food drive in Calabar, Nigeria.",
         "category": "未分类"
       }
@@ -3165,8 +3172,8 @@
   },
   {
     "thread_id": "thread-germany-attributes-leipzig-airport-drone",
-    "title": "Denmark expels Russian diplomat over alleged plot to kill Ukrainian rapper",
-    "category": "未分类",
+    "title": "North Korea's Kim opens ski resort in tourism drive",
+    "category": "国际政治",
     "events": [
       {
         "date": "20260902",
@@ -3251,6 +3258,13 @@
         "headline": "Denmark expels Russian diplomat over alleged plot to kill Ukrainian rapper",
         "summary": "Copenhagen accuses Moscow of planning assassination with banned local gang; Russia says no evidence for allegation.",
         "category": "未分类"
+      },
+      {
+        "date": "20261227",
+        "event_cluster_id": "20261227-north-korea-s-kim-01",
+        "headline": "North Korea's Kim opens ski resort in tourism drive",
+        "summary": "Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.",
+        "category": "国际政治"
       }
     ]
   },
@@ -4642,7 +4656,7 @@
   },
   {
     "thread_id": "thread-oil-market-developments-and-aviation-imp",
-    "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+    "title": "Poland and Finland report new Russian military airspace violations",
     "category": "安全与冲突",
     "events": [
       {
@@ -4685,6 +4699,13 @@
         "event_cluster_id": "20261226-nato-bolster-defences-suspected-01",
         "headline": "Nato to bolster defences after suspected Russian missile shot down over Finland",
         "summary": "“While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary general, said on Friday.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261227",
+        "event_cluster_id": "20261227-poland-finland-russian-military-01",
+        "headline": "Poland and Finland report new Russian military airspace violations",
+        "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
         "category": "安全与冲突"
       }
     ]
@@ -7659,7 +7680,7 @@
   },
   {
     "thread_id": "thread-india-rejects-hague-arbitration-ruling-o",
-    "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+    "title": "Why are tensions high between the US and Cuba right now",
     "category": "安全与冲突",
     "events": [
       {
@@ -7800,6 +7821,13 @@
         "event_cluster_id": "20261226-caribbean-nation-downgrades-diplomatic-01",
         "headline": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
         "summary": "Trinidad and Tobago is withdrawing its diplomatic personnel from Cuba and immediately downgrading relations with Havana as tensions mount over the prospect of a U.S.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261227",
+        "event_cluster_id": "20261227-why-tensions-high-between-01",
+        "headline": "Why are tensions high between the US and Cuba right now",
+        "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
         "category": "安全与冲突"
       }
     ]
@@ -11159,7 +11187,7 @@
   },
   {
     "thread_id": "thread-china-cargo-ship-fire-kills-at-least-25",
-    "title": "Anti-Eisenkot government protests in Israel",
+    "title": "Clashes erupt at anti-government protests in Israel",
     "category": "国际政治",
     "events": [
       {
@@ -11231,13 +11259,20 @@
         "headline": "Anti-Eisenkot government protests in Israel",
         "summary": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261227",
+        "event_cluster_id": "20261227-clashes-erupt-anti-government-01",
+        "headline": "Clashes erupt at anti-government protests in Israel",
+        "summary": "Demonstrators blocking a highway last Saturday during a protest against Prime Minister Gadi Eisenkot’s government in Tel Aviv.",
+        "category": "国际政治"
       }
     ]
   },
   {
     "thread_id": "thread-man-jailed-after-threatening-to-kill-son",
-    "title": "‘Madden’ Rotten Tomatoes Critics Sack Nicolas Cage’s John Madden Biopic",
-    "category": "未分类",
+    "title": "Al Jazeera network banned from operating in Pakistan",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260911",
@@ -11280,6 +11315,13 @@
         "headline": "‘Madden’ Rotten Tomatoes Critics Sack Nicolas Cage’s John Madden Biopic",
         "summary": "The John Madden biopic \"Madden,\" starring Nicolas Cage in the title role and Christian Bale as Al Davis, is getting benched by Rotten Tomatoes critics.",
         "category": "未分类"
+      },
+      {
+        "date": "20261227",
+        "event_cluster_id": "20261227-al-jazeera-network-banned-01",
+        "headline": "Al Jazeera network banned from operating in Pakistan",
+        "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -12048,7 +12090,7 @@
   },
   {
     "thread_id": "thread-alexander-zverev-vs-ben-shelton-us-open-",
-    "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+    "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
     "category": "安全与冲突",
     "events": [
       {
@@ -12112,6 +12154,13 @@
         "event_cluster_id": "20261224-russian-strikes-kill-least-01",
         "headline": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
         "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261227",
+        "event_cluster_id": "20261227-kyiv-hit-missiles-shortly-01",
+        "headline": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+        "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting.",
         "category": "安全与冲突"
       }
     ]
@@ -14183,8 +14232,8 @@
   },
   {
     "thread_id": "thread-protesters-have-set-up-tent-encampments-",
-    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-    "category": "国际政治",
+    "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260929",
@@ -14255,6 +14304,13 @@
         "headline": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
         "summary": "A Hezbollah supporter waving a flag bearing a portrait of the group’s slain former leader, Hassan Nasrallah, as people blocked roads in Beirut on Wednesday.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261227",
+        "event_cluster_id": "20261227-israel-targets-senior-hezbollah-01",
+        "headline": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
+        "summary": "The Israel Defense Forces said in a statement the target was Bilal Abu Issa, whom it identified as Hezbollah’s military chief of staff.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -14946,7 +15002,7 @@
   },
   {
     "thread_id": "thread-is-the-cjp-changing-india-s-political-la",
-    "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+    "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
     "category": "国际政治",
     "events": [
       {
@@ -14982,6 +15038,13 @@
         "event_cluster_id": "20261221-lebanon-s-pm-reacts-01",
         "headline": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
         "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261227",
+        "event_cluster_id": "20261227-iraq-deploys-forces-kataib-01",
+        "headline": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+        "summary": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
         "category": "国际政治"
       }
     ]
@@ -16276,8 +16339,8 @@
   },
   {
     "thread_id": "thread-al-jazeera-reports-us-accuses-canada-of-",
-    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-    "category": "未分类",
+    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261022",
@@ -16327,6 +16390,13 @@
         "headline": "Sydney to host William's environmental Earthshot Prize in 2027",
         "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
         "category": "未分类"
+      },
+      {
+        "date": "20261227",
+        "event_cluster_id": "20261227-boko-haram-kills-56-01",
+        "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+        "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -17907,7 +17977,7 @@
   },
   {
     "thread_id": "thread-indonesian-police-report-at-least-62-peo",
-    "title": "How deadly riots in Indonesia's Papua region unfolded",
+    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
     "category": "未分类",
     "events": [
       {
@@ -17922,6 +17992,13 @@
         "event_cluster_id": "20261205-how-deadly-riots-indonesia-01",
         "headline": "How deadly riots in Indonesia's Papua region unfolded",
         "summary": "Police say at least 62 people were killed and more than 50 of them were civilians.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261227",
+        "event_cluster_id": "20261227-least-14-elderly-people-01",
+        "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
+        "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
         "category": "未分类"
       }
     ]
@@ -18147,6 +18224,20 @@
         "headline": "Cédric Doumbé knocked out Jake Paul at 2:59 of Round 6 in Dubai, Paul's second straight sixth-round KO loss.",
         "summary": "Cédric Doumbé knocked out Jake Paul at 2:59 of Round 6 in Dubai, Paul's second straight sixth-round KO loss.",
         "category": "未分类"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-netanyahu-rallies-thousands-against-isra",
+    "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+    "category": "国际政治",
+    "events": [
+      {
+        "date": "20261227",
+        "event_cluster_id": "20261227-netanyahu-rallies-thousands-against-01",
+        "headline": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+        "summary": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.",
+        "category": "国际政治"
       }
     ]
   }
