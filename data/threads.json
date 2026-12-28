@@ -3907,7 +3907,7 @@
   },
   {
     "thread_id": "thread-keir-starmer-announces-departure-from-pa",
-    "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+    "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
     "category": "国际政治",
     "events": [
       {
@@ -4020,6 +4020,13 @@
         "event_cluster_id": "20261221-jerusalem-daily-israeli-protests-01",
         "headline": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
         "summary": "Clashing with the police in Tel Aviv on Saturday during a protest by right-wing activists against Israel’s new government.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261228",
+        "event_cluster_id": "20261228-israel-pro-netanyahu-protesters-01",
+        "headline": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+        "summary": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes.",
         "category": "国际政治"
       }
     ]
@@ -7498,7 +7505,7 @@
   },
   {
     "thread_id": "thread-2026年美国初选-马萨诸塞州马克伊获民主党提名-德州民主党民调微弱领先",
-    "title": "Trump launches midterms campaign blitz amid record low approval ratings",
+    "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
     "category": "安全与冲突",
     "events": [
       {
@@ -7576,6 +7583,13 @@
         "event_cluster_id": "20261002-trump-launches-midterms-campaign-01",
         "headline": "Trump launches midterms campaign blitz amid record low approval ratings",
         "summary": "In a series of campaign-style rallies, Trump seeks to boost Republican odds amid Iran war and rising fuel costs.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261228",
+        "event_cluster_id": "20261228-caricom-offers-mediate-between-01",
+        "headline": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+        "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
         "category": "安全与冲突"
       }
     ]
@@ -8044,8 +8058,8 @@
   },
   {
     "thread_id": "thread-aew-dynamite-returns-with-all-out-fallou",
-    "title": "Vanessa Trump says she is cancer-free six months after revealing diagnosis",
-    "category": "经济与市场",
+    "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+    "category": "科技与AI",
     "events": [
       {
         "date": "20260903",
@@ -8067,6 +8081,13 @@
         "headline": "Vanessa Trump says she is cancer-free six months after revealing diagnosis",
         "summary": "The ex-wife of Donald Trump Jr, with whom she shares five children, announced in May that she had been diagnosed with breast cancer.",
         "category": "经济与市场"
+      },
+      {
+        "date": "20261228",
+        "event_cluster_id": "20261228-trump-refuses-sign-us-01",
+        "headline": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+        "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+        "category": "科技与AI"
       }
     ]
   },
@@ -11187,7 +11208,7 @@
   },
   {
     "thread_id": "thread-china-cargo-ship-fire-kills-at-least-25",
-    "title": "Clashes erupt at anti-government protests in Israel",
+    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
     "category": "国际政治",
     "events": [
       {
@@ -11265,6 +11286,13 @@
         "event_cluster_id": "20261227-clashes-erupt-anti-government-01",
         "headline": "Clashes erupt at anti-government protests in Israel",
         "summary": "Demonstrators blocking a highway last Saturday during a protest against Prime Minister Gadi Eisenkot’s government in Tel Aviv.",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261228",
+        "event_cluster_id": "20261228-israeli-protest-against-government-01",
+        "headline": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+        "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat (Image credit: Ariel Schalit)",
         "category": "国际政治"
       }
     ]
@@ -12006,8 +12034,8 @@
   },
   {
     "thread_id": "thread-best-friends-for-decades-until-a-dna-tes",
-    "title": "Estiatorio Milos, A High-End Ambassador Of Greek Gastronomy And Drinks",
-    "category": "国际政治",
+    "title": "Chiefs End Fourth-Quarter Doldrums During Momentous Win Vs. 49ers",
+    "category": "未分类",
     "events": [
       {
         "date": "20260913",
@@ -12050,6 +12078,13 @@
         "headline": "Estiatorio Milos, A High-End Ambassador Of Greek Gastronomy And Drinks",
         "summary": "With locations in Europe, Asia and The Americas, estiatorio Milos shares Greek traditions, culture and cuisine in a high-end environment that's more convivial than fussy.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261228",
+        "event_cluster_id": "20261228-chiefs-end-fourth-quarter-01",
+        "headline": "Chiefs End Fourth-Quarter Doldrums During Momentous Win Vs. 49ers",
+        "summary": "The Chiefs ended a stretch of two games where they went scoreless in the final period.",
+        "category": "未分类"
       }
     ]
   },
@@ -14232,7 +14267,7 @@
   },
   {
     "thread_id": "thread-protesters-have-set-up-tent-encampments-",
-    "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
+    "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
     "category": "安全与冲突",
     "events": [
       {
@@ -14311,6 +14346,13 @@
         "headline": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
         "summary": "The Israel Defense Forces said in a statement the target was Bilal Abu Issa, whom it identified as Hezbollah’s military chief of staff.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20261228",
+        "event_cluster_id": "20261228-israel-hits-east-lebanon-01",
+        "headline": "Israel hits east Lebanon after strike kills Hezbollah leader",
+        "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -14337,7 +14379,7 @@
   },
   {
     "thread_id": "thread-yamal-stars-as-spain-thrash-croatia",
-    "title": "Israeli strike kills Hamas military chief in Gaza",
+    "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
     "category": "安全与冲突",
     "events": [
       {
@@ -14394,6 +14436,13 @@
         "event_cluster_id": "20261207-israeli-strike-kills-hamas-01",
         "headline": "Israeli strike kills Hamas military chief in Gaza",
         "summary": "Nafez Sbaih is the fifth head of Hamas’s military wing to be killed since the war began, according to Israeli leaders.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261228",
+        "event_cluster_id": "20261228-israel-kills-hezbollah-military-01",
+        "headline": "Israel kills Hezbollah military chief in major attack in Lebanon",
+        "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
         "category": "安全与冲突"
       }
     ]
@@ -16458,8 +16507,8 @@
   },
   {
     "thread_id": "thread-raghad-and-raad-s-family-had-to-flee-the",
-    "title": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
-    "category": "未分类",
+    "title": "military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender.",
+    "category": "社会与公共政策",
     "events": [
       {
         "date": "20261023",
@@ -16474,6 +16523,20 @@
         "headline": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
         "summary": "Algerian Olympic boxing champion Imane Khelif has won her first professional fight.",
         "category": "未分类"
+      },
+      {
+        "date": "20261228",
+        "event_cluster_id": "20261228-china-s-economy-entering-01",
+        "headline": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+        "summary": "The world s second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
+        "category": "经济与市场"
+      },
+      {
+        "date": "20261228",
+        "event_cluster_id": "20261228-how-trump-s-fuel-01",
+        "headline": "military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender.",
+        "summary": "military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender.",
+        "category": "社会与公共政策"
       }
     ]
   },
@@ -16710,7 +16773,7 @@
   },
   {
     "thread_id": "thread-student-backed-movement-wins-serbian-par",
-    "title": "Student-backed movement wins Serbian parliamentary election, ending Vučić era",
+    "title": "Serbia’s Saicic set to win presidential vote",
     "category": "国际政治",
     "events": [
       {
@@ -16718,6 +16781,13 @@
         "event_cluster_id": "20261027-smell-freedom-serbia-s-01",
         "headline": "Student-backed movement wins Serbian parliamentary election, ending Vučić era",
         "summary": "A student-backed movement secured a parliamentary election victory in Serbia, ending over a decade of rule by Aleksandar Vučić. The non-hierarchical movement, known as the Student List, is preparing negotiations to form a government. Election monitors from Serbia's CRTA and international observers including the OSCE, ODIHR, and European Parliament are expected to release findings. All reporting so",
+        "category": "国际政治"
+      },
+      {
+        "date": "20261228",
+        "event_cluster_id": "20261228-serbia-s-saicic-set-01",
+        "headline": "Serbia’s Saicic set to win presidential vote",
+        "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
         "category": "国际政治"
       }
     ]
@@ -17438,8 +17508,8 @@
   },
   {
     "thread_id": "thread-us-soldier-is-arrested-in-uk-on-suspicio",
-    "title": "US confirms FBI’s Patel made unannounced trip to Russia",
-    "category": "未分类",
+    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261111",
@@ -17461,6 +17531,13 @@
         "headline": "US confirms FBI’s Patel made unannounced trip to Russia",
         "summary": "Axios reported Patel met with Russia’s Federal Security Service director Alexander Bortnikov, according to sources The FBI director, Kash Patel, made an unannounced visit to Moscow on Sunday, becoming the first head of the US agency to travel to Russia in over a decade.",
         "category": "未分类"
+      },
+      {
+        "date": "20261228",
+        "event_cluster_id": "20261228-zelensky-hails-strike-russia-01",
+        "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "summary": "A Ukrainian FP-5 Flamingo missile streaking across the sky after being launched toward Russia late on Saturday.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -18238,6 +18315,34 @@
         "headline": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
         "summary": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.",
         "category": "国际政治"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-organisers-detained-after-21-die-at-tiak",
+    "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "category": "文化体育",
+    "events": [
+      {
+        "date": "20261228",
+        "event_cluster_id": "20261228-organisers-detained-21-die-01",
+        "headline": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+        "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+        "category": "文化体育"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-sudan-declares-ethiopia-an-aggressor-sta",
+    "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+    "category": "安全与冲突",
+    "events": [
+      {
+        "date": "20261228",
+        "event_cluster_id": "20261228-sudan-declares-ethiopia-aggressor-01",
+        "headline": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+        "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+        "category": "安全与冲突"
       }
     ]
   }
