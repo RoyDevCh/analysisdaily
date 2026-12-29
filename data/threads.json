@@ -8058,8 +8058,8 @@
   },
   {
     "thread_id": "thread-aew-dynamite-returns-with-all-out-fallou",
-    "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-    "category": "科技与AI",
+    "title": "China Rewrote A UN Resolution To Claim Taiwan. Congress Can Fix It.",
+    "category": "未分类",
     "events": [
       {
         "date": "20260903",
@@ -8088,6 +8088,13 @@
         "headline": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
         "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
         "category": "科技与AI"
+      },
+      {
+        "date": "20261229",
+        "event_cluster_id": "20261229-china-rewrote-un-resolution-01",
+        "headline": "China Rewrote A UN Resolution To Claim Taiwan. Congress Can Fix It.",
+        "summary": "China uses UNGA Resolution 2758 to claim Taiwan.",
+        "category": "未分类"
       }
     ]
   },
@@ -9213,8 +9220,8 @@
   },
   {
     "thread_id": "thread-oxford-museum-to-repatriate-colonial-era",
-    "title": "India bans foreigners from joining anti-government protests",
-    "category": "国际政治",
+    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "category": "文化体育",
     "events": [
       {
         "date": "20260906",
@@ -9250,6 +9257,13 @@
         "headline": "India bans foreigners from joining anti-government protests",
         "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261229",
+        "event_cluster_id": "20261229-hasina-s-foiled-homecoming-01",
+        "headline": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+        "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+        "category": "文化体育"
       }
     ]
   },
@@ -14736,8 +14750,8 @@
   },
   {
     "thread_id": "thread-what-a-pearly-king-taught-me-about-cockn",
-    "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-    "category": "国际政治",
+    "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261002",
@@ -14836,6 +14850,13 @@
         "headline": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
         "summary": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
         "category": "国际政治"
+      },
+      {
+        "date": "20261229",
+        "event_cluster_id": "20261229-trump-we-re-not-01",
+        "headline": "Trump says 'we're not finished' after U.S. strikes Cuba",
+        "summary": "President Trump said the strikes destroyed Cuba’s offensive drone and missile program.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -16507,8 +16528,8 @@
   },
   {
     "thread_id": "thread-raghad-and-raad-s-family-had-to-flee-the",
-    "title": "military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender.",
-    "category": "社会与公共政策",
+    "title": "Trump Claims Cuba Attacks Were ‘Very Popular’ As He Defends Strikes On Havana Military Facilities",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261023",
@@ -16537,6 +16558,13 @@
         "headline": "military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender.",
         "summary": "military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender.",
         "category": "社会与公共政策"
+      },
+      {
+        "date": "20261229",
+        "event_cluster_id": "20261229-trump-claims-cuba-attacks-01",
+        "headline": "Trump Claims Cuba Attacks Were ‘Very Popular’ As He Defends Strikes On Havana Military Facilities",
+        "summary": "President Donald Trump said his strikes on Cuba were “very popular” in the United States, as he defends the attacks as a necessary measure against what he called a growing weapons arsenal in the island nation.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -17214,7 +17242,7 @@
   },
   {
     "thread_id": "thread-republicans-suffer-midterms-defeat-sourc",
-    "title": "Is Trump planning to invade Cuba? What we know",
+    "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
     "category": "安全与冲突",
     "events": [
       {
@@ -17278,6 +17306,13 @@
         "event_cluster_id": "20261224-trump-planning-invade-cuba-01",
         "headline": "Is Trump planning to invade Cuba? What we know",
         "summary": "Oscar Perez-Oliva Fraga, right, walks past an image of Fidel Castro in Havana earlier this year.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261229",
+        "event_cluster_id": "20261229-five-key-takeaways-donald-01",
+        "headline": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+        "summary": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
         "category": "安全与冲突"
       }
     ]
@@ -18334,7 +18369,7 @@
   },
   {
     "thread_id": "thread-sudan-declares-ethiopia-an-aggressor-sta",
-    "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+    "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
     "category": "安全与冲突",
     "events": [
       {
@@ -18342,6 +18377,13 @@
         "event_cluster_id": "20261228-sudan-declares-ethiopia-aggressor-01",
         "headline": "Sudan declares Ethiopia an aggressor state over alleged attacks",
         "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261229",
+        "event_cluster_id": "20261229-thousands-flee-sudan-border-01",
+        "headline": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+        "summary": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
         "category": "安全与冲突"
       }
     ]
