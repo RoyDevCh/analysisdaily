@@ -1499,8 +1499,8 @@
   },
   {
     "thread_id": "thread-zelensky-says-airlines-should-avoid-russ",
-    "title": "Colts Waive QB Daniel Jones: What It Means For Anthony Richardson Sr.",
-    "category": "未分类",
+    "title": "NBA Blockbuster: Warriors Land Anthony Davis, Send Draymond Green To Wizards",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260902",
@@ -1690,6 +1690,13 @@
         "headline": "Colts Waive QB Daniel Jones: What It Means For Anthony Richardson Sr.",
         "summary": "The Indianapolis Colts released quarterback Daniel Jones. Here's what it means for Anthony Richardson Sr.",
         "category": "未分类"
+      },
+      {
+        "date": "20261230",
+        "event_cluster_id": "20261230-nba-blockbuster-warriors-land-01",
+        "headline": "NBA Blockbuster: Warriors Land Anthony Davis, Send Draymond Green To Wizards",
+        "summary": "The Warriors stunned the NBA with their trade for Anthony Davis on Tuesday.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -2843,7 +2850,7 @@
   },
   {
     "thread_id": "thread-faster-homework-poor-exam-results-what-a",
-    "title": "Pope Leo XIV thanks wellwishers in first event after cancer surgery",
+    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
     "category": "未分类",
     "events": [
       {
@@ -2949,6 +2956,13 @@
         "event_cluster_id": "20261019-pope-leo-xiv-thanks-01",
         "headline": "Pope Leo XIV thanks wellwishers in first event after cancer surgery",
         "summary": "The Pope's first event since his lung cancer diagnosis and surgery saw him recite the traditional Angelus prayer from the balcony of the Apostolic Palace.",
+        "category": "未分类"
+      },
+      {
+        "date": "20261230",
+        "event_cluster_id": "20261230-pope-welcomes-chow-puppy-01",
+        "headline": "Pope welcomes Chow Chow puppy Max to Vatican",
+        "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
         "category": "未分类"
       }
     ]
@@ -4250,7 +4264,7 @@
   },
   {
     "thread_id": "thread-unrelated-reports-on-tiger-woods-and-bmw",
-    "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+    "title": "Adoption rights campaigner Philomena Lee dies aged 93",
     "category": "文化体育",
     "events": [
       {
@@ -4363,6 +4377,13 @@
         "event_cluster_id": "20261224-clint-eastwood-hollywood-star-01",
         "headline": "Clint Eastwood, Hollywood star and director, dies at 96",
         "summary": "He died peacefully of natural causes.",
+        "category": "文化体育"
+      },
+      {
+        "date": "20261230",
+        "event_cluster_id": "20261230-adoption-rights-campaigner-philomena-01",
+        "headline": "Adoption rights campaigner Philomena Lee dies aged 93",
+        "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
         "category": "文化体育"
       }
     ]
@@ -6063,8 +6084,8 @@
   },
   {
     "thread_id": "thread-three-unrelated-news-items-reported-acro",
-    "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-    "category": "社会与公共政策",
+    "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260902",
@@ -6149,6 +6170,13 @@
         "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
         "summary": "An explosion at a school in northeast Afghanistan has killed at least 10 people and injured 110 more, according to a spokesperson for the Taliban's Interior Ministry and the BBC .",
         "category": "社会与公共政策"
+      },
+      {
+        "date": "20261230",
+        "event_cluster_id": "20261230-number-palestinians-killed-gaza-01",
+        "headline": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+        "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took power on 10 December.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -7505,7 +7533,7 @@
   },
   {
     "thread_id": "thread-2026年美国初选-马萨诸塞州马克伊获民主党提名-德州民主党民调微弱领先",
-    "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+    "title": "Congress Plans To Vote Against Trump’s Cuba Strike Next Week",
     "category": "安全与冲突",
     "events": [
       {
@@ -7590,6 +7618,13 @@
         "event_cluster_id": "20261228-caricom-offers-mediate-between-01",
         "headline": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
         "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261230",
+        "event_cluster_id": "20261230-congress-plans-vote-against-01",
+        "headline": "Congress Plans To Vote Against Trump’s Cuba Strike Next Week",
+        "summary": "Representative Hakeem Jeffries of New York said he would put forward a resolution to “prohibit military hostilities against Cuba while keeping our promise to end the failed war in the Middle East.”",
         "category": "安全与冲突"
       }
     ]
@@ -13651,7 +13686,7 @@
   },
   {
     "thread_id": "thread-reporter-s-notebook-call-for-a-free-iran",
-    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+    "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
     "category": "安全与冲突",
     "events": [
       {
@@ -13729,6 +13764,13 @@
         "event_cluster_id": "20261217-us-envoys-kushner-witkoff-01",
         "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
         "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261230",
+        "event_cluster_id": "20261230-trump-hails-final-stages-01",
+        "headline": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+        "summary": "Ukraine and Russia will exchange some 1,400 prisoners of war in Belarus.",
         "category": "安全与冲突"
       }
     ]
@@ -16969,7 +17011,7 @@
   },
   {
     "thread_id": "thread-g20-family-photo-cancelled-after-protest",
-    "title": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
+    "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
     "category": "安全与冲突",
     "events": [
       {
@@ -17012,6 +17054,13 @@
         "event_cluster_id": "20261214-putin-warns-europe-touts-01",
         "headline": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
         "summary": "Russian President Vladimir Putin warned Sunday that Moscow was ready for war if Europe attacked Russia, claiming its newest nuclear-capable intercontinental ballistic missile, dubbed \"Satan 2,\" was on \"combat duty.\" The warning came a day before President Donald Trump is set to host world leaders at the G20 summit in Miami, amid renewed U.S.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261230",
+        "event_cluster_id": "20261230-finland-s-president-tells-01",
+        "headline": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+        "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
         "category": "安全与冲突"
       }
     ]
@@ -17242,7 +17291,7 @@
   },
   {
     "thread_id": "thread-republicans-suffer-midterms-defeat-sourc",
-    "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+    "title": "By attacking Cuba, what is Trump trying to achieve",
     "category": "安全与冲突",
     "events": [
       {
@@ -17313,6 +17362,20 @@
         "event_cluster_id": "20261229-five-key-takeaways-donald-01",
         "headline": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
         "summary": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261230",
+        "event_cluster_id": "20261230-us-isolated-un-security-01",
+        "headline": "US isolated as UN security council members condemn attack on Cuba",
+        "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20261230",
+        "event_cluster_id": "20261230-attacking-cuba-what-trump-01",
+        "headline": "By attacking Cuba, what is Trump trying to achieve",
+        "summary": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana.",
         "category": "安全与冲突"
       }
     ]
