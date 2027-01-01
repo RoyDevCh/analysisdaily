@@ -1457,8 +1457,8 @@
   },
   {
     "thread_id": "thread-alex-eala-cruises-into-us-open-second-ro",
-    "title": "Snubs and surprises from this year's Golden Globe nominations",
-    "category": "安全与冲突",
+    "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+    "category": "未分类",
     "events": [
       {
         "date": "20260902",
@@ -1494,6 +1494,13 @@
         "headline": "Snubs and surprises from this year's Golden Globe nominations",
         "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20270101",
+        "event_cluster_id": "20270101-tour-bus-crashes-turkey-01",
+        "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+        "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+        "category": "未分类"
       }
     ]
   },
@@ -2325,8 +2332,8 @@
   },
   {
     "thread_id": "thread-putin-signals-support-for-iran-in-ongoin",
-    "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
-    "category": "国际政治",
+    "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260902",
@@ -2355,6 +2362,13 @@
         "headline": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
         "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs?",
         "category": "国际政治"
+      },
+      {
+        "date": "20270101",
+        "event_cluster_id": "20270101-trump-signals-no-imminent-01",
+        "headline": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+        "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -13098,7 +13112,7 @@
   },
   {
     "thread_id": "thread-german-chancellor-merz-vows-to-stay-afte",
-    "title": "Iraq condemns drone strike amid suspicion of assassination",
+    "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
     "category": "安全与冲突",
     "events": [
       {
@@ -13141,6 +13155,13 @@
         "event_cluster_id": "20261222-iraq-condemns-drone-strike-01",
         "headline": "Iraq condemns drone strike amid suspicion of assassination",
         "summary": "Iraqi authorities launched an investigation Monday after three Iranians were said to have been killed in a drone strike on a southern highway connecting Baghdad and Basra, Reuters reported.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20270101",
+        "event_cluster_id": "20270101-un-condemns-drone-strike-01",
+        "headline": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+        "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
         "category": "安全与冲突"
       }
     ]
@@ -13707,7 +13728,7 @@
   },
   {
     "thread_id": "thread-reporter-s-notebook-call-for-a-free-iran",
-    "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
     "category": "安全与冲突",
     "events": [
       {
@@ -13799,6 +13820,13 @@
         "event_cluster_id": "20261231-russia-ukraine-brief-ceasefire-01",
         "headline": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
         "summary": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20270101",
+        "event_cluster_id": "20270101-russia-ukraine-exchange-more-01",
+        "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+        "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time.",
         "category": "安全与冲突"
       }
     ]
@@ -14204,8 +14232,8 @@
   },
   {
     "thread_id": "thread-watch-from-launch-to-fiery-splashdown-sp",
-    "title": "‘The Hunger Games: Sunrise On The Reaping’ Grosses $120 Million For One Of 2026’s Strongest Debuts",
-    "category": "文化体育",
+    "title": "K-Pop Stocks Surge To Close 2026 Ahead Of New Groups, China Prospects",
+    "category": "经济与市场",
     "events": [
       {
         "date": "20260929",
@@ -14262,6 +14290,13 @@
         "headline": "‘The Hunger Games: Sunrise On The Reaping’ Grosses $120 Million For One Of 2026’s Strongest Debuts",
         "summary": "The prequel to Suzanne Collins’ beloved young adult series became one of only five films to gross over $100 million in its first weekend this year.",
         "category": "文化体育"
+      },
+      {
+        "date": "20270101",
+        "event_cluster_id": "20270101-k-pop-stocks-surge-01",
+        "headline": "K-Pop Stocks Surge To Close 2026 Ahead Of New Groups, China Prospects",
+        "summary": "HYBE, SM, JYP and YG Entertainment stocks jumped on 2026’s final trading day.",
+        "category": "经济与市场"
       }
     ]
   },
@@ -14736,7 +14771,7 @@
   },
   {
     "thread_id": "thread-south-korea-lost-shark-draws-over-half-a",
-    "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+    "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
     "category": "安全与冲突",
     "events": [
       {
@@ -14814,6 +14849,13 @@
         "event_cluster_id": "20261207-f-16-fighter-jet-01",
         "headline": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
         "summary": "F-16 fighter jet near the Strait of Hormuz on Friday.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20270101",
+        "event_cluster_id": "20270101-pakistan-23-soldiers-45-01",
+        "headline": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+        "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
         "category": "安全与冲突"
       }
     ]
@@ -15198,8 +15240,8 @@
   },
   {
     "thread_id": "thread-rescuers-suspend-search-for-survivors-af",
-    "title": "Australia’s security pact with Solomon Islands a blow to China’s influence in the Pacific",
-    "category": "国际政治",
+    "title": "Which Country Stars Are Performing During CBS’ ‘Nashville’s Big Bash’ 2027? The Full Lineup",
+    "category": "未分类",
     "events": [
       {
         "date": "20261005",
@@ -15221,6 +15263,13 @@
         "headline": "Australia’s security pact with Solomon Islands a blow to China’s influence in the Pacific",
         "summary": "Anthony Albanese and Matthew Wale sign new treaty as Solomon Islands PM states his country no longer ‘a source of uncertainty and doubt in the region’ The Solomon Islands prime minister says the days of his country being an uncertain partner in the Pacific are over as he signed a sweeping agreement to make Australia his country’s primary security partner and limit ties with China. Matthew Wale sig",
         "category": "国际政治"
+      },
+      {
+        "date": "20270101",
+        "event_cluster_id": "20270101-which-country-stars-performing-01",
+        "headline": "Which Country Stars Are Performing During CBS’ ‘Nashville’s Big Bash’ 2027? The Full Lineup",
+        "summary": "Here are all the country stars, including Little Big Town, Ella Langley, HARDY and Miranda Lambert, performing during CBS’ “Nashville’s Big Bash” on New Year’s Eve.",
+        "category": "未分类"
       }
     ]
   },
@@ -16311,8 +16360,8 @@
   },
   {
     "thread_id": "thread-myanmar-refugees-find-hope-in-thailand-s",
-    "title": "How Trump’s unconvincing narrative on Iran lost him the US midterms",
-    "category": "未分类",
+    "title": "Oil Prices Jump As Trump Says He Hasn’t Made Decision On Further Strikes In Iran",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261020",
@@ -16355,6 +16404,13 @@
         "headline": "How Trump’s unconvincing narrative on Iran lost him the US midterms",
         "summary": "Donald Trump and the Republicans struggle to spin a historic defeat in the US midterms.",
         "category": "未分类"
+      },
+      {
+        "date": "20270101",
+        "event_cluster_id": "20270101-oil-prices-jump-trump-01",
+        "headline": "Oil Prices Jump As Trump Says He Hasn’t Made Decision On Further Strikes In Iran",
+        "summary": "Brent crude oil futures jumped above $90 per barrel on Thursday.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -17676,8 +17732,8 @@
   },
   {
     "thread_id": "thread-everything-and-everyone-we-love-is-at-st",
-    "title": "Republicans defy Trump and override veto to release Epstein files",
-    "category": "未分类",
+    "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20261111",
@@ -17783,6 +17839,13 @@
         "headline": "Republicans defy Trump and override veto to release Epstein files",
         "summary": "Republican lawmakers have joined Democrats to override Trump s veto of a law forcing the release of more Epstein files.",
         "category": "未分类"
+      },
+      {
+        "date": "20270101",
+        "event_cluster_id": "20270101-trump-triggers-cold-war-01",
+        "headline": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+        "summary": "On Thursday, Trump invoked the 1954 Communist Control Act, which opens the door to federal prosecution of anyone affiliated with that party who tries to overthrow the government of the United States.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -17879,8 +17942,8 @@
   },
   {
     "thread_id": "thread-faa-grounds-all-fights-across-the-us-ove",
-    "title": "Four people killed in drone attack on Iraq highway",
-    "category": "安全与冲突",
+    "title": "At least 60 dead after avalanche buries Kashmir village",
+    "category": "国际政治",
     "events": [
       {
         "date": "20261114",
@@ -17916,6 +17979,13 @@
         "headline": "Four people killed in drone attack on Iraq highway",
         "summary": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20270101",
+        "event_cluster_id": "20270101-least-60-dead-avalanche-01",
+        "headline": "At least 60 dead after avalanche buries Kashmir village",
+        "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+        "category": "国际政治"
       }
     ]
   },
@@ -18490,6 +18560,62 @@
         "headline": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
         "summary": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
         "category": "安全与冲突"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-us-raises-tariffs-on-canadian-autos-from",
+    "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+    "category": "经济与市场",
+    "events": [
+      {
+        "date": "20270101",
+        "event_cluster_id": "20270101-us-raises-tariffs-canadian-01",
+        "headline": "US raises tariffs on Canadian autos from 25 to 35 percent",
+        "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened.",
+        "category": "经济与市场"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-gurez-avalanche-in-kashmir-region-report",
+    "title": "Gurez avalanche in Kashmir region reported days after it struck",
+    "category": "国际政治",
+    "events": [
+      {
+        "date": "20270101",
+        "event_cluster_id": "20270101-gurez-avalanche-kashmir-region-01",
+        "headline": "Gurez avalanche in Kashmir region reported days after it struck",
+        "summary": "Heavy snowfall in the Indian-controlled part of Kashmir on Thursday was hampering rescue efforts.",
+        "category": "国际政治"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-trump-signs-legislation-to-ban-chinese-c",
+    "title": "Trump signs legislation to ban Chinese cars from US market",
+    "category": "经济与市场",
+    "events": [
+      {
+        "date": "20270101",
+        "event_cluster_id": "20270101-trump-signs-legislation-ban-01",
+        "headline": "Trump signs legislation to ban Chinese cars from US market",
+        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+        "category": "经济与市场"
+      }
+    ]
+  },
+  {
+    "thread_id": "thread-trump-taps-epa-chief-lee-zeldin-as-actin",
+    "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+    "category": "国际政治",
+    "events": [
+      {
+        "date": "20270101",
+        "event_cluster_id": "20270101-trump-taps-epa-chief-01",
+        "headline": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+        "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+        "category": "国际政治"
       }
     ]
   }
