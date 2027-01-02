@@ -4418,8 +4418,8 @@
   },
   {
     "thread_id": "thread-guinea-bissau-voters-approve-new-constit",
-    "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-    "category": "未分类",
+    "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260902",
@@ -4588,6 +4588,13 @@
         "headline": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
         "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
         "category": "未分类"
+      },
+      {
+        "date": "20270102",
+        "event_cluster_id": "20270102-israeli-strikes-gaza-kill-01",
+        "headline": "Israeli strikes in Gaza kill at least 20 Palestinians",
+        "summary": "Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -13168,7 +13175,7 @@
   },
   {
     "thread_id": "thread-yemenis-flee-across-red-sea-as-houthis-a",
-    "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+    "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
     "category": "安全与冲突",
     "events": [
       {
@@ -13275,12 +13282,19 @@
         "headline": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
         "summary": "Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on the kingdom.",
         "category": "安全与冲突"
+      },
+      {
+        "date": "20270102",
+        "event_cluster_id": "20270102-attacks-bring-war-home-01",
+        "headline": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+        "summary": "Riyadh, the capital of Saudi Arabia, is a sprawling metropolis of around eight million people.",
+        "category": "安全与冲突"
       }
     ]
   },
   {
     "thread_id": "thread-ireland-s-data-protection-commission-fin",
-    "title": "Norway ousts Nobel Peace Prize chair in rare move",
+    "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
     "category": "未分类",
     "events": [
       {
@@ -13400,6 +13414,13 @@
         "event_cluster_id": "20261204-norway-ousts-nobel-peace-01",
         "headline": "Norway ousts Nobel Peace Prize chair in rare move",
         "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+        "category": "未分类"
+      },
+      {
+        "date": "20270102",
+        "event_cluster_id": "20270102-pope-urges-peace-salvation-01",
+        "headline": "Pope urges peace and salvation for world dominated by 'worship of power'",
+        "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
         "category": "未分类"
       }
     ]
@@ -14099,8 +14120,8 @@
   },
   {
     "thread_id": "thread-5-arrested-in-u-k-near-base-used-by-u-s-",
-    "title": "Far-right Tommy Robinson avoids jail for harassing journalists",
-    "category": "未分类",
+    "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+    "category": "安全与冲突",
     "events": [
       {
         "date": "20260928",
@@ -14143,6 +14164,13 @@
         "headline": "Far-right Tommy Robinson avoids jail for harassing journalists",
         "summary": "British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.",
         "category": "未分类"
+      },
+      {
+        "date": "20270102",
+        "event_cluster_id": "20270102-cuba-shows-strike-damage-01",
+        "headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+        "summary": "As Havana shows journalists damage from U.S.",
+        "category": "安全与冲突"
       }
     ]
   },
@@ -16976,7 +17004,7 @@
   },
   {
     "thread_id": "thread-deflections-abdul-el-sayed-responds-to-t",
-    "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+    "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
     "category": "安全与冲突",
     "events": [
       {
@@ -17040,6 +17068,13 @@
         "event_cluster_id": "20261226-russia-ukraine-ceasefire-ends-01",
         "headline": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
         "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire.",
+        "category": "安全与冲突"
+      },
+      {
+        "date": "20270102",
+        "event_cluster_id": "20270102-missile-alerts-issued-across-01",
+        "headline": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+        "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
         "category": "安全与冲突"
       }
     ]
